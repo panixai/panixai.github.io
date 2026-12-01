@@ -27,12 +27,6 @@
    "url": "https://apify.com/panix/facebook-ads-library-scraper/examples/competitor-facebook-ads"
   },
   {
-   "name": "winning-facebook-ads",
-   "title": "Find winning Facebook ads that ran 30+ days",
-   "desc": "Advertisers stop ads that lose money, so ads that keep running are a good sign of a winning product or creative. This task searches the Meta Ad Library for active US ads that mention free shipping, keeps only ads running for at least 30 days, and returns one ad per advertiser with copy, creatives, landing page and days running.",
-   "url": "https://apify.com/panix/facebook-ads-library-scraper/examples/winning-facebook-ads"
-  },
-  {
    "name": "facebook-video-ads",
    "title": "Download Facebook video ads for creative research",
    "desc": "Collect video ads from the Meta Ad Library for one keyword and country, with direct video links, video length, ad copy, call to action and landing page, one row per creative. Use it to build a swipe file, study hooks and formats, or brief your creative team. This example collects active meal kit video ads in the United States.",
@@ -185,12 +179,6 @@
    "title": "Find remote Python developer jobs posted on LinkedIn this week",
    "desc": "Search LinkedIn for remote Python developer jobs from the past week. Each row has title, company, location, posting date, applicant count and the apply link. Change the job title, country or workplace type to match your own search.",
    "url": "https://apify.com/panix/linkedin-jobs-scraper/examples/remote-python-jobs-on-linkedin"
-  },
-  {
-   "name": "linkedin-jobs-with-salary",
-   "title": "Find LinkedIn data analyst jobs that show a salary",
-   "desc": "Search LinkedIn for data analyst jobs in the United Kingdom and keep only the ones that list pay. Each row has the pay range, company, location and link. Swap the title and country to compare pay in your market.",
-   "url": "https://apify.com/panix/linkedin-jobs-scraper/examples/linkedin-jobs-with-salary"
   },
   {
    "name": "entry-level-easy-apply-jobs-linkedin",
@@ -517,12 +505,6 @@
    "title": "Find new fixed-price automation jobs on Upwork",
    "desc": "List automation jobs posted in the last 24 hours with fixed price. Schedule it for fast job alerts.",
    "url": "https://apify.com/panix/upwork-jobs-scraper/examples/upwork-new-fixed-price-automation-jobs"
-  },
-  {
-   "name": "upwork-expert-react-hourly-jobs",
-   "title": "Find expert-level React hourly jobs on Upwork",
-   "desc": "List expert React jobs paying at least $40 an hour. Each row has the rate, client and link.",
-   "url": "https://apify.com/panix/upwork-jobs-scraper/examples/upwork-expert-react-hourly-jobs"
   }
  ],
  "espn-sports-scraper": [
@@ -563,12 +545,6 @@
    "title": "Find rising Google searches related to your keyword",
    "desc": "Find what people search for next to your keyword, and which of those searches are growing fastest. The example looks at \"electric bike\" in the US over the last 90 days and returns the top and rising related queries (with Breakout flags) and the top and rising related topics.",
    "url": "https://apify.com/panix/google-trends-api/examples/google-trends-rising-related-searches"
-  },
-  {
-   "name": "google-trends-seasonal-demand-by-product",
-   "title": "Check seasonal search demand for products over 5 years",
-   "desc": "See when demand for each product peaks during the year. The example checks sunscreen, christmas lights and halloween costumes in the US over the last 5 years and returns weekly interest and the peak week for each product, so you know when to stock and advertise.",
-   "url": "https://apify.com/panix/google-trends-api/examples/google-trends-seasonal-demand-by-product"
   }
  ],
  "telegram-scraper": [
@@ -659,6 +635,32 @@
    "title": "Daily remote job alert: only new jobs",
    "desc": "A ready-made daily alert: new remote customer support and marketing jobs from nine boards, delivered once. Schedule it daily and connect it to email, Slack, Telegram or Google Sheets. Change the keywords to any role.",
    "url": "https://apify.com/panix/remote-jobs-scraper/examples/daily-remote-job-alert"
+  }
+ ],
+ "vinted-scraper": [
+  {
+   "name": "vinted-new-listing-alerts",
+   "title": "Vinted new-listing and price-drop alerts",
+   "desc": "Get only the Vinted listings that are new since the last run, plus listings whose price dropped. Schedule it every 10 or 30 minutes for a deal bot, Slack, email or Google Sheets.",
+   "url": "https://apify.com/panix/vinted-scraper/examples/vinted-new-listing-alerts"
+  },
+  {
+   "name": "vinted-deals-below-market-price",
+   "title": "Find Vinted deals below the usual price",
+   "desc": "Levi's 501 jeans on vinted.de in very good condition or better, priced at least 35% below the usual price of the search. Every row shows the usual (median) price and how far below it the item is.",
+   "url": "https://apify.com/panix/vinted-scraper/examples/vinted-deals-below-market-price"
+  },
+  {
+   "name": "vinted-price-comparison-across-countries",
+   "title": "Compare Vinted prices across countries",
+   "desc": "The newest Ralph Lauren polo listings on Vinted France, Germany, UK, Italy and Poland, each in its own currency, to see where an item is cheapest and to source stock for resale.",
+   "url": "https://apify.com/panix/vinted-scraper/examples/vinted-price-comparison-across-countries"
+  },
+  {
+   "name": "vinted-listings-with-full-details",
+   "title": "Vinted listings with full details and seller rating",
+   "desc": "Stone Island listings on vinted.fr with the description, all photos, colour, material, category, upload time and the seller's rating, reviews and last-seen time.",
+   "url": "https://apify.com/panix/vinted-scraper/examples/vinted-listings-with-full-details"
   }
  ]
 }

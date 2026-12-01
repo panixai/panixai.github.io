@@ -16,7 +16,7 @@ const V = Date.now().toString(36); // cache-busting for css/js
 const CATS = [
   ['jobs', 'Jobs & hiring', ['ats-jobs-scraper', 'linkedin-jobs-scraper', 'remote-jobs-scraper', 'upwork-jobs-scraper', 'fiverr-scraper', 'linkedin-company-scraper', 'resume-cv-json-parser']],
   ['ads', 'Ad intelligence', ['facebook-ads-library-scraper', 'google-ads-transparency-scraper', 'linkedin-ad-library-scraper', 'tiktok-ads-scraper']],
-  ['commerce', 'E-commerce', ['amazon-product-scraper', 'amazon-arbitrage-finder', 'walmart-scraper', 'aliexpress-scraper']],
+  ['commerce', 'E-commerce', ['amazon-product-scraper', 'amazon-arbitrage-finder', 'walmart-scraper', 'aliexpress-scraper', 'vinted-scraper']],
   ['social', 'Social & video', ['youtube-scraper', 'youtube-comments-scraper', 'tiktok-scraper', 'pinterest-scraper', 'threads-scraper', 'telegram-scraper']],
   ['transcripts', 'Transcripts', ['youtube-transcript-scraper', 'video-transcript-scraper', 'instagram-reel-transcript']],
   ['more', 'Travel, news & sports', ['booking-scraper', 'airbnb-scraper', 'google-news-scraper', 'flashscore-scraper', 'espn-sports-scraper', 'google-trends-api']],
@@ -288,6 +288,7 @@ const VIDEO_META = {
   'airbnb-scraper': { label: "Airbnb", len: '30 seconds', points: ["Type a city and pick your dates","Get every listing with its real price and rating","Splits big cities into map tiles for more results","Build host pricing tools, ROI research or travel apps"] },
   'tiktok-scraper': { label: "TikTok", len: '30 seconds', points: ["Type a profile name or paste a video link","Get views, likes, shares, saves and engagement","Add the spoken transcript of every video","Build trend research, influencer vetting or reports"] },
   'remote-jobs-scraper': { label: 'Remote Jobs', len: '30 seconds', points: ['Type a role and the country you live in', 'Get remote jobs from 9 boards, duplicates merged', 'Keep only jobs you can apply for: worldwide, your region or country', 'Build daily job alerts, remote job boards or salary research'] },
+  'vinted-scraper': { label: 'Vinted', len: '30 seconds', points: ['Type what you look for and pick any of 28 Vinted countries', 'Get every listing with price, brand, size, condition, photo and seller', 'See the usual price of the search and how far below it each item is', 'Build reselling deal finders, new-listing alerts or price trackers'] },
   'fiverr-scraper': { label: 'Fiverr', len: '30 seconds', points: ['Type a service and pick the seller level, country and price', 'Get every gig with price, delivery, rating and seller, plus a free market report', 'Add all packages, extras, FAQ and reviews with one switch', 'Build price research, rank tracking, hiring shortlists or new-gig alerts'] },
   'telegram-scraper': { label: 'Telegram', len: '30 seconds', points: ['Type public channels or a keyword to search all of Telegram', 'Get every post with views, reactions, media and links', 'See channel stats: real average views and view rate', 'Build crypto news feeds, brand alerts, ad research or AI agents'] },
   'threads-scraper': { label: "Threads", len: '30 seconds', points: ["Type a profile name or a search","Get posts with likes, replies and reposts","Get only new posts on a schedule","Build brand alerts, social listening or sentiment tools"] },

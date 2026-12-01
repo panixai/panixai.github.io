@@ -884,6 +884,51 @@
   ],
   "flow": "Call live over HTTP or MCP · or weekly batch · Sheets"
  },
+ "vinted-scraper": {
+  "run": "Z680KFWn7xFokOtup",
+  "input": {
+   "searchQueries": [
+    "levis 501"
+   ],
+   "countries": [
+    "DE"
+   ],
+   "minBelowMedianPercent": 35
+  },
+  "cols": [
+   "title",
+   "price",
+   "belowUsual"
+  ],
+  "rows": [
+   [
+    "Jeans Levi’s 501 regular W31 L30",
+    "€15.00",
+    "40%"
+   ],
+   [
+    "Jeans Levi’s 501",
+    "€16.00",
+    "36%"
+   ],
+   [
+    "Jeans Lewis 501 gris",
+    "€11.00",
+    "56%"
+   ],
+   [
+    "Top Levi's 501 wie neu",
+    "€15.00",
+    "40%"
+   ]
+  ],
+  "use": [
+   "Reselling deals below the usual price",
+   "New-listing and price-drop alerts",
+   "Price comparison across 28 countries"
+  ],
+  "flow": "Every 30 min · only new listings · Telegram"
+ },
  "fiverr-scraper": {
   "run": "pYjuQnUU7goSxe3uZ",
   "input": {

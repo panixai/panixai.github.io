@@ -1,49 +1,27 @@
 [
   {
+    "id": "dHP9oy1yUaHMUt8iY",
     "title": "Amazon Product Scraper: Prices, BSR, Sales & Price Tracker",
     "name": "amazon-product-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 15,
-      "totalRuns": 164,
-      "totalUsers": 8,
-      "totalUsers7Days": 1,
-      "totalUsers30Days": 4,
-      "totalUsers90Days": 4,
-      "lastRunStartedAt": "2026-11-22T09:54:39.410Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 2,
-        "SUCCEEDED": 106,
-        "TIMED-OUT": 1,
-        "TOTAL": 109
-      }
-    },
     "description": "Scrape Amazon products without login: price, Best Sellers Rank, bought in past month, seller, stock, specs, variants, images and review summary from searches, Best Sellers, ASINs or links in 16 stores. Local delivery postcode and price tracking. For sellers, price monitoring and market research.",
-    "categories": [
-      "ECOMMERCE",
-      "LEAD_GENERATION",
-      "AUTOMATION"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/6_kMivVjz-ulqSIEuYTx_hJEIp0R6T4S-h7o1sS6ZE8/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItZEhQOW95MXlVYUhNVXQ4aVktazM0d294U3JFWC1HZW1pbmlfR2VuZXJhdGVkX0ltYWdlX2x5OGh5cmx5OGh5cmx5OGguanBn.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "TRACK_PRODUCTS_AND_PRICES",
+      "ECOMMERCE",
+      "AMAZON",
+      "PRODUCTS",
+      "REVIEWS",
+      "RUN"
+    ],
+    "readmeSummary": "## Amazon Product Scraper\n\nA scraper that reads Amazon product pages, search results, Best Sellers and category lists to extract structured product intelligence for pricing, sales and catalogue analysis. Core outputs include current buy-box price, list/discounted price and promotional badges; local delivery price and dates for a per-session postcode across 16 Amazon marketplaces; seller and fulfillment details; stock and availability; Best Sellers Rank per category and main-category rank; monthly sales signal estimates; star rating, review counts and star breakdown; Amazon's review summary and aspect-level sentiment; product specifications, bullet points, identifiers (EAN/UPC where shown), images, variants and parent-child relationships; and optional per-run change comparisons that report previous price, percent change, previous stock, rating, review-count and rank. The Actor works by reading Amazon’s public pages (no sign-in required), supports searches, ASIN lists, product links and Best Sellers/New Releases lists, and can emit one row per product or expand variants into separate rows.\n\n## Use cases\n\n- Monitor competitor prices, coupons, stock, fulfillment and Best Sellers Rank for sellers and brands.  \n- Product research for FBA, dropshipping and private-label sourcing using sales signals, ranks and rating statistics.  \n- Scheduled price monitoring and repricing workflows that return only changed products with historical comparisons.  \n- Market and category research using Best Sellers, New Releases and Movers & Shakers lists across multiple countries.  \n- Build product catalogs and comparison sites by harvesting titles, specs, bullet points, images, variants and product identifiers.  \n- Feed AI agents and retrieval-augmented generation pipelines with Amazon review summaries and aspect sentiment for downstream analysis.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-06T07:19:41.429Z",
-      "startedAt": "2026-11-06T07:19:40.614Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -106,53 +84,45 @@
         }
       }
     },
-    "id": "dHP9oy1yUaHMUt8iY",
+    "stats": {
+      "totalUsers": 13,
+      "totalRuns": 280,
+      "totalUsers7Days": 4,
+      "totalUsers30Days": 7,
+      "totalUsers90Days": 7,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/amazon-product-scraper"
   },
   {
+    "id": "jlH43HEDe3iCbCfe5",
     "title": "Facebook Ads Library Scraper & Ad Monitor",
     "name": "facebook-ads-library-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 8,
-      "totalRuns": 206,
-      "totalUsers": 8,
-      "totalUsers7Days": 2,
-      "totalUsers30Days": 6,
-      "totalUsers90Days": 6,
-      "lastRunStartedAt": "2026-11-22T09:59:27.108Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 4,
-        "SUCCEEDED": 163,
-        "TIMED-OUT": 0,
-        "TOTAL": 167
-      }
-    },
     "description": "Scrape the Meta Ad Library by keyword, Facebook Page or Ad Library URL: ad copy, media, start dates, days running, platforms, landing pages, EU reach and political spend. For competitor research, ad spying and brand monitoring, with only-new-ads alerts. No login, no browser.",
-    "categories": [
-      "SOCIAL_MEDIA",
-      "ECOMMERCE"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/rOpY6TuG1PmPCxXwgnLprjR8bKWAZvJW0XvkAxgs_r4/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItamxINDNIRURlM2lDYkNmZTUtSzNNWENJYVNKai1HZW1pbmlfR2VuZXJhdGVkX0ltYWdlXzd1b2pveDd1b2pveDd1b2ouanBn.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "TRACK_COMPETITORS",
+      "SOCIAL_MEDIA",
+      "FACEBOOK",
+      "INSTAGRAM",
+      "THREADS",
+      "WHATSAPP",
+      "PROFILES",
+      "SOCIAL_POSTS",
+      "VIDEOS",
+      "AI_TOOLS",
+      "RUN"
+    ],
+    "readmeSummary": "## Facebook Ads Library Scraper & Ad Monitor\n\nA scraper and monitoring Actor that extracts ads from the Meta Ad Library (Facebook, Instagram, Messenger, Threads, WhatsApp, Audience Network) for keyword, Page or Ad Library URL searches and returns structured ad-level records: ad copy and headlines, creative assets (images, videos, carousel cards and durations), landing pages and domains, start dates and running-duration metrics, platforms and display formats, spend/impressions/reach where Meta publishes them, EU audience breakdowns by country/age/gender and advertiser metadata; it preserves Ad Library filters, streams results as they are found, performs de-duplication across inputs, retries blocked requests with IP rotation, supports scheduled watchlists that return only new ads, and can produce optional Markdown summaries per ad for LLM/AI pipelines.\n\n## Use cases\n\n- Search the Meta Ad Library by keyword across multiple countries to find ads and creatives for market research.  \n- Retrieve every active ad for a competitor by Page or Ad Library link to audit campaigns and creatives.  \n- Paste Ad Library URLs with filters preserved (country, status, category, media type, languages, dates, sort order) to reproduce complex searches.  \n- Identify “winning” or long-running ads via minimum running-duration filters and recent-launch windows.  \n- Monitor competitors or brand mentions on a schedule with watchlists that deliver only newly observed ads.  \n- Collect EU transparency data: reach by country, age and gender, payer and beneficiary, and advertiser follower metrics.  \n- Count ads without downloading full records to estimate ad volume for a brand or keyword.  \n- Generate AI-ready outputs (Markdown per ad and advertiser summaries) for LLM analysis, RAG pipelines, dashboards and data teams.  \n- Research and journalism workflows for political and issue ads with spend, impressions and “paid for by” information.  \n- E-commerce and dropshipping intelligence: discover landing pages, UTMs and creatives that advertisers continue to run.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-10-30T09:17:41.027Z",
-      "startedAt": "2026-10-30T09:17:40.381Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Clearer event title for the Store price line; prices unchanged.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -219,57 +189,41 @@
             "eventPriceUsd": 0.001
           }
         }
-      },
-      "notifiedAboutChangeAt": "2026-10-30T09:30:26.339Z"
+      }
     },
-    "id": "jlH43HEDe3iCbCfe5",
+    "stats": {
+      "totalUsers": 23,
+      "totalRuns": 1023,
+      "totalUsers7Days": 11,
+      "totalUsers30Days": 18,
+      "totalUsers90Days": 18,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/facebook-ads-library-scraper"
   },
   {
+    "id": "pNiCgbC8jiCjOyYwi",
     "title": "Flashscore Scraper: Live Scores, Results & Odds",
     "name": "flashscore-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 6,
-      "totalRuns": 2609,
-      "totalUsers": 3,
-      "totalUsers7Days": 1,
-      "totalUsers30Days": 2,
-      "totalUsers90Days": 2,
-      "lastRunStartedAt": "2026-11-22T05:39:00.819Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 2532,
-        "TIMED-OUT": 0,
-        "TOTAL": 2532
-      }
-    },
     "description": "Scrape Flashscore for 29 sports: fixtures, live scores and results with every period, plus goals, cards, stats, lineups, injuries, odds, head-to-head, tennis point-by-point and league tables. For betting models, odds tracking, live score apps and fantasy. Only-changed mode for live polling.",
-    "categories": [
-      "SPORTS",
-      "AUTOMATION",
-      "OTHER"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/Qv9Tc67QGuo3PhSLlWZadz7Fw6vOhYdtVkf4sowpsD4/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItcE5pQ2diQzhqaUNqT3lZd2ktTHdlWkVLcUxMNy1HZW1pbmlfR2VuZXJhdGVkX0ltYWdlX284aHlmOW84aHlmOW84aHkuanBn.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "AI_AND_ML",
+      "EVENTS",
+      "PROFILES",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## Flashscore Scraper\n\nA scraper that extracts fixtures, live scores and match results from Flashscore for 29 sports into a unified, structured per-match record: competitions, start times (UTC and local), match status and stage, official result type (regular, extra time, penalties, walkover, retired, awarded), team and player metadata, full period-by-period scores (including tennis tiebreaks and point-by-point), incidents (goals with assists and score-after, cards with reasons, substitutions), structured statistics (xG, possession, top stats), lineups and predicted lineups with formations and ratings, injured/missing players, bookmaker odds (opening and latest prices, movement and result) from multiple bookmakers, head-to-head and form, and league tables. The Actor reads the public Flashscore feeds used by the website (no login or site API required), accepts Flashscore pages, match IDs and date ranges as sources, supports frequent live polling while returning only changed matches to minimize repeated data, deduplicates matches found via multiple sources, and includes a run-level summary of sources, counts, returned sections and errors. The scraper uses feed-server failover, IP rotation and automatic feed-key extraction from site JavaScript to maintain robustness and freshness (today/yesterday lists returned within seconds).\n\n## Use cases\n\n- Bettors and betting analysts: match results, xG, price movement and closing odds for modelling and backtests  \n- Odds comparison and tipster sites: pre-match prices from multiple bookmakers per country  \n- Live score apps, widgets and bots (Telegram, Discord, Slack): scheduled snapshots and change-only updates for goals and status changes  \n- Fantasy and prediction games: fixtures, lineups, injuries, goals, assists and cards for scoring entries  \n- Sports media and newsletters: automated daily results, scorers, venues and league tables for reports  \n- Data scientists and AI teams: clean structured match records and optional per-match Markdown summaries for LLMs or RAG pipelines",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-10-30T18:39:09.000Z",
-      "startedAt": "2026-10-30T18:39:07.997Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -357,54 +311,47 @@
         }
       }
     },
-    "id": "pNiCgbC8jiCjOyYwi",
+    "stats": {
+      "totalUsers": 4,
+      "totalRuns": 5606,
+      "totalUsers7Days": 2,
+      "totalUsers30Days": 2,
+      "totalUsers90Days": 2,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/flashscore-scraper"
   },
   {
+    "id": "3w1OcWjYIBV6gSxQO",
     "title": "TikTok Scraper: Profiles, Videos & Transcripts",
     "name": "tiktok-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 6,
-      "totalRuns": 52,
-      "totalUsers": 3,
-      "totalUsers7Days": 1,
-      "totalUsers30Days": 1,
-      "totalUsers90Days": 1,
-      "lastRunStartedAt": "2026-11-22T10:02:33.813Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 23,
-        "TIMED-OUT": 0,
-        "TOTAL": 23
-      }
-    },
     "description": "Scrape TikTok profiles, videos, photo posts and transcripts without login: followers, views, likes, comments, shares, engagement rate, hashtags, sounds and the spoken text with timestamps. Free date and view filters, only-new-video monitoring. For influencer research, social listening and AI.",
-    "categories": [
-      "SOCIAL_MEDIA",
-      "FOR_CREATORS",
-      "MARKETING"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/hKHC0bCFfmSoZ1ZCKyN2jNrbMUXWm6C8v-6czQDLoxc/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItM3cxT2NXallJQlY2Z1N4UU8tWmVQZUNSRk1wSi1OZW9uX1NvY2lhbF9NZWRpYV9BbmFseXRpY3NfSWNvbi5wbmc.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "GENERATE_LEADS",
+      "INFLUENCER_AND_CREATOR_OUTREACH",
+      "ANALYZE_CREATOR_CONTENT_ENGAGEMENT",
+      "DISCOVER_AND_PROFILE_CREATORS",
+      "AI_AND_ML",
+      "SOCIAL_MEDIA",
+      "TIKTOK",
+      "PROFILES",
+      "SOCIAL_POSTS",
+      "TRANSCRIPTS",
+      "VIDEOS",
+      "AI_TOOLS",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## TikTok Scraper: Profiles, Videos & Transcripts\n\nA TikTok-focused web scraper that extracts public profile statistics, per-post metrics and video transcripts in a single run: profile-level engagement metrics (average and median views, engagement rate, posting frequency), per-video and photo-post data (views, likes, comments, shares, saves, duration, hashtags, mentions, music/sound metadata, ad flag, country/category, on-screen text, cover and media links), and spoken-text transcripts from TikTok captions or automatic speech recognition with optional timestamped segments. The Actor reads public TikTok pages without authentication, computes exact numeric counts and engagement rates, supports filtering by date/age and engagement thresholds, detects duplicates and omitted items, and offers only-new-item monitoring for recurring runs. Outputs are structured rows representing profiles, individual posts, transcripts and error notices, suitable for influencer vetting, competitive tracking, content analysis and AI ingestion.\n\n## Use cases\n\n- Influencer marketing and agencies: vet creators by median views, recent engagement and posting rhythm rather than follower counts.\n- Brands and social media teams: track competitor profiles, hashtags, sounds and daily new posts.\n- Researchers and journalists: collect posts with spoken-text transcripts for content analysis, fact-checking and trend studies.\n- AI and content teams: ingest TikTok transcripts into LLM pipelines, retrieval-augmented generation, search indexes or repurposing into articles and newsletters.\n- Developers and automation: programmatic access to profile statistics, per-post metrics and inline transcripts for integration into data workflows.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-07T09:32:29.533Z",
-      "startedAt": "2026-11-07T09:32:29.377Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -492,54 +439,45 @@
         }
       }
     },
-    "id": "3w1OcWjYIBV6gSxQO",
+    "stats": {
+      "totalUsers": 10,
+      "totalRuns": 96,
+      "totalUsers7Days": 2,
+      "totalUsers30Days": 4,
+      "totalUsers90Days": 4,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/tiktok-scraper"
   },
   {
+    "id": "WCf9u8lYLfkRzgxQD",
     "title": "LinkedIn Jobs Scraper: Salaries, Remote & Only-New Jobs",
     "name": "linkedin-jobs-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 8,
-      "totalRuns": 87,
-      "totalUsers": 3,
-      "totalUsers7Days": 1,
-      "totalUsers30Days": 2,
-      "totalUsers90Days": 2,
-      "lastRunStartedAt": "2026-11-21T20:42:32.563Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 33,
-        "TIMED-OUT": 1,
-        "TOTAL": 34
-      }
-    },
     "description": "Scrape LinkedIn jobs without login: full description, salary, employment type, experience level, applicants, remote/hybrid, skills. Exact filters LinkedIn dropped and only-new mode for daily job alerts. For recruiting, lead generation, job boards and salary research.",
-    "categories": [
-      "JOBS",
-      "LEAD_GENERATION",
-      "AUTOMATION"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/pnjlBBw-JazeGqdEzyHGbTekP0b5CdcGLW0gw7mt890/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItV0NmOXU4bFlMZmtSemd4UUQtUTF1UFpYNlZ3eS1HZW1pbmlfR2VuZXJhdGVkX0ltYWdlX2UybjVwc2UybjVwc2UybjUuanBn.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "DEVELOPER_TOOLS",
+      "GENERATE_LEADS",
+      "TRANSFORM_AND_PROCESS_DATA",
+      "PREPARE_DATA_FOR_LLM_AND_RAG",
+      "B2B_AND_COMPANY_DATA",
+      "JOB_PLATFORMS",
+      "SOCIAL_MEDIA",
+      "LINKEDIN",
+      "JOB_LISTINGS",
+      "AI_TOOLS",
+      "RUN"
+    ],
+    "readmeSummary": "## LinkedIn Jobs Scraper\n\nA LinkedIn Jobs Scraper that crawls LinkedIn public job search results and individual job pages to produce structured, keyword-rich job rows: job title, hiring company and identifiers, location and country code, full job description (text/Markdown/HTML), employment type and experience level, industries and badges, applicant counts, workplace type (Remote/Hybrid/On-site) detected from title/location/description, Easy Apply and recruiting-agency flags, parsed pay ranges (numeric min/max, currency, pay period and annualized equivalents with source), extracted skills, requested years of experience, education level, visa sponsorship and description language, posted date/time and search-origin metadata (which search found the job and its rank). The Actor reads public pages without a LinkedIn account or cookies, applies exact filters after reading each job page (workplace type, job type, experience, salary, applicants, title/company/agency), supports an \"only-new\" monitoring mode that skips previously delivered job IDs, merges search variants to go past per-search limits, deduplicates across searches, and runs via plain HTTP requests (no browser) for fast, lightweight scraping.\n\n## Use cases\n\n- Daily job alerts and job-seeker monitoring that return only newly posted jobs since the last run  \n- Recruiters and staffing firms tracking who is hiring, applicant counts and pay signals  \n- Sales and B2B lead generation by identifying companies actively hiring for specific roles  \n- Labor market and salary research with parsed yearly/hourly/monthly pay ranges and converted annual values  \n- Job boards and aggregators ingesting fresh listings with full descriptions in text/Markdown/HTML  \n- AI agents and retrieval-augmented pipelines that need clean, stable job descriptions and structured job metadata",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-05T19:55:48.647Z",
-      "startedAt": "2026-11-05T19:55:47.753Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -602,54 +540,46 @@
         }
       }
     },
-    "id": "WCf9u8lYLfkRzgxQD",
+    "stats": {
+      "totalUsers": 4,
+      "totalRuns": 103,
+      "totalUsers7Days": 2,
+      "totalUsers30Days": 3,
+      "totalUsers90Days": 3,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/linkedin-jobs-scraper"
   },
   {
+    "id": "FeclDX9DcpRw0f2uL",
     "title": "Threads Scraper & Monitor: Profiles, Posts, Search, No Login",
     "name": "threads-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 4,
-      "totalRuns": 34,
-      "totalUsers": 2,
-      "totalUsers7Days": 1,
-      "totalUsers30Days": 1,
-      "totalUsers90Days": 1,
-      "lastRunStartedAt": "2026-11-22T09:00:43.522Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 13,
-        "TIMED-OUT": 0,
-        "TOTAL": 13
-      }
-    },
     "description": "Scrape Meta Threads without login: profiles with followers and engagement, full post histories, keyword and hashtag search, single posts. Likes, replies, reposts, media, links, hashtags. Only new posts mode for scheduled monitoring, brand tracking, social listening and AI agents.",
-    "categories": [
-      "SOCIAL_MEDIA",
-      "FOR_CREATORS",
-      "MARKETING"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/SmYp9Vbk70fK3aJ5w3d_Vq8uIymxxC7bNinCGCMGArQ/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItRmVjbERYOURjcFJ3MGYydUwtUlVOQzl2Yk5hRy1UaHJlYWRfU3Bvb2xfQ2hhdF9JY29uLnBuZw.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "BRAND_MONITORING",
+      "GENERATE_LEADS",
+      "INFLUENCER_AND_CREATOR_OUTREACH",
+      "TRACK_ONLINE_CONVERSATIONS_AND_ENGAGEMENT",
+      "DISCOVER_AND_PROFILE_CREATORS",
+      "SOCIAL_MEDIA",
+      "THREADS",
+      "COMMENTS",
+      "PROFILES",
+      "SEARCH_RESULTS",
+      "SOCIAL_POSTS",
+      "AI_TOOLS",
+      "RUN"
+    ],
+    "readmeSummary": "## Threads Scraper & Monitor\n\nScrapes public Threads (threads.com / threads.net) content to produce structured, keyword-searchable data: full account histories (newest-first, paging up to ~10,000 posts per profile), keyword and hashtag search results (Top, Recent or merged without duplicates), and single-post retrieval by link. Outputs include post text and thread continuations, exact UTC timestamps, engagement counts and aggregate engagement rate (when follower counts are available), media URLs (images, videos, carousels), cleaned outbound link targets (Threads redirect removed), hashtags, mentions, topic tags, quoted/reposted content, language detection, and flags for replies, pinned posts and paid partnerships; profile records include follower counts, bio, topics, verification badge and recent-post analytics such as average/median engagement and posts-per-week. Technical capabilities: scrapes public pages without login or cookies, paginates profiles until a date limit or profile start, applies date and engagement filters that stop paging early, deduplicates posts found via multiple inputs, maintains per-input memory to deliver only posts published since the last run (monitoring mode), handles automated IP rotation when throttled, and supports parallel inputs and configurable concurrency.\n\n## Use cases\n\n- Brand and social listening: scheduled monitoring for new posts mentioning a brand, product or competitor  \n- Influencer and creator research: full account history and comparative analytics (followers, engagement rate, posting frequency)  \n- Marketing and content teams: identify which posts or topics generate the most replies, reposts and engagement  \n- AI/RAG and automation workflows: provide fresh Threads feeds and indexed posts for language models and automated agents  \n- Research and journalism: collect an account’s posts over months or years with exact UTC timestamps for analysis or archiving  \n- Follower-growth monitoring: track follower changes between runs and include profile analytics alongside posts",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-17T08:32:19.789Z",
-      "startedAt": "2026-11-17T08:32:18.855Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -712,54 +642,44 @@
         }
       }
     },
-    "id": "FeclDX9DcpRw0f2uL",
-    "url": "https://apify.com/panix/threads-scraper"
-  },
-  {
-    "title": "Invoice, Receipt & PDF Table to JSON/Markdown OCR",
-    "name": "invoice-table-json-extractor",
-    "username": "panix",
     "stats": {
-      "totalBuilds": 16,
-      "totalRuns": 58,
-      "totalUsers": 2,
+      "totalUsers": 4,
+      "totalRuns": 41,
       "totalUsers7Days": 1,
       "totalUsers30Days": 1,
       "totalUsers90Days": 1,
-      "lastRunStartedAt": "2026-11-21T16:28:35.589Z",
-      "actorReviewCount": 0,
       "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 28,
-        "TIMED-OUT": 0,
-        "TOTAL": 28
-      }
+      "actorReviewCount": 0
     },
+    "url": "https://apify.com/panix/threads-scraper"
+  },
+  {
+    "id": "jaQMQ5UkyB5wNpwtT",
+    "title": "Invoice, Receipt & PDF Table to JSON/Markdown OCR",
+    "name": "invoice-table-json-extractor",
+    "username": "panix",
     "description": "Extract invoices, receipts, bank statements and PDF tables to structured JSON and LLM-ready Markdown. Digital pages are read directly; scanned pages and photos get OCR. For accounting, expense tools, ERP imports and AI agents in n8n, Make or Zapier. Failed files are free.",
-    "categories": [
-      "AI",
-      "AUTOMATION",
-      "DEVELOPER_TOOLS"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/_taZXLrMZlZ4RMJ_AjEJUGsIrvoZ_T3jY31JFsMn4c0/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItamFRTVE1VWt5QjV3TnB3dFQtT0JGZElkeFZjSS1HZW1pbmlfR2VuZXJhdGVkX0ltYWdlXzJlNWtwYzJlNWtwYzJlNWsuanBn.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "DEVELOPER_TOOLS",
+      "TRANSFORM_AND_PROCESS_DATA",
+      "PREPARE_DATA_FOR_LLM_AND_RAG",
+      "AI_AND_ML",
+      "GENERIC_SCRAPERS",
+      "COMPANY_DATA",
+      "CONTACT_DETAILS",
+      "FINANCIAL_DATA",
+      "AI_TOOLS",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## Invoice, Receipt & PDF Table to JSON / Markdown OCR\n\nConverts PDFs, receipts, invoices, bank statements and scanned images into structured, machine-readable data by detecting page types, reconstructing table layout and extracting text; reads born-digital PDF text layers directly and runs page-level OCR only where needed, uses layout-analysis and table-reconstruction models to output tables as headered rows and exports the whole document as clean, LLM-ready Markdown while also returning per-document processing metadata (page counts, split of OCR vs. digital pages, table counts, status, warnings and processing time). Technical components: layout analysis and TableFormer-based table reconstruction, OCR using a RapidOCR PP-OCRv6 model (multilingual), automatic detection of embedded text layers vs. scanned/image pages, table detection (including borderless tables), multi-page image support (TIFF), chunked processing for performance, and all models bundled to run inside the Actor.\n\n## Use cases\n\n- Invoice data extraction: line items, totals, invoice numbers, due dates to structured JSON for accounting or ERP systems.  \n- Receipt OCR: photos or scanned receipts to text and tabular expense data.  \n- Bank statement parsing: transaction tables from PDF statements to JSON/CSV-ready rows.  \n- Financial reports and price lists: multi-page PDF table extraction and normalization.  \n- Scanned document conversion: archives, contracts, letters and other scanned PDFs converted to Markdown or text.  \n- RAG / AI agent content preparation: produce clean Markdown suitable for vector databases and retrieval-augmented generation.  \n- No-code automation: map extracted tables and Markdown into automation platforms and workflows (n8n, Make, Zapier, etc.).",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-01T21:56:03.506Z",
-      "startedAt": "2026-11-01T21:56:01.304Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Lower page prices on the Starter, Scale and Business plans, and a run start fee of $0.001 per GB of memory ($0.004 per run at 4 GB) that covers start-up.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -820,57 +740,43 @@
             }
           }
         }
-      },
-      "notifiedAboutChangeAt": "2026-11-01T22:00:27.717Z"
+      }
     },
-    "id": "jaQMQ5UkyB5wNpwtT",
-    "url": "https://apify.com/panix/invoice-table-json-extractor"
-  },
-  {
-    "title": "Resume & CV Parser: PDF to Markdown & JSON",
-    "name": "resume-cv-json-parser",
-    "username": "panix",
     "stats": {
-      "totalBuilds": 8,
-      "totalRuns": 58,
       "totalUsers": 2,
+      "totalRuns": 62,
       "totalUsers7Days": 1,
       "totalUsers30Days": 1,
       "totalUsers90Days": 1,
-      "lastRunStartedAt": "2026-11-21T18:04:31.618Z",
-      "actorReviewCount": 0,
       "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 28,
-        "TIMED-OUT": 0,
-        "TOTAL": 28
-      }
+      "actorReviewCount": 0
     },
+    "url": "https://apify.com/panix/invoice-table-json-extractor"
+  },
+  {
+    "id": "roXe46zIe2qLlJXK9",
+    "title": "Resume & CV Parser: PDF to Markdown & JSON",
+    "name": "resume-cv-json-parser",
+    "username": "panix",
     "description": "Parse PDF resumes and CVs into clean, LLM-ready Markdown that keeps every section: contact, summary, experience, education and skills. Text pages are read directly and scanned pages get OCR. For recruiters, ATS imports and AI candidate screening in n8n, Make or Zapier. Failed files are free.",
-    "categories": [
-      "AI",
-      "AUTOMATION",
-      "JOBS"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/X6ThxR8PiyzpubfB7Z3MQOnXSUoAg3bYS_UdI4SGdvQ/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3Itcm9YZTQ2ekllMnFMbEpYSzkta3JvMlZyVmRTVy1SZXN1bWVfX19DVl9QREZfdG9fU3RydWN0dXJlZF9IUl9KU09OX1BhcnNlci5qcGc.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "DEVELOPER_TOOLS",
+      "TRANSFORM_AND_PROCESS_DATA",
+      "PREPARE_DATA_FOR_LLM_AND_RAG",
+      "JOB_PLATFORMS",
+      "CONTACT_DETAILS",
+      "PROFILES",
+      "AI_TOOLS",
+      "RUN"
+    ],
+    "readmeSummary": "## Resume & CV Parser: PDF to Markdown & JSON\n\nA PDF resume and CV parsing Actor that converts PDFs into structured, LLM-ready Markdown while preserving document layout and section order. It downloads each PDF, detects pages that already contain text versus scanned images, runs OCR only on scanned pages, and performs layout analysis (columns, headings, lists, tables) to output readable Markdown with headings for contact details, summary, experience, education, skills and certifications and Markdown-formatted tables. Built-in layout analysis (Docling) and OCR (RapidOCR) run inside the Actor so parsing and OCR models execute within the run. Outputs include one result per resume with the parsed Markdown, a processing status, source reference and processing metadata; the Markdown is optimized for downstream LLM extraction, ATS ingestion, spreadsheet import or semantic indexing.\n\n## Use cases\n\n- Recruitment agencies: normalize incoming CVs into clean text for search, shortlists and AI summaries.  \n- ATS and HR-tech builders: add a parsing step to convert uploaded resumes into consistent Markdown for further processing.  \n- HR automation workflows: parse resume attachments in automation tools and forward parsed text into spreadsheets, databases or downstream steps.  \n- AI screening and agent workflows: provide Markdown resumes to LLMs or automated agents for matching, scoring or summarization.  \n- Talent search and semantic search teams: index parsed Markdown into vector stores or databases for skill- and experience-based candidate search.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-01T21:55:41.831Z",
-      "startedAt": "2026-11-01T21:55:39.867Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Lower price on the Starter plan ($0.0135 per resume); other prices unchanged.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -906,57 +812,48 @@
             }
           }
         }
-      },
-      "notifiedAboutChangeAt": "2026-11-01T22:00:27.702Z"
+      }
     },
-    "id": "roXe46zIe2qLlJXK9",
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 62,
+      "totalUsers7Days": 1,
+      "totalUsers30Days": 1,
+      "totalUsers90Days": 1,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/resume-cv-json-parser"
   },
   {
+    "id": "6ukHaiBxZ9CURveHw",
     "title": "YouTube Transcript API & Scraper",
     "name": "youtube-transcript-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 27,
-      "totalRuns": 109,
-      "totalUsers": 2,
-      "totalUsers7Days": 0,
-      "totalUsers30Days": 0,
-      "totalUsers90Days": 0,
-      "lastRunStartedAt": "2026-11-21T19:16:37.497Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 29,
-        "TIMED-OUT": 0,
-        "TOTAL": 29
-      }
-    },
     "description": "Extract transcripts from YouTube videos, Shorts, playlists, and channels—no YouTube API key. Get clean text, timestamps, SRT, VTT, Markdown, metadata, and RAG-ready chunks for AI agents and automation. Original-language output; failed videos are free.",
-    "categories": [
-      "DEVELOPER_TOOLS",
-      "AI",
-      "AUTOMATION"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/Qs4ufdPSobdQLRCm2v6LR0bACvD1aFeKgUkI2_WfVAs/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItNnVrSGFpQnhaOUNVUnZlSHctVTV1TU9UeGtTVS1Nb2Rlcm5fVmlkZW9fVHJhbnNjcmlwdF9BcHBfSWNvbi5wbmc.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "DEVELOPER_TOOLS",
+      "BUILD_AI_TRAINING_DATA",
+      "TRANSFORM_AND_PROCESS_DATA",
+      "EXTRACT_VIDEO_TRANSCRIPTS_AND_CAPTIONS",
+      "PREPARE_DATA_FOR_LLM_AND_RAG",
+      "AI_AND_ML",
+      "SOCIAL_MEDIA",
+      "YOUTUBE",
+      "TRANSCRIPTS",
+      "VIDEOS",
+      "AI_TOOLS",
+      "RUN"
+    ],
+    "readmeSummary": "## YouTube Transcript API & Scraper\n\nExtracts clean, timestamped transcripts and subtitles from YouTube videos, Shorts, playlists and channels without requiring a YouTube API key, browser automation, or video download. Produces AI-ready text outputs (clean plain text, timed caption segments, SRT, WebVTT, timestamped Markdown, and chapter-aware chunks suitable for vector databases and RAG) in the original spoken language by default. Uses direct YouTube player/browse requests and JSON caption data to select creator captions or auto-generated tracks, preserve Unicode and right-to-left scripts, decode HTML entities, remove rolling overlap, and emit deterministic ordering, stable deduplication keys, and source provenance metadata for each video origin. Supports batch and concurrent processing of mixed inputs (direct videos, playlist crawls, channel crawls), channel monitoring modes and date filtering, configurable chunking for retrieval augmentation (timestamps, word counts, chapters, deep links), non-fatal warnings and classified error records, and options for language and script corrections.\n\n## Use cases\n\n- Build retrieval-augmented-generation (RAG) datasets and vector-database chunks from YouTube content.  \n- Produce timed subtitles and closed-caption files (SRT, WebVTT) and timestamped Markdown for repurposing.  \n- Automated channel monitoring for new uploads and Shorts with deterministic deduplication across runs.  \n- Bulk transcript extraction from playlists and channels while retaining playlist order and video provenance.  \n- Feed transcripts into AI agents, MCP servers, or workflow automations (n8n, Make, Zapier) for downstream processing.  \n- Research, content analysis, and archival of spoken-language transcripts with metadata (publication dates, channel/source provenance).  \n- Create chapter-aware chunks with timestamps and deep links for precise snippet retrieval and contextual indexing.  \n- High-throughput transcript pipelines with parallel requests and retry behavior for transient blocks.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-10-26T20:13:10.874Z",
-      "startedAt": "2026-10-26T20:13:10.160Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Simpler pricing: one event per delivered transcript with all formats included, and playlist and channel input. Lower prices for paid tiers. Timed-caption and translation events are removed.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -992,57 +889,45 @@
             }
           }
         }
-      },
-      "notifiedAboutChangeAt": "2026-10-26T20:30:36.451Z"
+      }
     },
-    "id": "6ukHaiBxZ9CURveHw",
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 113,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/youtube-transcript-scraper"
   },
   {
+    "id": "t4YRvLWnJ8eS24wlH",
     "title": "TikTok Ads Scraper: Ad Library & Top Ads",
     "name": "tiktok-ads-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 6,
-      "totalRuns": 74,
-      "totalUsers": 1,
-      "totalUsers7Days": 1,
-      "totalUsers30Days": 1,
-      "totalUsers90Days": 1,
-      "lastRunStartedAt": "2026-11-22T09:50:33.600Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 3,
-        "SUCCEEDED": 8,
-        "TIMED-OUT": 0,
-        "TOTAL": 11
-      }
-    },
     "description": "See the TikTok ads any brand runs: ad videos, ad text, landing pages, dates, reach and targeting from the TikTok Ad Library (Europe, UK, Turkey, Brazil), plus the best-performing Top Ads with CTR and likes for the US and 27 more countries. No login.",
-    "categories": [
-      "SOCIAL_MEDIA",
-      "MARKETING",
-      "LEAD_GENERATION"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/shzBNC05MQdoaCbbZv4m7flrqYyrnNw0dbcpxX48HLU/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItdDRZUnZMV25KOGVTMjR3bEgtYTZtNGppZWc2Zy1TaG9ydF9WaWRlb19BZF9BbmFseXRpY3NfSWNvbi5wbmc.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "TRACK_COMPETITORS",
+      "SOCIAL_MEDIA",
+      "TIKTOK",
+      "COMPANY_DATA",
+      "PROFILES",
+      "SOCIAL_POSTS",
+      "VIDEOS",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## TikTok Ads Scraper: Ad Library & Top Ads\n\nA web-scraping Actor that collects TikTok advertising data from two public sources—the TikTok Ad Library (EU-region Ad Library archive covering EU countries plus UK, Switzerland, Turkey and Brazil) and the TikTok Creative Center Top Ads (ranked best-performing ads across ~28 countries including the US). The Actor extracts ad creatives (video and image media with direct CDN links), ad copy, landing pages, campaign metadata (objective, call-to-action, advertiser identity and registration country), temporal data (first/last shown dates and days run), reach metrics (TikTok’s unique-reach ranges and per-country reach breakdowns), targeting information (target countries, age brackets, genders, audience size, interests, custom-audience flags and optional country×age×gender reach tables), performance metrics for Top Ads (CTR, likes, budget level) and optional second-by-second video analytics (retention and click curves). Technical capabilities include multi-term and multi-country searches in one run, filter-driven scraping (text/advertiser/keyword, date ranges, media format, active/inactive), automatic splitting and merging to handle large result sets and deduplicate ads, conversion of Ad Library media links into downloadable CDN URLs, incremental “only new ads” watchlist behavior for repeated runs, and unified output where overlapping fields from both sources are aligned.\n\n## Use cases\n\n- Spy on competitor TikTok ads: collect competitors’ ad videos, ad copy, landing pages and reach across European Ad Library countries.  \n- Analyze targeting strategies: inspect target countries, age groups, genders, audience size ranges, interest and behavior targeting, and custom-audience usage.  \n- Find high-performing creative ideas: surface Top Ads ranked by CTR, conversion percentiles or likes, with download links and retention curves to study hooks and drop-off points.  \n- Monitor new ads: schedule runs and enable incremental “only new ads” watchlists to get alerts for ads that appeared since the last check.  \n- Build creative libraries and training datasets: bulk export ad text, hooks, media links and metadata for swipe files or AI training.  \n- Market and competitive research: discover which brands advertise specific product types per country and analyze ad duration and campaign timing.  \n- Audience for the tool: media buyers and TikTok ad managers, marketing and creative agencies, e-commerce and dropshipping sellers, UGC creators and video editors, brand teams monitoring misuse or resellers, and researchers or journalists studying online advertising.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-13T08:24:33.418Z",
-      "startedAt": "2026-11-13T08:24:32.927Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -1130,54 +1015,52 @@
         }
       }
     },
-    "id": "t4YRvLWnJ8eS24wlH",
-    "url": "https://apify.com/panix/tiktok-ads-scraper"
-  },
-  {
-    "title": "Google Ads Transparency Center Scraper & API",
-    "name": "google-ads-transparency-scraper",
-    "username": "panix",
     "stats": {
-      "totalBuilds": 7,
-      "totalRuns": 64,
-      "totalUsers": 2,
+      "totalUsers": 1,
+      "totalRuns": 90,
       "totalUsers7Days": 1,
       "totalUsers30Days": 1,
       "totalUsers90Days": 1,
-      "lastRunStartedAt": "2026-11-22T06:38:31.228Z",
-      "actorReviewCount": 0,
       "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 10,
-        "TIMED-OUT": 0,
-        "TOTAL": 10
-      }
+      "actorReviewCount": 0
     },
+    "url": "https://apify.com/panix/tiktok-ads-scraper"
+  },
+  {
+    "id": "CGSwe9HSIU5wWwES0",
+    "title": "Google Ads Transparency Center Scraper & API",
+    "name": "google-ads-transparency-scraper",
+    "username": "panix",
     "description": "See the ads any company runs on Google Search, YouTube, Shopping, Maps and Play. Get ad text, YouTube video links, landing pages, dates, countries, EU reach and targeting. For competitor ad research, ad checks and new-ad alerts. No login.",
-    "categories": [
-      "LEAD_GENERATION",
-      "AGENTS",
-      "INTEGRATIONS"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/1X6BkkXiYp15wlo70engplii1L4_Hja601_ttKZRt3M/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItQ0dTd2U5SFNJVTV3V3dFUzAtTjNQN1c5Q0g3MS1CbHVlX01hZ25pZmllcl9BZF9JY29uLnBuZw.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "TRACK_COMPETITORS",
+      "B2B_AND_COMPANY_DATA",
+      "DEVELOPER_AND_TECH",
+      "ECOMMERCE",
+      "ENTERTAINMENT_AND_STREAMING",
+      "MAPS_AND_LOCAL_BUSINESSES",
+      "SEARCH_ENGINES_AND_SEO",
+      "SOCIAL_MEDIA",
+      "GOOGLE",
+      "GOOGLE_MAPS",
+      "GOOGLE_PLAY",
+      "YOUTUBE",
+      "COMPANY_DATA",
+      "CONTACT_DETAILS",
+      "PRODUCTS",
+      "PROFILES",
+      "VIDEOS",
+      "RUN"
+    ],
+    "readmeSummary": "## Google Ads Transparency Center Scraper & API\n\nA scraper and API for extracting every ad listed in Google's public Ads Transparency Center across Google Search, YouTube, Shopping, Maps and Play: it finds ads by brand name, website, advertiser ID, or direct Transparency Center links and returns ad text and media (headlines, descriptions, sitelinks, Shopping titles, YouTube video links, preview images), landing pages, advertiser information (legal name and verification status), first and last shown dates and the number of days run, per-country show dates, EU reach and audience targeting details (times-shown ranges and platform breakdowns where published), and political-ad spend/impression ranges. Technical capabilities include reading the public Transparency Center without Google account or cookies, smart brand-to-advertiser matching, filters by country/region, platform and ad format, date-window and “launched after” filtering, a watchlist for new-ad monitoring, advertiser-check mode for bulk lead/advertiser discovery, proxy IP rotation with retries for blocked requests, and a fast, headless scraping pipeline that does not use a browser. Outputs are structured rows of ad and advertiser metadata and reach/targeting records suitable for competitive intelligence, ad-copy aggregation, reach analysis, and political-ad monitoring.\n\n## Use cases\n\n- Competitor ad monitoring across Google Search, YouTube, Shopping, Maps and Play  \n- Identifying long-running (likely profitable) ads by number of days shown  \n- Automated new-ad alerts and scheduled checks for recently launched ads  \n- Bulk advertiser checks to find which companies or websites run Google Ads (lead generation)  \n- Collecting ad copy, sitelinks, images and video links for swipe files, AI training, or messaging research  \n- Researching reach and audience targeting in EU markets using published times-shown ranges and platform breakdowns  \n- Tracking political ads with spend and impression ranges for election monitoring and reporting  \n- Brand protection and verification (detecting resellers, affiliates or fraudulent shops running ads)",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-19T17:11:47.436Z",
-      "startedAt": "2026-11-19T17:11:46.624Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Price aligned with the market leader.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -1288,57 +1171,48 @@
             }
           }
         }
-      },
-      "notifiedAboutChangeAt": "2026-11-19T17:30:39.580Z"
+      }
     },
-    "id": "CGSwe9HSIU5wWwES0",
-    "url": "https://apify.com/panix/google-ads-transparency-scraper"
-  },
-  {
-    "title": "Upwork Jobs Scraper & Job Alerts",
-    "name": "upwork-jobs-scraper",
-    "username": "panix",
     "stats": {
-      "totalBuilds": 5,
-      "totalRuns": 2928,
       "totalUsers": 3,
+      "totalRuns": 68,
       "totalUsers7Days": 2,
       "totalUsers30Days": 2,
       "totalUsers90Days": 2,
-      "lastRunStartedAt": "2026-11-22T10:22:02.156Z",
-      "actorReviewCount": 0,
       "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 1,
-        "FAILED": 0,
-        "SUCCEEDED": 2696,
-        "TIMED-OUT": 0,
-        "TOTAL": 2697
-      }
+      "actorReviewCount": 0
     },
+    "url": "https://apify.com/panix/google-ads-transparency-scraper"
+  },
+  {
+    "id": "divYURQzqPyKfwQex",
+    "title": "Upwork Jobs Scraper & Job Alerts",
+    "name": "upwork-jobs-scraper",
+    "username": "panix",
     "description": "Scrape new Upwork jobs with exact proposal counts, client spend, hires, rating and payment verified, plus a hiring score per job. All Upwork filters, only-new mode for schedules, alerts to Discord, Slack, Telegram or any webhook. For freelancers, agencies and lead generation.",
-    "categories": [
-      "JOBS",
-      "LEAD_GENERATION",
-      "AUTOMATION"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/Dh41wOFH3Pa7f8_COxo7YXRiJOFrhq8pEk6e_CMc_IU/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItZGl2WVVSUXpxUHlLZndRZXgtMHZ3YWNyZzJCci1Qcm9kdWN0aXZpdHlfR2F1Z2VfQXBwX0ljb24ucG5n.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "GENERATE_LEADS",
+      "BUILD_FEEDS_AND_DIRECTORIES",
+      "B2B_AND_COMPANY_DATA",
+      "JOB_PLATFORMS",
+      "SOCIAL_MEDIA",
+      "DISCORD",
+      "TELEGRAM",
+      "UPWORK",
+      "COMPANY_DATA",
+      "JOB_LISTINGS",
+      "AUTOMATION",
+      "RUN"
+    ],
+    "readmeSummary": "## Upwork Jobs Scraper & Job Alerts\n\nA web scraper and alerting Actor that monitors Upwork search results and individual job posts to produce per-job records enriched with hiring-relevant signals: job metadata (title, full description, hourly rate or fixed budget, experience level, project length, hours/week, category, required skills, posting time and link), competition metrics (exact proposal counts, interviews, invites, hires, positions to fill), client metrics (location, payment-verified status, historical spend, hires, active contracts/hours billed, rating and reviews, company size, account age, indicators like AI-written posts), job requirement constraints (accepted freelancer countries, minimum client metrics, English level, portfolio requirement), and a computed hiring score (0–100%) with human-readable reasons and per-factor breakdown. The Actor runs scheduled checks with an only-new mode, supports advanced filtering (competition thresholds, client filters, job-type and Upwork filters), can partition large searches to cover beyond Upwork’s per-search limits, and can send alerts to communication endpoints (Discord, Slack, Telegram, generic webhooks).\n\n## Use cases\n\n- Freelancers bidding early on high-probability Upwork jobs and reducing wasted application credits.\n- Agencies monitoring multiple niches and routing high-scoring leads to team channels.\n- Lead generation and sales teams finding companies currently hiring for services.\n- Job boards, newsletters, and SaaS products ingesting continuous feeds of new Upwork listings.\n- Market researchers tracking demand, budgets, rates, and client behavior over time.\n- Automated agents and workflow automations that score jobs and draft proposals or trigger downstream actions.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-17T20:39:11.405Z",
-      "startedAt": "2026-11-17T20:39:10.327Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Price update.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -1401,54 +1275,41 @@
         }
       }
     },
-    "id": "divYURQzqPyKfwQex",
+    "stats": {
+      "totalUsers": 4,
+      "totalRuns": 15664,
+      "totalUsers7Days": 3,
+      "totalUsers30Days": 4,
+      "totalUsers90Days": 4,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/upwork-jobs-scraper"
   },
   {
+    "id": "Bi77fVeACnQbsw8so",
     "title": "Booking.com Scraper & Hotel Price Tracker",
     "name": "booking-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 6,
-      "totalRuns": 25,
-      "totalUsers": 2,
-      "totalUsers7Days": 1,
-      "totalUsers30Days": 1,
-      "totalUsers90Days": 1,
-      "lastRunStartedAt": "2026-11-21T17:24:36.379Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 5,
-        "TIMED-OUT": 0,
-        "TOTAL": 5
-      }
-    },
     "description": "Scrape Booking.com hotels with the real price for your dates: cities, search links or hotel links, thousands per city. Stars, reviews, room, free cancellation, deals, location. Price calendars over many dates and price-change alerts for hotel revenue, travel and price monitoring.",
-    "categories": [
-      "TRAVEL",
-      "REAL_ESTATE",
-      "ECOMMERCE"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/5B_IiundrDj03460b6lM3GM9I6i-Kfn0RDJJRBvAx8g/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItQmk3N2ZWZUFDblFic3c4c28tOTF2S1lhSHZURy1Ib3RlbF9Cb29raW5nX0tleV9JY29uLnBuZw.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "TRACK_PRODUCTS_AND_PRICES",
+      "EXTRACT_TRAVEL_AND_HOSPITALITY_PRICING",
+      "TRAVEL_AND_HOSPITALITY",
+      "BOOKING_COM",
+      "PLACES",
+      "REVIEWS",
+      "SEARCH_RESULTS",
+      "RUN"
+    ],
+    "readmeSummary": "## Booking.com Scraper & Hotel Price Tracker\n\nA scraper and hotel price tracker for Booking.com that returns stay-specific, real quoted prices and structured hotel metadata for given destinations, Booking search links, or hotel links/IDs. The Actor queries Booking's search service directly (no browser, no login, no cookies), batches requests for many properties, and produces one row per hotel per stay (one row per check-in date when pricing calendars are used). Output data include total and per-night pricing for the exact dates and guest configuration, pre-discount price and discount amount, taxes/fees excluded, price in hotel currency, availability status, basic room/rate summary, free-cancellation deadline and meal plan indicators, deal flags, property type and star rating, review score and counts, location metadata (address, district, coordinates, distance to center, nearest transport), main photo, rank in search results, and — when tracking is enabled — previous price, price change amount and percent, and a status indicating new/up/down/same availability. Technical capabilities include multi-date price calendars (up to many check-in dates per run), deduplication of the same hotel/stay across searches, price-change tracking between runs (with option to deliver only changed rows), large-scale destination scraping (thousands of properties per city, configurable limits), and parallelized requests to Booking's search service for fast runs.\n\n## Use cases\n\n- Monitor competitor rates and availability for the next 30/60/90 days for revenue management and rate parity checks.  \n- Generate price calendars across many check-in dates to analyze seasonal or day-to-day price variation.  \n- Track price changes over time for specific hotels or competitor sets and receive only changed prices.  \n- Price specific hotels by link or ID for rate checks, competitor monitoring, and automated alerts.  \n- Find large discounts, limited-time deals and rate differentials for travel deal sites and newsletters.  \n- Aggregate prices, occupancy signals and review metrics by district for short-term rental and real estate analysis.  \n- Provide availability and prices across many destinations and dates for travel agencies, tour operators, and travel apps in a chosen currency.  \n- Supply hotel price lookups for AI agents and automation workflows.  \n- Support research and analysis of hotel supply, prices and quality metrics per city over time.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-17T16:57:23.049Z",
-      "startedAt": "2026-11-17T16:57:21.974Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -1486,54 +1347,43 @@
         }
       }
     },
-    "id": "Bi77fVeACnQbsw8so",
-    "url": "https://apify.com/panix/booking-scraper"
-  },
-  {
-    "title": "Google News Scraper & Monitor: Real Links, Text, New Only",
-    "name": "google-news-scraper",
-    "username": "panix",
     "stats": {
-      "totalBuilds": 5,
-      "totalRuns": 85,
       "totalUsers": 2,
+      "totalRuns": 29,
       "totalUsers7Days": 1,
       "totalUsers30Days": 1,
       "totalUsers90Days": 1,
-      "lastRunStartedAt": "2026-11-21T16:50:38.173Z",
-      "actorReviewCount": 0,
       "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 7,
-        "TIMED-OUT": 0,
-        "TOTAL": 7
-      }
+      "actorReviewCount": 0
     },
+    "url": "https://apify.com/panix/booking-scraper"
+  },
+  {
+    "id": "etgfE9z2EXVfBOL4b",
+    "title": "Google News Scraper & Monitor: Real Links, Text, New Only",
+    "name": "google-news-scraper",
+    "username": "panix",
     "description": "Get Google News articles by keyword, topic or place with the real publisher link, source, date and related coverage. Add article text, or get only new articles since your last run. Schedule it for news alerts and AI agents. No login.",
-    "categories": [
-      "NEWS",
-      "SEO_TOOLS",
-      "MARKETING"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/DnDpmrxmdUv6wc0H9lkaD-5JxrUh71P4ti6QttwlgsQ/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItZXRnZkU5ejJFWFZmQk9MNGItQWJOMnJQSlVnUy1OZXdzX1JlZnJlc2hfTm90aWZpY2F0aW9uX0ljb24ucG5n.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "BRAND_MONITORING",
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "COLLECT_NEWS_AND_ARTICLES",
+      "NEWS_AND_ARTICLES",
+      "SEARCH_ENGINES_AND_SEO",
+      "GOOGLE",
+      "NEWS_ARTICLES",
+      "SEARCH_RESULTS",
+      "AI_TOOLS",
+      "RUN"
+    ],
+    "readmeSummary": "## Google News Scraper & Monitor\n\nA Google News scraping and monitoring Actor that queries Google News editions across countries and languages to deliver structured news records: headlines, publisher names, publish times, the publisher's real article URLs (not Google redirects), and the original Google News links. It supports keyword, topic and local (city/region) search, time-range filtering and publisher inclusion/exclusion; can operate as a monitoring feed that remembers past results and returns only newly discovered articles; can optionally fetch full article text and metadata (author, images, word count, language, page date) when available; resolves and de-duplicates results across searches and splits date ranges to retrieve beyond Google’s ~100-item-per-request limit; uses Google News public feeds as the source and falls back to a proxy if direct requests are refused. Outputs include per-article structured records, related-coverage groups for stories found under multiple outlets, and per-search summaries with counts, duplicates and error indicators.\n\n## Use cases\n\n- PR and brand monitoring: alerts when a company, product or executive appears in the news, with publisher attribution and real links.  \n- LLM agents and retrieval-augmented generation (RAG): fresh news feeds and optional clean article text for AI pipelines and agents.  \n- Finance and trading research: scheduled news per ticker or company with exact publish times and newest-first ordering.  \n- SEO, content discovery and newsletters: discover outlet coverage, story grouping and topical headlines.  \n- Competitor and market research: monitor rivals, regulators or industries across countries and languages.  \n- Journalism, research and analysis: collect and merge coverage of an event over days or weeks into one structured stream.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-15T16:20:17.925Z",
-      "startedAt": "2026-11-15T16:20:17.043Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -1596,54 +1446,45 @@
         }
       }
     },
-    "id": "etgfE9z2EXVfBOL4b",
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 89,
+      "totalUsers7Days": 1,
+      "totalUsers30Days": 1,
+      "totalUsers90Days": 1,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/google-news-scraper"
   },
   {
+    "id": "e8csro18wT7DuOTya",
     "title": "YouTube Scraper: Search, Channels, Shorts & Video Details",
     "name": "youtube-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 5,
-      "totalRuns": 71,
-      "totalUsers": 3,
-      "totalUsers7Days": 2,
-      "totalUsers30Days": 2,
-      "totalUsers90Days": 2,
-      "lastRunStartedAt": "2026-11-22T03:13:49.023Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 17,
-        "TIMED-OUT": 0,
-        "TOTAL": 17
-      }
-    },
     "description": "Scrape YouTube search, channels, Shorts, live streams, playlists and hashtags with likes, exact views, upload date, duration, tags, category, chapters, comments count and subscribers. No API key or quota. For influencer research, SEO, competitor tracking and datasets.",
-    "categories": [
-      "SOCIAL_MEDIA",
-      "VIDEOS",
-      "MARKETING"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/Bbtx2rqOtkdMm3wMrH2ot8RLm8SrcS2OY4nd4Qjs-VY/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItZThjc3JvMTh3VDdEdU9UeWEtYUNXaHdTMW05MC1WaWRlb19BbmFseXRpY3NfU2VhcmNoX0ljb24ucG5n.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "GENERATE_LEADS",
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "INFLUENCER_AND_CREATOR_OUTREACH",
+      "DISCOVER_AND_PROFILE_CREATORS",
+      "SOCIAL_MEDIA",
+      "YOUTUBE",
+      "PROFILES",
+      "SEARCH_RESULTS",
+      "SOCIAL_POSTS",
+      "VIDEOS",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## YouTube Scraper\n\nA web scraper for YouTube that extracts detailed, structured video, channel, playlist, hashtag and search-result metadata from public pages without using the YouTube API or a browser; it performs fast HTTP requests, rotates IPs with residential fallback, deduplicates results across inputs, and supports deep-search re-runs to gather beyond standard search limits. Outputs are row-based records that include exact numeric engagement metrics (views, likes, comment counts), exact upload timestamps or date-precision indicators, durations (seconds and formatted), tags, hashtags, categories, chapters, full descriptions and description links, thumbnails, type/flag indicators for Shorts, live/upcoming or members-only content, channel-level metadata (subscriber counts, total views, video counts, join date, country, links, verification), playlist summaries, and source/search context; it also offers a list-only mode for cheaper, faster title/view/link harvesting and features useful for scheduled monitoring and large-scale dataset building.\n\n## Use cases\n\n- Finding influencers and creators for a niche and comparing channels by subscribers and engagement (likes/comments per view).  \n- Keyword and niche research: discover which titles, tags, hashtags, durations and chapters rank for a search term and how rankings vary by country.  \n- Collecting every video on a topic or from specified channels within a date window for research or journalism.  \n- Building datasets for analytics, recommendations or AI/LLM/RAG pipelines (video metadata, descriptions, channel metadata; pair with transcript scraping for spoken text).  \n- Brand monitoring and media buying: scheduled checks for new videos about a brand or from watched channels.  \n- Channel audits and competitive analysis: top videos, most popular videos per channel, channel summaries (subscribers, total views, video counts, joined date).",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-05T17:47:37.660Z",
-      "startedAt": "2026-11-05T17:47:36.833Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -1756,54 +1597,41 @@
         }
       }
     },
-    "id": "e8csro18wT7DuOTya",
+    "stats": {
+      "totalUsers": 3,
+      "totalRuns": 75,
+      "totalUsers7Days": 2,
+      "totalUsers30Days": 2,
+      "totalUsers90Days": 2,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/youtube-scraper"
   },
   {
+    "id": "QFbB8gltIIJf0yXxH",
     "title": "AliExpress Search Scraper: Prices, Sold Counts & Ratings",
     "name": "aliexpress-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 8,
-      "totalRuns": 100,
-      "totalUsers": 3,
-      "totalUsers7Days": 3,
-      "totalUsers30Days": 3,
-      "totalUsers90Days": 3,
-      "lastRunStartedAt": "2026-11-22T09:46:33.276Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 1,
-        "SUCCEEDED": 23,
-        "TIMED-OUT": 0,
-        "TOTAL": 24
-      }
-    },
     "description": "Scrape AliExpress search results and categories: price, discount, exact sold count, rating, delivery estimate, ships-from, Choice and sponsored flags, rank and listing date, for 60 countries. For dropshipping product research, price tracking and trend analysis.",
-    "categories": [
-      "ECOMMERCE",
-      "LEAD_GENERATION",
-      "AUTOMATION"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/B4Kbo9Bn62U1WE2CSUFRs0vDq29WDq59uVONfn9QBgM/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItUUZiQjhnbHRJSUpmMHlYeEgtN2dFNXRabUR3dC1FY29tbWVyY2VfQW5hbHl0aWNzX1Nob3BwaW5nX0JhZ19JY29uLnBuZw.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "TRACK_PRODUCTS_AND_PRICES",
+      "ECOMMERCE",
+      "ALIEXPRESS",
+      "PRODUCTS",
+      "SEARCH_RESULTS",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## AliExpress Search Scraper (panix/aliexpress-scraper)\n\nA scraper that converts AliExpress search and category result pages into structured product records: market-aware prices and currencies, price-before-discount and discount percent, exact sold counts (numeric order totals), product ratings, ships-from country and delivery time estimates, promotional flags (choice/sponsored/new-shopper deals), listing date and age, search position/ranking, product images, and watchlist change metadata (new vs price-changed with previous-price and change percent). It operates via plain HTTP requests (no full browser), performs IP rotation with retries and residential fallback to handle blocking, de-duplicates repeated listings, supports market simulation across multiple ship-to countries/currencies/languages, remembers watchlist state across runs for change detection, and returns high-throughput, card-level catalog data suitable for ranking, trend analysis and automated pipelines.\n\n## Use cases\n\n- Find high-demand or best-selling products and suppliers for dropshipping and store import decisions (price, orders, delivery time).\n- Source and compare product prices across markets for e-commerce sellers (Amazon, TikTok Shop, marketplaces).\n- Track daily new products and price drops for price trackers and deal sites via scheduled runs/watchlists.\n- Measure niche demand and market trends using exact order counts, listing dates and search-rank history.\n- Build datasets for agencies, BI, spreadsheets or AI/RAG pipelines (structured product metadata, market-specific pricing).\n- Monitor search ranking and sponsored placement changes for competitive analysis and catalog optimization.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-05T08:42:33.476Z",
-      "startedAt": "2026-11-05T08:42:32.678Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -1841,54 +1669,41 @@
         }
       }
     },
-    "id": "QFbB8gltIIJf0yXxH",
+    "stats": {
+      "totalUsers": 5,
+      "totalRuns": 111,
+      "totalUsers7Days": 2,
+      "totalUsers30Days": 4,
+      "totalUsers90Days": 4,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/aliexpress-scraper"
   },
   {
+    "id": "Mpc1jzWwx0dyN4hf2",
     "title": "ATS Jobs Scraper: Greenhouse, Lever, Workday +15",
     "name": "ats-jobs-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 8,
-      "totalRuns": 77,
-      "totalUsers": 2,
-      "totalUsers7Days": 1,
-      "totalUsers30Days": 1,
-      "totalUsers90Days": 1,
-      "lastRunStartedAt": "2026-11-21T22:04:33.416Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 21,
-        "TIMED-OUT": 0,
-        "TOTAL": 21
-      }
-    },
     "description": "Scrape every open job from company career sites on Greenhouse, Lever, Ashby, Workday, SmartRecruiters, Workable and 12 more ATS. Parsed salary, location, remote type and seniority in one schema. For job boards, recruiting, sales leads, hiring-trend research and new-job alerts.",
-    "categories": [
-      "JOBS",
-      "LEAD_GENERATION",
-      "AUTOMATION"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/rnPqBODr-wPA5QZsKpXBF2tEwErdqxDj2IX4vH0nS5o/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItTXBjMWp6V3d4MGR5TjRoZjItWG9NajVHbE1sai1HZW1pbmlfR2VuZXJhdGVkX0ltYWdlX3JsZ2VrMXJsZ2VrMXJsZ2UuanBn.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "GENERATE_LEADS",
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "BUILD_B2B_PROSPECT_LISTS",
+      "B2B_AND_COMPANY_DATA",
+      "JOB_PLATFORMS",
+      "JOB_LISTINGS",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## ATS Jobs Scraper\n\nA scraper that discovers and reads company career sites and applicant tracking system (ATS) job feeds across 18 major ATS platforms, normalizes every open job into a single schema, and outputs structured job data for analytics and automation. Core functions: find a company's job board from a name, website or board link; crawl Greenhouse, Lever, Workday, SmartRecruiters, Workable, Recruitee, Personio, Teamtailor, BambooHR, Breezy HR, Rippling, Gem, Pinpoint, HireHive, Polymer, Manatal, Ashby and Oracle Cloud HCM; extract one record per job with title, company, posting and update timestamps, full job description (personal emails and phone numbers removed), parsed salary (min/max, currency, period and annualized figure), workplace type (remote/hybrid/onsite and remote regions), geographic parsing (city, region, country, coordinates, time zone), employment type, seniority, job function, skills, experience and education signals, visa sponsorship flag, stable job identifiers, board-specific metadata, and monitoring metadata for new/closed/reposted jobs and per-company hiring summaries. Technical features include a unified schema across ATSs, structured pay extraction and normalization, geocoding via a large gazetteer, splitting and merging of large boards (e.g., Workday) to return complete listings, polite request throttling and retries, and content parsing for description language and skill extraction.\n\n## Use cases\n\n- Populate niche job boards and newsletters with fresh employer listings and expire closed roles.  \n- Recruiters and sourcers monitoring target companies for new openings and changes.  \n- Sales, RevOps and growth teams using hiring activity as a buying signal (new teams, geographies, leadership hires).  \n- Job seekers and career researchers tracking filtered openings by role, location and pay.  \n- Analysts and investors measuring hiring velocity, remote mix and pay bands across portfolios.  \n- Build AI and retrieval-augmented pipelines that use normalized job descriptions, stable IDs and parsed metadata for search, clustering and downstream ML.  \n- Generate per-account hiring summaries: counts of open jobs, recent hires, long-open roles, top locations, functions, seniority and pay ranges.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-01T19:12:58.761Z",
-      "startedAt": "2026-11-01T19:12:56.748Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -1951,54 +1766,45 @@
         }
       }
     },
-    "id": "Mpc1jzWwx0dyN4hf2",
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 80,
+      "totalUsers7Days": 1,
+      "totalUsers30Days": 1,
+      "totalUsers90Days": 1,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/ats-jobs-scraper"
   },
   {
+    "id": "AYzuJzKbH29YTXkmT",
     "title": "Airbnb Scraper: Listings, Prices, Reviews & Calendar",
     "name": "airbnb-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 3,
-      "totalRuns": 142,
-      "totalUsers": 3,
-      "totalUsers7Days": 2,
-      "totalUsers30Days": 2,
-      "totalUsers90Days": 2,
-      "lastRunStartedAt": "2026-11-21T15:26:38.143Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 113,
-        "TIMED-OUT": 0,
-        "TOTAL": 113
-      }
-    },
     "description": "Scrape Airbnb listings without login: price for your dates, rating, beds, location, photos, host, amenities, house rules, availability calendar and guest reviews. Splits big cities into map areas for thousands of listings. For short-term rental market research, pricing and travel apps.",
-    "categories": [
-      "TRAVEL",
-      "REAL_ESTATE",
-      "ECOMMERCE"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/cASU03bPVbJyxoQelsmd74hPuKWGjtgdo5oCuAPjlWY/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItQVl6dUp6S2JIMjlZVFhrbVQtTGUybTY2czRjOS1Ib21lX1BsYW5uaW5nX0ljb24ucG5n.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "TRACK_PRODUCTS_AND_PRICES",
+      "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
+      "TRAVEL_AND_HOSPITALITY",
+      "AIRBNB",
+      "PLACES",
+      "PROFILES",
+      "REAL_ESTATE_LISTINGS",
+      "REVIEWS",
+      "SEARCH_RESULTS",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## Airbnb Scraper\n\nA web scraper for Airbnb that extracts structured listing and review records: search-level prices for specified dates (total, per-night, discounts and fee breakdowns, currency), ratings and review counts, listing metadata (bedrooms, beds, baths, guest capacity), location coordinates, photos and badges, full listing-page details (description, amenities, sleeping arrangements, host profile and registration numbers), day-by-day availability calendars with occupancy summaries, and guest reviews with ratings, dates, languages and host responses. It crawls Airbnb public search and listing pages, splits large map areas to discover thousands of results and merges duplicates, optionally opens listing pages to collect detailed fields, parses price components as numeric values, and performs HTTP-based scraping with retry and residential-IP fallbacks to maximize coverage. Outputs are structured rows: one record per listing and one per review, suitable for market analysis, pricing engines and large-scale data extraction.\n\n## Use cases\n\n- Market sizing and short-term rental investment analysis: supply, prices, ratings and occupancy across cities or neighborhoods.  \n- Competitor research and pricing comparisons for hosts and property managers.  \n- Pricing and revenue-management systems: scheduled nightly prices, discounts and fee breakdowns for given dates and guest counts.  \n- Travel apps, agencies and comparison services: listing names, photos, coordinates, prices and ratings for destinations.  \n- Urban research and planning: counts of entire homes vs. rooms, registration numbers, hosts with multiple listings, price by area.  \n- Review and sentiment analysis: bulk guest reviews with stars, dates, languages and host replies.  \n- Integration into AI agents and RAG pipelines for automated queries and downstream analysis.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-08T14:33:23.101Z",
-      "startedAt": "2026-11-08T14:33:21.996Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -2111,54 +1917,44 @@
         }
       }
     },
-    "id": "AYzuJzKbH29YTXkmT",
+    "stats": {
+      "totalUsers": 3,
+      "totalRuns": 146,
+      "totalUsers7Days": 2,
+      "totalUsers30Days": 2,
+      "totalUsers90Days": 2,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/airbnb-scraper"
   },
   {
+    "id": "jjveUOgLc6d0OOUpz",
     "title": "YouTube Comments Scraper: Replies, Shorts & Channels",
     "name": "youtube-comments-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 5,
-      "totalRuns": 50,
-      "totalUsers": 2,
-      "totalUsers7Days": 1,
-      "totalUsers30Days": 1,
-      "totalUsers90Days": 1,
-      "lastRunStartedAt": "2026-11-21T13:54:35.626Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 13,
-        "TIMED-OUT": 0,
-        "TOTAL": 13
-      }
-    },
     "description": "Scrape YouTube comments and replies from videos, Shorts, channels, playlists or searches: likes, pinned and creator-heart flags, authors, video title. Keyword, likes and date filters, only-new monitoring. No API key. For brand monitoring, sentiment analysis and research.",
-    "categories": [
-      "SOCIAL_MEDIA",
-      "VIDEOS",
-      "FOR_CREATORS"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/lL751k-vV3qrm1U1O3TjrfJQfimoe7RA7cRssMSLO6Q/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3Itamp2ZVVPZ0xjNmQwT09VcHotUXdiRFJPeVBNSS1IZWFydF9fQ2hhdF9fYW5kX1Bpbl9JY29uLnBuZw.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "BRAND_MONITORING",
+      "ANALYZE_SENTIMENT",
+      "TRACK_ONLINE_CONVERSATIONS_AND_ENGAGEMENT",
+      "SOCIAL_MEDIA",
+      "YOUTUBE",
+      "COMMENTS",
+      "PROFILES",
+      "VIDEOS",
+      "AI_TOOLS",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## YouTube Comments Scraper\n\nA scraper for harvesting YouTube comments, replies and threads from videos, Shorts, live-stream replays, whole channels, playlists and search results; it reads YouTube like a logged-out visitor (no Google API key or account required) and produces per-comment rows containing comment text, author metadata, like and reply counts, pinned/hearted/edited flags, time labels and a direct comment link alongside video context (title, type, channel, views, likes and exact comment count). The Actor preserves thread structure by placing replies after their parent with optional per-comment reply caps, supports Top-or-Newest ordering and deep pagination beyond YouTube’s Top limit, applies keyword, engagement and date filters before returning results, and supports scheduled monitoring that returns only comments posted since the previous run. Technical keywords: YouTube comment scraping, replies and threads, Shorts scraping, channel and playlist harvesting, search-result scraping, comment metadata, video context, pagination (Top → Newest), reply caps, filters (keyword / likes / published-after), scheduled incremental monitoring, HTTP scraping (no browser).\n\n## Use cases\n\n- Brand and social media monitoring: track mentions under review and launch videos on a schedule (daily/weekly).\n- Market and product research: collect feedback, feature requests and complaints from comment sections at scale.\n- Sentiment analysis and AI/LLM teams: use comment text plus likes and thread context for training data, classification or retrieval-augmented tasks.\n- Creators and agencies: export channel comments to find top-liked questions, identify pinned/hearted interactions and spot repeat commenters.\n- Influencer marketing: assess audience reaction under sponsored or review videos before engagement.\n- Academic and media research: study public discussion around news, politics, music and games with dates and engagement metrics.\n- Moderation and trust & safety: scheduled retrieval of new comments for spam, abuse or policy-violation detection.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-08T13:04:49.007Z",
-      "startedAt": "2026-11-08T13:04:48.321Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -2196,54 +1992,46 @@
         }
       }
     },
-    "id": "jjveUOgLc6d0OOUpz",
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 63,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/youtube-comments-scraper"
   },
   {
+    "id": "Jmx91hrhtNavuG1p9",
     "title": "Instagram Reel Transcript: Speech-to-Text, Subtitles & Stats",
     "name": "instagram-reel-transcript",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 10,
-      "totalRuns": 55,
-      "totalUsers": 2,
-      "totalUsers7Days": 1,
-      "totalUsers30Days": 2,
-      "totalUsers90Days": 2,
-      "lastRunStartedAt": "2026-11-21T15:48:33.973Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 20,
-        "TIMED-OUT": 0,
-        "TOTAL": 20
-      }
-    },
     "description": "Transcribe public Instagram reels to text without login or API key: spoken words, hook, language, timed segments, SRT/VTT subtitles, free English translation, plus plays, likes and caption. For content research, influencer marketing, social listening and AI/RAG pipelines.",
-    "categories": [
-      "SOCIAL_MEDIA",
-      "AI",
-      "VIDEOS"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/CENIRIC3NURRNtfhwYGaTPgpvCPIt_7q_F6d0ulSCcw/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItSm14OTFocmh0TmF2dUcxcDktbHZiVUhpd1VNRi1HZW1pbmlfR2VuZXJhdGVkX0ltYWdlXzJxMWJzeDJxMWJzeDJxMWIuanBn.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "BUILD_AI_TRAINING_DATA",
+      "EXTRACT_VIDEO_TRANSCRIPTS_AND_CAPTIONS",
+      "AI_AND_ML",
+      "SOCIAL_MEDIA",
+      "INSTAGRAM",
+      "PROFILES",
+      "SOCIAL_POSTS",
+      "TRANSCRIPTS",
+      "VIDEOS",
+      "AI_TOOLS",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## Instagram Reel Transcript\n\nA speech-to-text Actor that transcribes Instagram Reels audio into searchable text and structured metadata: it performs automatic language detection and speech-to-text (OpenAI Whisper models), extracts the opening hook and full transcript, counts words and speech seconds, generates timed sentence segments, optional word-level timestamps, and produces SRT/VTT subtitle files and English translations from 99 languages. The Actor also harvests reel context and performance metadata (creator, posted date, duration, plays/likes/comments, caption, hashtags, mentions, collaborators, audio track, and thumbnail/video/audio links), detects music-only content to flag non-speech items, supports a higher-accuracy transcription mode for noisy or accented audio, and accepts reel links, short codes or usernames to process individual reels or a creator’s newest public reels.\n\n## Use cases\n\n- Content creators and social media managers: extract hooks, collect spoken lines from top reels, and repurpose spoken content into blog posts, threads and newsletters.  \n- Marketing and brand teams: monitor competitors’ and influencers’ spoken mentions of products, prices and offers.  \n- Agencies and influencer platforms: vet creators by spoken content, confirm brand mentions in sponsored reels and report on campaign messaging.  \n- Researchers and journalists: build timestamped datasets of spoken content from news outlets, politicians and public figures for quoting and analysis.  \n- AI and retrieval-augmented generation builders: convert reel audio into transcripts for vector databases, chatbots and summarizers.  \n- Accessibility and localization teams: generate subtitles (SRT/VTT), word-level timings and free English translations for international reels.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-07T15:02:46.783Z",
-      "startedAt": "2026-11-07T15:02:46.380Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -2331,54 +2119,46 @@
         }
       }
     },
-    "id": "Jmx91hrhtNavuG1p9",
+    "stats": {
+      "totalUsers": 5,
+      "totalRuns": 73,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 2,
+      "totalUsers90Days": 2,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/instagram-reel-transcript"
   },
   {
+    "id": "M3lpc4o1O12qpfH3F",
     "title": "Walmart Scraper: Products, Prices, Reviews & Price Tracker",
     "name": "walmart-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 6,
-      "totalRuns": 55,
-      "totalUsers": 2,
-      "totalUsers7Days": 1,
-      "totalUsers30Days": 1,
-      "totalUsers90Days": 1,
-      "lastRunStartedAt": "2026-11-21T17:48:32.686Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 14,
-        "TIMED-OUT": 0,
-        "TOTAL": 14
-      }
-    },
     "description": "Scrape Walmart products and reviews without login: price, was-price, seller, stock, UPC, specs, every variant with its price, rating breakdown, store aisle, pickup and delivery. From searches, categories, deals, item IDs or links. Price tracking for sellers, brands and price monitoring.",
-    "categories": [
-      "ECOMMERCE",
-      "LEAD_GENERATION",
-      "AUTOMATION"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/YkN4MwrK2yrXHCds1CYVhOF-gu_8oO7DDiZ3_pJ0HsM/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItTTNscGM0bzFPMTJxcGZIM0YtQjc0UnpMeGVNRy1HZW1pbmlfR2VuZXJhdGVkX0ltYWdlX3lpOGcyOXlpOGcyOXlpOGcuanBn.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "TRACK_PRODUCTS_AND_PRICES",
+      "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
+      "ECOMMERCE",
+      "WALMART",
+      "COMPANY_DATA",
+      "PLACES",
+      "PRODUCTS",
+      "PROFILES",
+      "REVIEWS",
+      "SEARCH_RESULTS",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## Walmart Scraper\n\nA Walmart-focused web scraper that extracts product catalog data, pricing and price-change history, stock and fulfillment details, seller information, customer reviews and review highlights from Walmart.com search results, category and deals pages, product links and item ID lists. Technical capabilities include reading public HTML (no login or Walmart API key required), optional product-page crawling or lightweight search-card scraping, per-variant price and stock extraction, rating and star-breakdown extraction, collection of review text and metadata as separate records, review sorting and star/verified filters, extraction of unit prices, UPCs, specifications, images, category paths, store aisle and location-specific availability, and scheduled price/stock tracking with run-to-run change detection. The Actor includes request resilience for blocked pages via IP rotation and retries, produces one product record per item and one review record per review (with comparative change data when tracking is enabled), and is optimized for fast, non-browser HTTP scraping of Walmart public pages.\n\n## Use cases\n\n- Competitor price, rollback and stock monitoring for brands and marketplace sellers  \n- Scheduled price monitoring and repricing feeds for repricing and price-monitoring tools  \n- Product research, arbitrage and dropshipping analysis across Amazon vs Walmart using UPCs, prices and sales signals  \n- Category, assortment and private-label analysis for retail and CPG analytics (unit prices, variants, specifications)  \n- Review and sentiment analysis with large-scale review text collection, star breakdowns, verified-purchase filtering and review highlights  \n- Catalog and comparison site ingestion of titles, descriptions, images, UPCs, variants and specifications  \n- Integration into AI agents and RAG pipelines that consume review highlights, review text and product metadata for downstream analytics",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-07T17:25:56.916Z",
-      "startedAt": "2026-11-07T17:25:56.186Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing (product price covers residential retries when Walmart blocks).",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -2466,54 +2246,47 @@
         }
       }
     },
-    "id": "M3lpc4o1O12qpfH3F",
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 59,
+      "totalUsers7Days": 1,
+      "totalUsers30Days": 1,
+      "totalUsers90Days": 1,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/walmart-scraper"
   },
   {
+    "id": "qPtPxjO6DJNsAnZdF",
     "title": "Pinterest Scraper: Pins, Boards, Profiles & Search",
     "name": "pinterest-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 7,
-      "totalRuns": 43,
-      "totalUsers": 2,
-      "totalUsers7Days": 2,
-      "totalUsers30Days": 2,
-      "totalUsers90Days": 2,
-      "lastRunStartedAt": "2026-11-21T22:40:33.231Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 16,
-        "TIMED-OUT": 0,
-        "TOTAL": 16
-      }
-    },
     "description": "Scrape Pinterest pins, video pins, boards and profiles by keyword or link, no login: real pin links, saves, outbound links, product prices, monthly views, keyword suggestions. Free date, saves and domain filters, only-new-pins monitoring. For e-commerce, SEO and social media marketing.",
-    "categories": [
-      "SOCIAL_MEDIA",
-      "FOR_CREATORS",
-      "MARKETING"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/Utq3Y0fKvk_UlzCap6hhmPSFqY4jrnqM0cIkEqHGScQ/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItcVB0UHhqTzZESk5zQW5aZEYtc3VNVThlMjRycC1SZWRfTG9jYXRpb25fR2FsbGVyeV9JY29uLnBuZw.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "TRACK_PRODUCTS_AND_PRICES",
+      "TRACK_TRENDS",
+      "AI_AND_ML",
+      "ECOMMERCE",
+      "SOCIAL_MEDIA",
+      "PINTEREST",
+      "PRODUCTS",
+      "PROFILES",
+      "SEARCH_RESULTS",
+      "SEO_ANALYTICS",
+      "SOCIAL_POSTS",
+      "VIDEOS",
+      "RUN"
+    ],
+    "readmeSummary": "## Pinterest Scraper (panix/pinterest-scraper)\n\nA Pinterest scraping Actor that obtains pins, video pins, boards, profiles and keyword suggestions via logged-out page scraping; it extracts engagement metrics (saves, reactions, comment and share counts), outbound links and domains, shopping data (product name, price, currency, stock, rich-pin type), profile analytics (followers, monthly views/reach, pin/board counts, website verification, merchant flag), full-size image URLs, thumbnails, image dimensions and dominant color, image signature, video HLS streams and duration, Pinterest topic labels, hashtags/interest tags, search rank/position and the originating query/source. The Actor resolves Pinterest’s encoded pin IDs by looking up boards and creators to recover working pin links and counts, supports page-by-page keyword and link crawling, applies configurable filters (date ranges, engagement minima, creator follower thresholds, media type, outbound-link/domain filters, product-only and promoted-pin exclusion), and offers scheduled monitoring that can return only newly found pins. It runs as HTTP scraping (no browser, no login/cookies/API key) using datacenter proxies and outputs row-oriented structured data for pins, boards, profiles and keyword suggestions suitable for content research, trend tracking, shopping/product discovery, and ML/AI data ingestion.\n\n## Use cases\n\n- E-commerce and Etsy/Shopify sellers: find pins sending traffic to shops, capture product names, prices and save counts for competitor/product research.  \n- Social media and content marketers: identify pin formats and titles that drive saves, use keyword suggestions and track competitor pin activity.  \n- SEO and keyword research: collect Pinterest autocomplete suggestions, topic labels and related topics for keyword discovery.  \n- Influencer and creator research: compare profiles by followers, monthly views, pin counts and recent activity.  \n- Trend and product research: monitor what is pinned for seasonal or topical queries with dates, saves and merchant links.  \n- Designers and moodboards: gather full-size images, dominant colors and board contexts for style curation.  \n- Data and AI teams: harvest image URLs, titles, descriptions, alt text, topic labels and structured metadata for training datasets or retrieval-augmented generation.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-07T22:08:50.219Z",
-      "startedAt": "2026-11-07T22:08:49.333Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Price update.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -2626,54 +2399,43 @@
         }
       }
     },
-    "id": "qPtPxjO6DJNsAnZdF",
+    "stats": {
+      "totalUsers": 11,
+      "totalRuns": 4088,
+      "totalUsers7Days": 4,
+      "totalUsers30Days": 7,
+      "totalUsers90Days": 7,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/pinterest-scraper"
   },
   {
+    "id": "jIXfeVybUbtJZr7se",
     "title": "LinkedIn Ad Library Scraper: Ads, Impressions & Targeting",
     "name": "linkedin-ad-library-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 4,
-      "totalRuns": 35,
-      "totalUsers": 1,
-      "totalUsers7Days": 0,
-      "totalUsers30Days": 0,
-      "totalUsers90Days": 0,
-      "lastRunStartedAt": "2026-11-21T16:06:33.035Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 12,
-        "TIMED-OUT": 0,
-        "TOTAL": 12
-      }
-    },
     "description": "See every ad a company runs on LinkedIn: ad text, images, videos, click-through links with UTM campaign tags and who paid, from the official LinkedIn Ad Library. EU ads add run dates, impressions, countries and targeting. Track new competitor ads. No login.",
-    "categories": [
-      "MARKETING",
-      "LEAD_GENERATION",
-      "SOCIAL_MEDIA"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/IxH2ClWa8lgKwD0yCVq739UeQ6srsN4jsYfP78h8D4c/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItaklYZmVWeWJVYnRKWnI3c2UtUmdvcVRKTDdEMC1MaW5rZWRJbl9BZF9BbmFseXRpY3NfU2VhcmNoX0ljb24ucG5n.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "TRACK_COMPETITORS",
+      "B2B_AND_COMPANY_DATA",
+      "SOCIAL_MEDIA",
+      "LINKEDIN",
+      "COMPANY_DATA",
+      "PROFILES",
+      "SOCIAL_POSTS",
+      "VIDEOS",
+      "RUN"
+    ],
+    "readmeSummary": "## LinkedIn Ad Library Scraper\n\nA web-scraping Actor that reads LinkedIn's public Ad Library to collect structured advertising data: advertiser and payer identity, ad format and creative assets (headlines, full ad text, call-to-action, images, videos, carousel cards, event and document ads), click-through links with landing domains and extracted UTM campaign tags, and campaign-level metadata. For ads that LinkedIn publishes under EU transparency rules, the Actor also extracts run dates, impression ranges as numeric bounds, impressions by country, and detailed targeting breakdowns (languages, locations, and which targeting types were used). The Actor discovers ads via advertiser references, keyword searches, payer names or Ad Library links, opens ad detail pages for full creatives and tracking links, normalizes media links and campaign parameters, deduplicates results across searches, produces per-ad records plus per-advertiser summaries (counts, active/longest-running ads, formats, payers, countries, landing domains and UTM campaigns), and uses residential IP pacing and retries to handle LinkedIn bot checks while applying additional filters (country, date range, ad formats, impression thresholds, targeting includes/excludes) and a “only new ads” watchlist for incremental runs.\n\n## Use cases\n\n- Competitive intelligence: collect every ad a competitor runs with copy, creatives and landing pages.\n- Campaign structure analysis: extract UTM tags and landing domains to infer campaign names and sources.\n- European targeting and transparency research: analyze run dates, impression ranges, impressions by country, and targeting types for EU ads.\n- Identify long-running or active ads as signals of effective creatives or offers.\n- New-ad monitoring: scheduled runs that deliver only newly appeared ads.\n- Build swipe files and training datasets: bulk export of B2B ad copy, headlines, CTAs and creatives.\n- Discover advertisers on a topic: keyword searches that surface companies running ads about a subject.\n- Sales intelligence: find companies actively spending on LinkedIn as buying signals.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-13T12:00:19.431Z",
-      "startedAt": "2026-11-13T12:00:18.678Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -2736,54 +2498,46 @@
         }
       }
     },
-    "id": "jIXfeVybUbtJZr7se",
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 39,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/linkedin-ad-library-scraper"
   },
   {
+    "id": "kaXC3YScDGZWcInKV",
     "title": "LinkedIn Company Scraper: Details, Posts & Similar Companies",
     "name": "linkedin-company-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 5,
-      "totalRuns": 36,
-      "totalUsers": 1,
-      "totalUsers7Days": 1,
-      "totalUsers30Days": 1,
-      "totalUsers90Days": 1,
-      "lastRunStartedAt": "2026-11-21T10:58:32.581Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 15,
-        "TIMED-OUT": 0,
-        "TOTAL": 15
-      }
-    },
     "description": "Scrape LinkedIn company pages without login from links, names, IDs or websites: industry, size, headcount, followers, HQ and office addresses, website, specialties, recent posts and similar companies. For lead generation, CRM enrichment, sales prospecting and market research.",
-    "categories": [
-      "LEAD_GENERATION",
-      "BUSINESS",
-      "JOBS"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/S5BscGUsFP4ZxtnTGPM6xzkP5l-xVvC_mz-PVtn8P5M/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3Ita2FYQzNZU2NER1pXY0luS1YtTFBjS2pIV1pNaS1HZW1pbmlfR2VuZXJhdGVkX0ltYWdlX256czR4aW56czR4aW56czQuanBn.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
+      "ENRICH_COMPANY_PROFILES",
+      "B2B_AND_COMPANY_DATA",
+      "SOCIAL_MEDIA",
+      "LINKEDIN",
+      "COMPANY_DATA",
+      "PLACES",
+      "PRODUCTS",
+      "PROFILES",
+      "SOCIAL_POSTS",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## LinkedIn Company Scraper\n\nA LinkedIn Company Scraper that enriches lists of companies by scraping public LinkedIn company and showcase pages to produce structured company-level data for enrichment, research and automation. It accepts company identifiers such as LinkedIn links, company names, numeric company IDs or corporate websites, performs website-to-LinkedIn lookups and page scraping, discovers lookalike/related pages, and returns profile and activity data: industry, company type and chosen size range plus the exact number of employees reported on LinkedIn, follower counts, founded year, website/domain, description and images, all office locations parsed into address components, recent posts with timestamps and engagement metrics (reactions, comments), related/affiliated pages and product listings, and change-tracking across runs (follower/headcount deltas, new posts, changed fields). Technical capabilities include reading public pages without login, deduplication of similar results, optional expansion from similar pages, scheduling for periodic runs with historical comparisons, proxy-backed retries for blocked requests, and lightweight non-browser HTTP scraping for high-throughput extraction.\n\n## Use cases\n\n- Enrich sales and lead lists with company size, exact LinkedIn headcount, industry, headquarters and website before outreach.  \n- Update CRM and RevOps records on a schedule and detect account growth via follower and headcount change tracking.  \n- Recruiters and HR tech: verify company size, full office-location lists and hiring signals (headcount growth and posting activity).  \n- Investors and market researchers: generate lookalike company lists from LinkedIn \"Similar pages\" and compare competitors’ followers and activity.  \n- Marketing and social media teams: benchmark competitors’ LinkedIn followers, posting cadence and engagement metrics.  \n- Developers and automation/AI agents: supply company-level LinkedIn data to integration pipelines, enrichment workflows and agent tools.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-07T10:26:20.712Z",
-      "startedAt": "2026-11-07T10:26:20.551Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -2821,54 +2575,50 @@
         }
       }
     },
-    "id": "kaXC3YScDGZWcInKV",
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 43,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 1,
+      "totalUsers90Days": 1,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/linkedin-company-scraper"
   },
   {
+    "id": "i8NYNNBzMybk06vQh",
     "title": "Video & Podcast Transcript: Any Link, MP3 or RSS to Text",
     "name": "video-transcript-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 8,
-      "totalRuns": 56,
-      "totalUsers": 1,
-      "totalUsers7Days": 1,
-      "totalUsers30Days": 1,
-      "totalUsers90Days": 1,
-      "lastRunStartedAt": "2026-11-21T18:12:29.626Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 14,
-        "TIMED-OUT": 0,
-        "TOTAL": 14
-      }
-    },
     "description": "Turn public videos and podcasts into text from a link: TikTok, X, Vimeo, YouTube, TED, Loom, SoundCloud and many more sites, MP3/MP4 files, RSS feeds and Apple Podcasts. Captions first, Whisper speech-to-text when none. SRT, VTT, Markdown and RAG chunks for AI, research and n8n.",
-    "categories": [
-      "AI",
-      "VIDEOS",
-      "AUTOMATION"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/LrI57uN1fraif-ha6onoSaRBYDNKoHc6i4OR2cO3naA/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItaThOWU5OQnpNeWJrMDZ2UWgtaThzR09lOGROMS1HZW1pbmlfR2VuZXJhdGVkX0ltYWdlXzhlYXJyMDhlYXJyMDhlYXIuanBn.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "DEVELOPER_TOOLS",
+      "BUILD_AI_TRAINING_DATA",
+      "TRANSFORM_AND_PROCESS_DATA",
+      "EXTRACT_VIDEO_TRANSCRIPTS_AND_CAPTIONS",
+      "PREPARE_DATA_FOR_LLM_AND_RAG",
+      "ENTERTAINMENT_AND_STREAMING",
+      "GENERIC_SCRAPERS",
+      "SOCIAL_MEDIA",
+      "TIKTOK",
+      "X_TWITTER",
+      "YOUTUBE",
+      "SOCIAL_POSTS",
+      "TRANSCRIPTS",
+      "VIDEOS",
+      "AI_TOOLS",
+      "RUN"
+    ],
+    "readmeSummary": "## Video & Podcast Transcript: Any Link, MP3 or RSS to Text\n\nTranscribes public video, audio and podcast content from links and RSS into cleaned, timestamped text and multiple subtitle/segment formats. Supports webpage sources (TikTok, X/Twitter, Vimeo, YouTube, TED, Loom, SoundCloud, Twitch clips, Dailymotion, archive.org and similar), direct media files (.mp3, .m4a, .wav, .ogg, .mp4, .webm, .mov) and podcast RSS / Apple Podcasts feeds. Uses existing captions or podcast transcript files first, and falls back to an embedded Whisper speech-to-text engine (base or small) when needed; includes speech detection to measure and isolate spoken minutes. Produces full transcripts, timed segments, SRT/VTT subtitle files, a readable Markdown transcript with timestamps, chunked text optimized for retrieval/embeddings (RAG), word-level timestamps, language detection and optional English translation, alongside item metadata (source platform, title/author, publish date, duration, engagement metrics, thumbnails) and per-item processing status.\n\n## Use cases\n\n- Build transcripts with timestamps for retrieval-augmented generation, embeddings and search/chatbot workflows  \n- Transcribe whole podcast feeds on a schedule and ingest only newly published episodes  \n- Extract hooks, captions and scripts from social videos for repurposing and subtitle generation  \n- Produce SRT/VTT, Markdown and chunked segments for content teams and publishing workflows  \n- Monitor and analyze creators’ or competitors’ spoken content for marketing and analysis  \n- Integrate into automation platforms (n8n, Make, Zapier) or downstream pipelines to convert links/RSS to text",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-08T17:41:16.360Z",
-      "startedAt": "2026-11-08T17:41:15.354Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Price update.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -2956,54 +2706,40 @@
         }
       }
     },
-    "id": "i8NYNNBzMybk06vQh",
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 61,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 1,
+      "totalUsers90Days": 1,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/video-transcript-scraper"
   },
   {
+    "id": "LYRhe5xfFIsnDqVKN",
     "title": "Amazon Arbitrage Finder: Walmart, Target & Global Price Gaps",
     "name": "amazon-arbitrage-finder",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 7,
-      "totalRuns": 57,
-      "totalUsers": 1,
-      "totalUsers7Days": 0,
-      "totalUsers30Days": 0,
-      "totalUsers90Days": 0,
-      "lastRunStartedAt": "2026-11-21T19:12:34.730Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 13,
-        "TIMED-OUT": 0,
-        "TOTAL": 13
-      }
-    },
     "description": "Find products to resell on Amazon. Compares Amazon with Walmart, Target and other Amazon countries by barcode, adds FBA fees, profit, ROI and sales per month, and ranks products best first with a Buy, Maybe or Skip answer. For online arbitrage and FBA sellers. No login.",
-    "categories": [
-      "ECOMMERCE",
-      "AUTOMATION",
-      "BUSINESS"
-    ],
     "pictureUrl": "https://images.apifyusercontent.com/FtyEBz1QQYTsIfjivWgDOGrLJRrjSztXV1NrFPV00Xw/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItTFlSaGU1eGZGSXNuRHFWS04tMWc3a0ZsemJjbi1TaG9wcGluZ19CYWdfVHJhbnNmZXJfSWNvbi5wbmc.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "TRACK_PRODUCTS_AND_PRICES",
+      "FIND_RESALE_AND_ARBITRAGE_DEALS",
+      "ECOMMERCE",
+      "AMAZON",
+      "WALMART",
+      "PRODUCTS",
+      "RUN"
+    ],
+    "readmeSummary": "## Amazon Arbitrage Finder\n\nA tool for retail and online arbitrage that scans Walmart, Target and multiple Amazon marketplaces to find same-item price gaps for reselling on Amazon; it matches products by barcode (UPC/EAN), ASIN, model number or title, estimates demand from Best Sellers Rank or Amazon’s own sales indicator, computes referral and fulfillment fee estimates (FBA size tier, weight and surcharges or FBM shipping), adjusts for VAT and cross-border/import costs and currency conversion, and returns a ranked, explained list of opportunities with Buy/Maybe/Skip verdicts, numeric scores, reasons, comparable buy-store options, Amazon sell-price source (buy box or lowest offer), estimated profit per unit, ROI, margins, estimated monthly sales and profit share, competition and quality signals (seller count, whether Amazon sells it, rating and reviews), stock and match confidence.\n\n## Use cases\n\n- Scan Walmart and Target searches, deals and clearance pages to identify items worth buying to resell on Amazon (online arbitrage / Amazon FBA).\n- Evaluate wholesale or supplier barcode lists to find profitable resell opportunities for retail arbitrage and wholesale buying.\n- Compare the same ASIN across global Amazon marketplaces to exploit cross-border price differences for international Amazon sellers.\n- Monitor where a brand’s products are sold cheaper and who undercuts Amazon prices (brand tracking / competitive intelligence).\n- Pre-launch product research for demand, competition and price spread analysis (product research / dropshipping validation).\n- Integrate into developer workflows or AI agents to convert a list of products into ranked, explained arbitrage opportunities via an API.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-10T18:26:20.724Z",
-      "startedAt": "2026-11-10T18:26:19.834Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing (lower price for products with no match).",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -3066,54 +2802,40 @@
         }
       }
     },
-    "id": "LYRhe5xfFIsnDqVKN",
+    "stats": {
+      "totalUsers": 3,
+      "totalRuns": 67,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
     "url": "https://apify.com/panix/amazon-arbitrage-finder"
   },
   {
-    "title": "Telegram Channel Scraper & Monitor: Posts, Search, No Login",
-    "name": "telegram-scraper",
+    "id": "02ydXgJtjtKjBab1o",
+    "title": "ESPN Scraper: Scores, Standings, Injuries, Odds & Stats",
+    "name": "espn-sports-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 5,
-      "totalRuns": 42,
-      "totalUsers": 3,
-      "totalUsers7Days": 2,
-      "totalUsers30Days": 2,
-      "totalUsers90Days": 2,
-      "lastRunStartedAt": "2026-11-21T18:46:30.721Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 5,
-        "TIMED-OUT": 0,
-        "TOTAL": 5
-      }
-    },
-    "description": "Scrape public Telegram channels without login or API key: full post history, views, reactions, media, comments, subscribers and channel stats. Search all of Telegram by keyword. Only-new-posts monitoring for news, crypto, brand tracking and AI agents.",
-    "categories": [
-      "SOCIAL_MEDIA",
-      "NEWS",
-      "AUTOMATION"
-    ],
-    "pictureUrl": "https://images.apifyusercontent.com/E_N7AB7Xeu4yzJoNmaPt5eV7-eMhliC7D_haIV3IqyA/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3Itb3Z3MFExSWxuanVTUEY2Qk0tNkNZajU2OElrSC1NZWdhcGhvbmVfQW5hbHl0aWNzX0NoYXRfSWNvbi5wbmc.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
+    "description": "Get ESPN scores, betting odds, box scores, standings, rosters, injury reports with return dates, news and player game logs for 50+ leagues: NFL, NBA, MLB, NHL, soccer, college, F1, tennis, golf and UFC. Only-new mode for alerts. No login.",
+    "pictureUrl": "https://images.apifyusercontent.com/_j79uNpmsMY5hbC-hBz-BGMViHRFhp3p2niSwjTuH1E/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItMDJ5ZFhnSnRqdEtqQmFiMW8tWXd6ZVFTa2JOVC1TcG9ydHNfQW5hbHl0aWNzX1Njb3JlYm9hcmRfSWNvbi5wbmc.webp",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "NEWS_AND_ARTICLES",
+      "EVENTS",
+      "NEWS_ARTICLES",
+      "PROFILES",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## ESPN Scraper\n\nA sports data scraper for ESPN that extracts structured, row-oriented records across 50+ leagues (NFL, NBA, MLB, NHL, WNBA, college football and basketball, major soccer leagues and cups, F1, NASCAR, tennis, golf, UFC, and more). It collects scores, schedules, live updates, betting odds (opening/closing lines), box scores, team and player statistics, play-by-play and lineups, standings and rankings, team rosters, injury reports with status/return dates/body part/notes, headlines/articles, and per-player game logs; tournament formats are normalized to one row per match/session/fight/leaderboard. Technical capabilities include scraping ESPN public pages and feeds without authentication, producing structured rows with league and sport metadata, numeric stat columns and UTC timestamps, an optional detailed block containing attendance, officials, team stats, player stats and odds, handling full college slates and tournament flattening, support for date-range queries up to 31 days, and a change-detection mode that returns only new or updated rows for monitoring.\n\n## Use cases\n\n- Sports bettors and quantitative modelers needing lines (opening and closing odds), team and player stats, and finished results for model training and backtesting.  \n- Fantasy players tracking injury status, body part, analyst notes and expected return dates for daily roster decisions.  \n- Developers and AI agents ingesting plain, structured sports data for scores, standings, rosters and player stats.  \n- Journalists, bloggers and newsletter authors generating daily recaps, box-score summaries and league tables.  \n- Analysts and students assembling datasets of finished games, box scores and game-by-game player logs.  \n- Automated monitoring and alerts for status changes (game status, injury updates, new articles or poll changes).  \n- Tournament and multi-format data extraction: one-row-per-match for tennis, one-row-per-session for motorsports, fight-level rows for MMA, and golf leaderboards with per-player rows.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-19T18:35:35.114Z",
-      "startedAt": "2026-11-19T18:35:34.265Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Price update.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -3122,64 +2844,14 @@
             "isOneTimeEvent": true,
             "eventPriceUsd": 0.001
           },
-          "post": {
-            "eventTitle": "Post",
-            "eventDescription": "One public Telegram post: text, date, views, reactions, media (photos, videos, voice, files, polls, stickers), link preview, links, hashtags, mentions, forwarded-from and reply-to. Filtered, duplicate and already-seen posts and missing channels are free.",
+          "result": {
+            "eventTitle": "Result row",
+            "eventDescription": "One delivered row: a game, standings line, team, player, injury, news article, ranking line or player game-log line. Note and error rows are free.",
             "isPrimaryEvent": true,
             "isOneTimeEvent": false,
             "eventTieredPricingUsd": {
               "FREE": {
-                "tieredEventPriceUsd": 0.0008
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.0006
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0005
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.0004
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.0004
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.0004
-              }
-            }
-          },
-          "comment": {
-            "eventTitle": "Comment",
-            "eventDescription": "One public comment under a channel post (only when Add public comments is on): text, date, reactions, reply-to and media.",
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.0005
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.0004
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.00035
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.0003
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.0003
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.0003
-              }
-            }
-          },
-          "channel": {
-            "eventTitle": "Channel",
-            "eventDescription": "One channel or group row: title, description, links, subscribers or members, verified, media counts, and average views, view rate, reaction rate and posts per day. Missing channels and personal accounts are free.",
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.002
+                "tieredEventPriceUsd": 0.0018
               },
               "BRONZE": {
                 "tieredEventPriceUsd": 0.0015
@@ -3188,159 +2860,179 @@
                 "tieredEventPriceUsd": 0.0013
               },
               "GOLD": {
-                "tieredEventPriceUsd": 0.001
+                "tieredEventPriceUsd": 0.0011
               },
               "PLATINUM": {
-                "tieredEventPriceUsd": 0.001
+                "tieredEventPriceUsd": 0.0011
               },
               "DIAMOND": {
-                "tieredEventPriceUsd": 0.001
+                "tieredEventPriceUsd": 0.0011
               }
             }
           },
-          "search": {
-            "eventTitle": "Keyword search",
-            "eventDescription": "One keyword searched across Telegram: finding the public channels that discuss it, then searching inside them. Charged once per keyword when channels are found for it (also on only-new-posts checks). Keywords with no channels found are free.",
+          "game-details": {
+            "eventTitle": "Game details",
+            "eventDescription": "Only with 'Add box score, player stats and odds': team stats, every player's stats, betting lines with opening and closing numbers, officials, injuries and the recap of one game. Charged only when ESPN had details for the game; games without details are free.",
             "isOneTimeEvent": false,
             "eventTieredPricingUsd": {
               "FREE": {
-                "tieredEventPriceUsd": 0.01
+                "tieredEventPriceUsd": 0.004
               },
               "BRONZE": {
-                "tieredEventPriceUsd": 0.008
+                "tieredEventPriceUsd": 0.0035
               },
               "SILVER": {
-                "tieredEventPriceUsd": 0.007
+                "tieredEventPriceUsd": 0.003
               },
               "GOLD": {
-                "tieredEventPriceUsd": 0.006
+                "tieredEventPriceUsd": 0.0025
               },
               "PLATINUM": {
-                "tieredEventPriceUsd": 0.006
+                "tieredEventPriceUsd": 0.0025
               },
               "DIAMOND": {
-                "tieredEventPriceUsd": 0.006
+                "tieredEventPriceUsd": 0.0025
               }
             }
           }
         }
       }
     },
-    "id": "ovw0Q1IlnjuSPF6BM",
-    "url": "https://apify.com/panix/telegram-scraper"
-  },
-  {
-    "title": "Remote Jobs Scraper: 9 Boards, Worldwide & Country Filter",
-    "name": "remote-jobs-scraper",
-    "username": "panix",
     "stats": {
-      "totalBuilds": 4,
-      "totalRuns": 35,
       "totalUsers": 2,
+      "totalRuns": 56,
       "totalUsers7Days": 1,
       "totalUsers30Days": 1,
       "totalUsers90Days": 1,
-      "lastRunStartedAt": "2026-11-22T18:13:20.531Z",
-      "actorReviewCount": 0,
       "actorReviewRating": 0,
-      "bookmarkCount": 0
+      "actorReviewCount": 0
     },
-    "description": "Remote jobs from 9 job boards in one deduplicated feed: Himalayas, We Work Remotely, Remote OK, 4 Day Week, Jobgether, Jobicy, Remotive and more. Filter by the country you live in or worldwide only, salary in USD, job type and level. Only-new-jobs alerts for job seekers, job sites and recruiters.",
-    "categories": [
-      "JOBS",
-      "AUTOMATION",
-      "LEAD_GENERATION"
-    ],
-    "pictureUrl": "https://images.apifyusercontent.com/XTzoBrjAc3nx9XM9qxdw6MX_rMzFaStTwDE6pt_-wLQ/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3Ita0hkcUlpZng5M0dSNkgyUmEtVTJhMDdsV0dKcC1Db25uZWN0ZWRfSG9tZV9MYXB0b3BfSWNvbi5wbmc.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
+    "url": "https://apify.com/panix/espn-sports-scraper"
+  },
+  {
+    "id": "KVBOy5AOdL5gyiDEF",
+    "title": "Google Trends API: Interest, Related Queries, Trending Now",
+    "name": "google-trends-api",
+    "username": "panix",
+    "description": "Google Trends as a live API. Search interest over time and by region, related queries and topics, up to 5 keywords compared, trending searches and suggestions. No Google account or key. Call it over HTTP in about a second, or run it as a batch.",
+    "pictureUrl": "https://images.apifyusercontent.com/1y2g81GNonEb2us5Uh6NiJcItOZzeKqIXra7OQNvo3k/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItS1ZCT3k1QU9kTDVneWlERUYtdW0wRVEwbzhEVC1TZXJ2ZXJfQWN0b3JfXzBfMTAwX0dyb3d0aF9EYXNoYm9hcmQucG5n.webp",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "TRACK_TRENDS",
+      "RESEARCH_KEYWORDS_AND_SEARCH_DEMAND",
+      "SEARCH_ENGINES_AND_SEO",
+      "GOOGLE",
+      "YOUTUBE",
+      "SEO_ANALYTICS",
+      "MULTI_TENANT_SERVER"
+    ],
+    "readmeSummary": "## Google Trends API\n\nProvides programmatic access to Google Trends search-interest data via a low-latency server interface and a batch mode for bulk processing. Produces machine-readable reports containing normalized interest-over-time series (0–100 scale) for single terms or multi-term comparisons on the same scale, regional interest breakdowns with leading term per region, related queries and related topics (top and rising items with breakout indicators), per-term summary metrics (average, peak value and peak date, latest value and a direction of change), \"trending now\" lists with approximate search volumes and news links, and topic suggestions. Supports geographic and time-range filtering, multiple search properties (web/images/news/YouTube/shopping), category and language selection, and multi-term comparison in a single call. Includes retry and proxy-fallback behavior to handle blocking and rate issues. Output emphasizes relative interest metrics and rounded trend volume estimates, suitable for programmatic comparison, time-series analysis, regional analysis, and automated trend detection.\n\n## Use cases\n\n- SEO and content teams checking whether a topic is growing before publishing.  \n- E-commerce and product teams comparing product names or brands by country and season.  \n- Marketers and agencies building trend dashboards and weekly reports.  \n- AI agents and automation workflows (n8n / Make / Zapier) that need a fast \"is this trending?\" check.  \n- Researchers and analysts collecting search-interest time series for lists of terms.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-22T15:24:11.500Z",
-      "startedAt": "2026-11-22T15:24:11.772Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
             "eventTitle": "Actor Start",
             "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
             "isOneTimeEvent": true,
-            "eventPriceUsd": 0.001
+            "eventPriceUsd": 0.00005
           },
-          "job": {
-            "eventTitle": "Job",
-            "eventDescription": "One remote job delivered: title, company, who can apply (worldwide, regions, countries), salary with yearly USD, type, level, tags, description and apply link. Jobs left out by filters, duplicates across boards, jobs seen in earlier runs (only-new mode) and boards that can't be reached are free.",
+          "trend-report": {
+            "eventTitle": "Trends report",
+            "eventDescription": "One report for one keyword, or one comparison of up to 5 keywords: interest over time, interest by region, related queries and topics, with a summary. Empty answers (Google has no data) and errors are free.",
             "isPrimaryEvent": true,
             "isOneTimeEvent": false,
             "eventTieredPricingUsd": {
               "FREE": {
-                "tieredEventPriceUsd": 0.0015
+                "tieredEventPriceUsd": 0.006
               },
               "BRONZE": {
-                "tieredEventPriceUsd": 0.0012
+                "tieredEventPriceUsd": 0.005
               },
               "SILVER": {
-                "tieredEventPriceUsd": 0.001
+                "tieredEventPriceUsd": 0.0045
               },
               "GOLD": {
-                "tieredEventPriceUsd": 0.0008
+                "tieredEventPriceUsd": 0.004
               },
               "PLATINUM": {
-                "tieredEventPriceUsd": 0.0008
+                "tieredEventPriceUsd": 0.004
               },
               "DIAMOND": {
-                "tieredEventPriceUsd": 0.0008
+                "tieredEventPriceUsd": 0.004
+              }
+            }
+          },
+          "lookup": {
+            "eventTitle": "Lookup",
+            "eventDescription": "One trending-now list for a country, or one topic-suggestions lookup. Empty answers are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0025
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0018
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0015
               }
             }
           }
         }
       }
     },
-    "id": "kHdqIifx93GR6H2Ra",
-    "url": "https://apify.com/panix/remote-jobs-scraper"
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 22,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/panix/google-trends-api"
   },
   {
+    "id": "ZOMQaWJ2ZCF330QXT",
     "title": "Fiverr Scraper: Gigs, Sellers, Prices & Reviews",
     "name": "fiverr-scraper",
     "username": "panix",
-    "stats": {
-      "totalBuilds": 15,
-      "totalRuns": 90,
-      "totalUsers": 2,
-      "totalUsers7Days": 1,
-      "totalUsers30Days": 1,
-      "totalUsers90Days": 1,
-      "lastRunStartedAt": "2026-11-22T18:07:47.491Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0
-    },
     "description": "Scrape Fiverr gigs by keyword, category, seller or link: prices, all packages, delivery, ratings, reviews and seller stats. Every Fiverr filter, free market report, seller rank tracking, new/changed gig monitor and alerts. For freelancers, agencies and market research.",
-    "categories": [],
     "pictureUrl": "https://images.apifyusercontent.com/_HcZzlxqPD7YR8uPYTSwDl8UZjQnMMSe9ek_DgukKpE/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItWk9NUWFXSjJaQ0YzMzBRWFQtOHMya29nZkgxai1NYXJrZXRwbGFjZV9BbmFseXRpY3NfSWNvbi5wbmc.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "TRACK_COMPETITORS",
+      "ECOMMERCE",
+      "PRODUCTS",
+      "PROFILES",
+      "REVIEWS",
+      "SEARCH_RESULTS",
+      "SEO_ANALYTICS",
+      "AUTOMATION",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## Fiverr Scraper\n\nA web scraper for Fiverr that extracts structured data about gigs, sellers and reviews: it collects gig titles and links, prices and package details, delivery times, ratings and review text, seller statistics and profile data, images, tags and FAQs, extras and orders-in-queue, rating breakdowns and AI review summaries, and computes per-search market summaries and seller ranks. The Actor applies Fiverr search filters plus extra filters, crawls public Fiverr search, category and profile pages via plain HTTP (no login required), repeats searches in price slices to cover large result sets, optionally fetches full gig/package detail pages and per-review lists, detects new or changed gigs with field-level change records, marks promoted/paid placements, generates per-search market metrics (price quartiles, medians, delivery medians, shares of seller levels and top countries), and can emit alerts for new/changed gigs to messaging channels or webhooks.\n\n## Use cases\n\n- Competitive price and package analysis for specific keywords or categories (compare Basic/Standard/Premium packages and paid extras).  \n- Monitoring new or changed gigs for niche discovery or competitor tracking (notifications to Discord, Slack, Telegram, or webhooks).  \n- Tracking where one or more sellers rank for given search terms over time.  \n- Building market reports per search: price spread, median delivery, rating averages, seller-level shares, top countries.  \n- Harvesting full seller profiles and all their gigs for competitor intelligence (seller stats, skills, notable clients, member since, response time).  \n- Collecting buyer reviews per gig for sentiment or quality analysis (one row per review with rating, text, buyer country and order details).  \n- Shortlisting freelancers by level, country, language, price, rating and delivery time for sourcing or procurement.  \n- Feeding live Fiverr data into automation or AI agents that need up-to-date pricing, availability and ranking information.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-22T16:14:35.760Z",
-      "startedAt": "2026-11-22T16:14:36.398Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Price update.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -3453,165 +3145,84 @@
         }
       }
     },
-    "id": "ZOMQaWJ2ZCF330QXT",
-    "url": "https://apify.com/panix/fiverr-scraper"
-  },
-  {
-    "title": "Google Trends API: Interest, Related Queries, Trending Now",
-    "name": "google-trends-api",
-    "username": "panix",
     "stats": {
-      "totalBuilds": 10,
-      "totalRuns": 22,
-      "totalUsers": 1,
-      "totalUsers7Days": 0,
-      "totalUsers30Days": 0,
-      "totalUsers90Days": 0,
-      "lastRunStartedAt": "2026-11-19T18:50:46.977Z",
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0
-    },
-    "description": "Google Trends as a live API. Search interest over time and by region, related queries and topics, up to 5 keywords compared, trending searches and suggestions. No Google account or key. Call it over HTTP in about a second, or run it as a batch.",
-    "categories": [],
-    "pictureUrl": "https://images.apifyusercontent.com/1y2g81GNonEb2us5Uh6NiJcItOZzeKqIXra7OQNvo3k/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItS1ZCT3k1QU9kTDVneWlERUYtdW0wRVEwbzhEVC1TZXJ2ZXJfQWN0b3JfXzBfMTAwX0dyb3d0aF9EYXNoYm9hcmQucG5n.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": false,
-    "userFullName": "PANIX AI LAB",
-    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
-    "currentPricingInfo": {
-      "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-19T18:11:01.707Z",
-      "startedAt": "2026-11-19T18:11:00.856Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
-      "pricingPerEvent": {
-        "actorChargeEvents": {
-          "apify-actor-start": {
-            "eventTitle": "Actor Start",
-            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-            "isOneTimeEvent": true,
-            "eventPriceUsd": 0.00005
-          },
-          "trend-report": {
-            "eventTitle": "Trends report",
-            "eventDescription": "One report for one keyword, or one comparison of up to 5 keywords: interest over time, interest by region, related queries and topics, with a summary. Empty answers (Google has no data) and errors are free.",
-            "isPrimaryEvent": true,
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.006
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.005
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0045
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.004
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.004
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.004
-              }
-            }
-          },
-          "lookup": {
-            "eventTitle": "Lookup",
-            "eventDescription": "One trending-now list for a country, or one topic-suggestions lookup. Empty answers are free.",
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.0025
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.002
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0018
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.0015
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.0015
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.0015
-              }
-            }
-          }
-        }
-      }
-    },
-    "id": "KVBOy5AOdL5gyiDEF",
-    "url": "https://apify.com/panix/google-trends-api"
-  },
-  {
-    "title": "ESPN Scraper: Scores, Standings, Injuries, Odds & Stats",
-    "name": "espn-sports-scraper",
-    "username": "panix",
-    "stats": {
-      "totalBuilds": 2,
-      "totalRuns": 52,
       "totalUsers": 2,
+      "totalRuns": 93,
       "totalUsers7Days": 1,
       "totalUsers30Days": 1,
       "totalUsers90Days": 1,
-      "lastRunStartedAt": "2026-11-21T17:52:28.968Z",
-      "actorReviewCount": 0,
       "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "publicActorRunStats30Days": {
-        "ABORTED": 0,
-        "FAILED": 0,
-        "SUCCEEDED": 3,
-        "TIMED-OUT": 0,
-        "TOTAL": 3
-      }
+      "actorReviewCount": 0
     },
-    "description": "Get ESPN scores, betting odds, box scores, standings, rosters, injury reports with return dates, news and player game logs for 50+ leagues: NFL, NBA, MLB, NHL, soccer, college, F1, tennis, golf and UFC. Only-new mode for alerts. No login.",
-    "categories": [],
-    "pictureUrl": "https://images.apifyusercontent.com/_j79uNpmsMY5hbC-hBz-BGMViHRFhp3p2niSwjTuH1E/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItMDJ5ZFhnSnRqdEtqQmFiMW8tWXd6ZVFTa2JOVC1TcG9ydHNfQW5hbHl0aWNzX1Njb3JlYm9hcmRfSWNvbi5wbmc.webp",
-    "notice": "NONE",
-    "bookmarkCount": 0,
-    "actorReviewRating": 0,
-    "actorReviewCount": 0,
-    "badge": null,
-    "isWhiteListedForAgenticPayments": true,
-    "userFullName": "PANIX AI LAB",
+    "url": "https://apify.com/panix/fiverr-scraper"
+  },
+  {
+    "id": "ajC0GWONKw4LvN8Ek",
+    "title": "Vinted Scraper & Deal Finder: Listings, Prices, Alerts",
+    "name": "vinted-scraper",
+    "username": "panix",
+    "description": "Scrape Vinted listings in 28 countries without login: price, brand, size, condition, photos and sellers. Goes past the 960-result limit, scores deals against the usual price, adds full item details, and sends only new listings and price drops for reselling and price tracking.",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "TRACK_PRODUCTS_AND_PRICES",
+      "FIND_RESALE_AND_ARBITRAGE_DEALS",
+      "GET_DEAL_AND_RESTOCK_ALERTS",
+      "AI_AND_ML",
+      "CLASSIFIEDS_AND_PEER_TO_PEER",
+      "PRODUCTS",
+      "PROFILES",
+      "REVIEWS",
+      "SEARCH_RESULTS",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## Vinted Scraper & Deal Finder\n\nA scraper that crawls Vinted across 28 country sites (per-site currencies) to extract structured rows for listings, seller profiles and errors: listing metadata (title, price and fee breakdown, currency, brand, size, condition, favourites and main photo), computed deal metrics showing the usual/median price for a search and how far below that an item is, and optional full item details (description, all photos, colour, material, category path, approximate listing time, availability, seller name, rating, review counts and last-seen). Technical capabilities include plain-HTTP scraping without a browser, preserving Vinted search/brand/item/seller filters from pasted links, per-country searches in one run, breaking large searches into price bands to bypass the site’s single-search limit, on-demand opening of individual item pages for richer fields, seller-profile extraction (ratings, feedback counts, items for sale/sold, followers, country and flags), scheduled monitoring with persistent memory to return only newly seen listings and detect price drops, error rows for deleted/broken links while the run continues, deduplication/filtering of already-seen items, and retry/residential-proxy fallback for blocked pages.\n\n## Use cases\n\n- Find underpriced items and compute deal scores based on median prices to identify flip opportunities.  \n- New-listing and price-drop alerts for scheduled deal-bot workflows.  \n- Compare the same searches across multiple Vinted country sites and currencies.  \n- Export or collect full listing details (descriptions, all photos, category path, seller rating) for resale market analysis.  \n- Build price-tracking and deal-bot integrations (Telegram, Discord, Slack or other channels) that need fresh Vinted listings on a schedule.  \n- Monitor specific brands, models, sizes and conditions across countries for collectors or shoppers.  \n- Vet sellers by harvesting seller profiles and activity metrics before purchase decisions.  \n- Perform large market exports that traverse beyond the site’s result cap by splitting searches into price bands.",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-11-19T17:34:36.179Z",
-      "startedAt": "2026-11-19T17:34:35.387Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
             "eventTitle": "Actor Start",
             "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
             "isOneTimeEvent": true,
-            "eventPriceUsd": 0.001
+            "eventPriceUsd": 0.003
           },
-          "result": {
-            "eventTitle": "Result row",
-            "eventDescription": "One delivered row: a game, standings line, team, player, injury, news article, ranking line or player game-log line. Note and error rows are free.",
+          "listing": {
+            "eventTitle": "Listing",
+            "eventDescription": "One Vinted listing from a search: title, price, buyer fee and total, currency, brand, size, condition, favourites, photo, seller ID and link, promoted and Pro-seller flags, and the deal score versus the usual price of the search. Filtered, duplicate and already-seen listings are free.",
             "isPrimaryEvent": true,
             "isOneTimeEvent": false,
             "eventTieredPricingUsd": {
               "FREE": {
-                "tieredEventPriceUsd": 0.0018
+                "tieredEventPriceUsd": 0.0012
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0009
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0007
+              }
+            }
+          },
+          "item-details": {
+            "eventTitle": "Item details",
+            "eventDescription": "Full details of one listing (only when Add full item details is on, or for an item link): description, all photos, colour, material, category path, upload time, availability, and the seller's rating, reviews and last-seen time. Deleted items are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.002
               },
               "BRONZE": {
                 "tieredEventPriceUsd": 0.0015
@@ -3620,45 +3231,272 @@
                 "tieredEventPriceUsd": 0.0013
               },
               "GOLD": {
-                "tieredEventPriceUsd": 0.0011
+                "tieredEventPriceUsd": 0.001
               },
               "PLATINUM": {
-                "tieredEventPriceUsd": 0.0011
+                "tieredEventPriceUsd": 0.001
               },
               "DIAMOND": {
-                "tieredEventPriceUsd": 0.0011
+                "tieredEventPriceUsd": 0.001
               }
             }
           },
-          "game-details": {
-            "eventTitle": "Game details",
-            "eventDescription": "Only with 'Add box score, player stats and odds': team stats, every player's stats, betting lines with opening and closing numbers, officials, injuries and the recap of one game. Charged only when ESPN had details for the game; games without details are free.",
+          "seller": {
+            "eventTitle": "Seller profile",
+            "eventDescription": "One seller profile from a seller link: rating, reviews (positive, neutral, negative), items for sale and sold, followers, country, last seen and holiday mode. Missing sellers are free.",
             "isOneTimeEvent": false,
             "eventTieredPricingUsd": {
               "FREE": {
-                "tieredEventPriceUsd": 0.004
+                "tieredEventPriceUsd": 0.002
               },
               "BRONZE": {
-                "tieredEventPriceUsd": 0.0035
+                "tieredEventPriceUsd": 0.0015
               },
               "SILVER": {
-                "tieredEventPriceUsd": 0.003
+                "tieredEventPriceUsd": 0.0013
               },
               "GOLD": {
-                "tieredEventPriceUsd": 0.0025
+                "tieredEventPriceUsd": 0.001
               },
               "PLATINUM": {
-                "tieredEventPriceUsd": 0.0025
+                "tieredEventPriceUsd": 0.001
               },
               "DIAMOND": {
-                "tieredEventPriceUsd": 0.0025
+                "tieredEventPriceUsd": 0.001
               }
             }
           }
         }
       }
     },
-    "id": "02ydXgJtjtKjBab1o",
-    "url": "https://apify.com/panix/espn-sports-scraper"
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 33,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/panix/vinted-scraper"
+  },
+  {
+    "id": "kHdqIifx93GR6H2Ra",
+    "title": "Remote Jobs Scraper: 9 Boards, Worldwide & Country Filter",
+    "name": "remote-jobs-scraper",
+    "username": "panix",
+    "description": "Remote jobs from 9 job boards in one deduplicated feed: Himalayas, We Work Remotely, Remote OK, 4 Day Week, Jobgether, Jobicy, Remotive and more. Filter by the country you live in or worldwide only, salary in USD, job type and level. Only-new-jobs alerts for job seekers, job sites and recruiters.",
+    "pictureUrl": "https://images.apifyusercontent.com/XTzoBrjAc3nx9XM9qxdw6MX_rMzFaStTwDE6pt_-wLQ/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3Ita0hkcUlpZng5M0dSNkgyUmEtVTJhMDdsV0dKcC1Db25uZWN0ZWRfSG9tZV9MYXB0b3BfSWNvbi5wbmc.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "BUILD_FEEDS_AND_DIRECTORIES",
+      "JOB_PLATFORMS",
+      "JOB_LISTINGS",
+      "RUN"
+    ],
+    "readmeSummary": "## Remote Jobs Scraper\n\nA multi-board remote-jobs aggregator that fetches and normalizes listings from nine remote job boards (Himalayas, We Work Remotely, Remote OK, 4 Day Week, Jobgether, Jobicy, Remotive, Working Nomads and Arbeitnow), deduplicates cross-posts, extracts and normalizes location eligibility into worldwide/region/country rules, converts published compensation to a yearly USD value using daily exchange rates, and outputs standardized job metadata (title, company, company site/logo, category/tags/skills, job type and seniority, plain-text description, applicant eligibility, compensation ranges and currency/period, board and apply links, duplicate cross-listing info and timestamps) suitable for search, alerts and downstream automation.\n\n## Use cases\n\n- Filter remote listings to only jobs applicants in a specific country or region can apply for (country/region eligibility filtering).\n- Build targeted job alerts or newsletters (daily or scheduled alerts delivering only newly discovered jobs).\n- Aggregate senior or specialist roles (e.g., senior software, lead engineering) across multiple remote boards.\n- Find worldwide-only remote roles or restrict to region-specific openings (worldwide vs region/country selection).\n- Compile high-salary engineering roles by filtering on converted yearly USD compensation.\n- Produce a deduplicated feed of remote jobs by skill, category or region for niche job sites or job boards.\n- Recruiter and business development sourcing: discover companies hiring remotely now with roles, company info and salary ranges.\n- Integrate into automation and AI agents that need clean, consistent remote-job records for parsing, matching or analysis.\n- Research remote hiring trends, skills in demand and salary comparisons across boards and regions.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.001
+          },
+          "job": {
+            "eventTitle": "Job",
+            "eventDescription": "One remote job delivered: title, company, who can apply (worldwide, regions, countries), salary with yearly USD, type, level, tags, description and apply link. Jobs left out by filters, duplicates across boards, jobs seen in earlier runs (only-new mode) and boards that can't be reached are free.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0012
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0008
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 43,
+      "totalUsers7Days": 1,
+      "totalUsers30Days": 1,
+      "totalUsers90Days": 1,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/panix/remote-jobs-scraper"
+  },
+  {
+    "id": "ovw0Q1IlnjuSPF6BM",
+    "title": "Telegram Channel Scraper & Monitor: Posts, Search, No Login",
+    "name": "telegram-scraper",
+    "username": "panix",
+    "description": "Scrape public Telegram channels without login or API key: full post history, views, reactions, media, comments, subscribers and channel stats. Search all of Telegram by keyword. Only-new-posts monitoring for news, crypto, brand tracking and AI agents.",
+    "pictureUrl": "https://images.apifyusercontent.com/E_N7AB7Xeu4yzJoNmaPt5eV7-eMhliC7D_haIV3IqyA/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3Itb3Z3MFExSWxuanVTUEY2Qk0tNkNZajU2OElrSC1NZWdhcGhvbmVfQW5hbHl0aWNzX0NoYXRfSWNvbi5wbmc.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "BRAND_MONITORING",
+      "TRACK_ONLINE_CONVERSATIONS_AND_ENGAGEMENT",
+      "SOCIAL_MEDIA",
+      "TELEGRAM",
+      "COMMENTS",
+      "PROFILES",
+      "SEARCH_RESULTS",
+      "SOCIAL_POSTS",
+      "VIDEOS",
+      "RUN"
+    ],
+    "readmeSummary": "## Telegram Channel Scraper & Monitor\n\nA Telegram-focused web scraper and monitor that reads Telegram's public web previews to export full channel histories and keyword search results into structured rows — extracting per-post metadata (text, timestamp, numeric view counts, emoji reaction tallies, media types and media URLs, polls, link previews, hashtags, mentions, forwards, replies, edited/author metadata), public comments under posts, and per-channel statistics (title/description, subscriber/member counts, media and link counts, average and median views, view rate, reaction rate, posts-per-day, top reactions, last-post time). The Actor performs Telegram-wide keyword discovery via web search and then runs Telegram’s internal search inside discovered channels to return newest matching posts, supports channel- and keyword-based exports and monitoring workflows, reads t.me/s/ previews with no login or API credentials, pages back through channel history to the first post, and operates via lightweight HTTP requests for high-throughput scraping.\n\n## Use cases\n\n- Export full history of one or many Telegram channels (text, timestamps, views, reactions, media, polls, link previews, hashtags, forwards, replies).\n- Search all of Telegram for a keyword or brand and collect newest matching posts across public channels.\n- Compare channels before buying ads using subscriber counts, average/median views, view rate, reaction rate and posting frequency.\n- Export posts together with their public comments (comment text, date, reactions, reply relationships, media).\n- Monitor channels on a schedule and return only new posts since the previous run while tracking subscriber changes.\n- Collect crypto, finance and breaking-news posts and metrics for traders, analysts and alerting systems.\n- Conduct brand, PR and social listening by searching Telegram for mentions of products, competitors or keywords.\n- Archive channel content and conduct research, journalism or OSINT investigations on public channel histories.\n- Feed fresh Telegram posts into automation and AI pipelines (integration with automation/orchestration tools and agents).",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.001
+          },
+          "post": {
+            "eventTitle": "Post",
+            "eventDescription": "One public Telegram post: text, date, views, reactions, media (photos, videos, voice, files, polls, stickers), link preview, links, hashtags, mentions, forwarded-from and reply-to. Filtered, duplicate and already-seen posts and missing channels are free.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0004
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0004
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0004
+              }
+            }
+          },
+          "comment": {
+            "eventTitle": "Comment",
+            "eventDescription": "One public comment under a channel post (only when Add public comments is on): text, date, reactions, reply-to and media.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0004
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00035
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0003
+              }
+            }
+          },
+          "channel": {
+            "eventTitle": "Channel",
+            "eventDescription": "One channel or group row: title, description, links, subscribers or members, verified, media counts, and average views, view rate, reaction rate and posts per day. Missing channels and personal accounts are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.001
+              }
+            }
+          },
+          "search": {
+            "eventTitle": "Keyword search",
+            "eventDescription": "One keyword searched across Telegram: finding the public channels that discuss it, then searching inside them. Charged once per keyword when channels are found for it (also on only-new-posts checks). Keywords with no channels found are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.01
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.008
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.007
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.006
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.006
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 3,
+      "totalRuns": 46,
+      "totalUsers7Days": 2,
+      "totalUsers30Days": 2,
+      "totalUsers90Days": 2,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/panix/telegram-scraper"
   }
 ]
