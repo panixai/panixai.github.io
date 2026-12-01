@@ -1277,7 +1277,7 @@
     },
     "stats": {
       "totalUsers": 4,
-      "totalRuns": 15664,
+      "totalRuns": 15754,
       "totalUsers7Days": 3,
       "totalUsers30Days": 4,
       "totalUsers90Days": 4,
@@ -3162,6 +3162,7 @@
     "name": "vinted-scraper",
     "username": "panix",
     "description": "Scrape Vinted listings in 28 countries without login: price, brand, size, condition, photos and sellers. Goes past the 960-result limit, scores deals against the usual price, adds full item details, and sends only new listings and price drops for reselling and price tracking.",
+    "pictureUrl": "https://images.apifyusercontent.com/GjpxJ2cv1ucYdR5gw0MMOcb8lPTF_oqV01ibH-mcicc/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItYWpDMEdXT05LdzRMdk44RWsteWdoaXl2b1B1dC1UZWFsX0hhbmdlcl93aXRoX0NvcmFsX1ByaWNlX1RhZy5wbmc.webp",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
     "userFullName": "PANIX AI LAB",
     "notice": "NONE",
