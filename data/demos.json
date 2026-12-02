@@ -884,6 +884,54 @@
   ],
   "flow": "Call live over HTTP or MCP · or weekly batch · Sheets"
  },
+ "app-reviews-scraper": {
+  "run": "KqVb5CAtD2JXCjb1I",
+  "input": {
+   "apps": [
+    "https://apps.apple.com/us/app/duolingo-language-lessons/id570060128",
+    "com.duolingo"
+   ],
+   "ratings": [
+    "1",
+    "2"
+   ],
+   "dateFrom": "30 days",
+   "maxReviewsPerApp": 100
+  },
+  "cols": [
+   "store",
+   "rating",
+   "text"
+  ],
+  "rows": [
+   [
+    "Google Play",
+    "★",
+    "The \"speak\" exercise in your prac…"
+   ],
+   [
+    "Google Play",
+    "★★",
+    "Sorry I have to edit my review. I…"
+   ],
+   [
+    "Google Play",
+    "★★",
+    "the lesson is so hard in chest"
+   ],
+   [
+    "Google Play",
+    "★",
+    "the app is totally blocked...I ca…"
+   ]
+  ],
+  "use": [
+   "Release feedback and complaint tracking",
+   "Competitor app research",
+   "New-review alerts to Slack or tickets"
+  ],
+  "flow": "Every morning · only new reviews · Slack"
+ },
  "vinted-scraper": {
   "run": "Z680KFWn7xFokOtup",
   "input": {

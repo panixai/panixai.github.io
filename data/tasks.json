@@ -27,12 +27,6 @@
    "url": "https://apify.com/panix/facebook-ads-library-scraper/examples/competitor-facebook-ads"
   },
   {
-   "name": "facebook-video-ads",
-   "title": "Download Facebook video ads for creative research",
-   "desc": "Collect video ads from the Meta Ad Library for one keyword and country, with direct video links, video length, ad copy, call to action and landing page, one row per creative. Use it to build a swipe file, study hooks and formats, or brief your creative team. This example collects active meal kit video ads in the United States.",
-   "url": "https://apify.com/panix/facebook-ads-library-scraper/examples/facebook-video-ads"
-  },
-  {
    "name": "new-facebook-ads-alerts",
    "title": "Get alerts for new Facebook ads from a competitor",
    "desc": "Run this task on a schedule, for example every morning, and each run returns only the ads a competitor launched since the last run. The first run returns the current ads; later runs skip ads you already have, and repeats are not charged. The example watches HelloFresh in the United States. Connect it to Slack, email or Google Sheets for alerts.",
@@ -379,12 +373,6 @@
    "title": "Look up Google advertiser IDs of CRM competitors",
    "desc": "Search the Ads Transparency Center for advertisers by name and get their IDs and ad counts. The example looks up HubSpot, Salesforce, Pipedrive and Zoho. Use the IDs to pull each competitor's ads in a second run.",
    "url": "https://apify.com/panix/google-ads-transparency-scraper/examples/google-ads-find-crm-competitor-advertisers"
-  },
-  {
-   "name": "google-ads-hubspot-youtube-ads",
-   "title": "See the YouTube ads HubSpot runs",
-   "desc": "Look up a company by its domain and list only its YouTube ads. The example uses hubspot.com. Change the domain and platform to study any competitor.",
-   "url": "https://apify.com/panix/google-ads-transparency-scraper/examples/google-ads-hubspot-youtube-ads"
   }
  ],
  "tiktok-ads-scraper": [
@@ -393,12 +381,6 @@
    "title": "Find the top TikTok beauty ads by click rate",
    "desc": "List the best performing TikTok ads in Beauty & Personal Care in the US for the last 30 days, sorted by click-through rate. Use it to find creative angles that work.",
    "url": "https://apify.com/panix/tiktok-ads-scraper/examples/tiktok-top-ads-beauty-by-ctr"
-  },
-  {
-   "name": "tiktok-ad-library-nike-ads-france",
-   "title": "See the ads Nike runs on TikTok in France",
-   "desc": "Search the TikTok Ad Library for an advertiser in France and list its ads with dates, format and reach. Change the brand or country to research competitors.",
-   "url": "https://apify.com/panix/tiktok-ads-scraper/examples/tiktok-ad-library-nike-ads-france"
   },
   {
    "name": "tiktok-ads-ecommerce-best-converting",
@@ -413,18 +395,6 @@
    "title": "See the ads HubSpot runs on LinkedIn",
    "desc": "Look up an advertiser in the LinkedIn Ad Library and list its ads with format, dates and impressions range. The example uses HubSpot. Change the name to research any competitor.",
    "url": "https://apify.com/panix/linkedin-ad-library-scraper/examples/linkedin-ads-hubspot"
-  },
-  {
-   "name": "linkedin-video-ads-salesforce",
-   "title": "Find the LinkedIn video ads Salesforce runs",
-   "desc": "List only the video ads of an advertiser in the LinkedIn Ad Library. The example uses Salesforce. Use it to study competitor video creative.",
-   "url": "https://apify.com/panix/linkedin-ad-library-scraper/examples/linkedin-video-ads-salesforce"
-  },
-  {
-   "name": "linkedin-cybersecurity-ads-in-germany-france",
-   "title": "Find cybersecurity ads on LinkedIn in Germany and France",
-   "desc": "Search LinkedIn ads by keyword for cybersecurity shown in Germany and France, including EU targeting data. Use it to see who advertises in a market.",
-   "url": "https://apify.com/panix/linkedin-ad-library-scraper/examples/linkedin-cybersecurity-ads-in-germany-france"
   }
  ],
  "google-news-scraper": [
@@ -661,6 +631,38 @@
    "title": "Vinted listings with full details and seller rating",
    "desc": "Stone Island listings on vinted.fr with the description, all photos, colour, material, category, upload time and the seller's rating, reviews and last-seen time.",
    "url": "https://apify.com/panix/vinted-scraper/examples/vinted-listings-with-full-details"
+  }
+ ],
+ "app-reviews-scraper": [
+  {
+   "name": "app-store-and-google-play-complaints",
+   "title": "Find what users complain about: 1 and 2 star app reviews",
+   "desc": "The newest 1-star and 2-star reviews of Duolingo in the App Store and Google Play, from the last 30 days, with app version and the developer's reply.",
+   "url": "https://apify.com/panix/app-reviews-scraper/examples/app-store-and-google-play-complaints"
+  },
+  {
+   "name": "new-app-review-alerts",
+   "title": "New app review alerts (only new reviews each run)",
+   "desc": "Schedule this task every day and get only the reviews that were not delivered before, for Calm and Headspace in both stores. Send them to Slack, email or Sheets.",
+   "url": "https://apify.com/panix/app-reviews-scraper/examples/new-app-review-alerts"
+  },
+  {
+   "name": "compare-competitor-apps-reviews",
+   "title": "Compare competitor apps: complaints in the top apps of a niche",
+   "desc": "Type a niche such as 'meditation app'. The top 3 matches in the App Store and in Google Play are found for you and their newest 1 and 2 star reviews are collected.",
+   "url": "https://apify.com/panix/app-reviews-scraper/examples/compare-competitor-apps-reviews"
+  },
+  {
+   "name": "app-rating-tracker",
+   "title": "Track app ratings: average, star breakdown, installs",
+   "desc": "One row per app and country with the average rating, the 1 to 5 star counts, total ratings, installs and last update, for fitness apps in the US, UK and Germany. Run it daily to chart the rating.",
+   "url": "https://apify.com/panix/app-reviews-scraper/examples/app-rating-tracker"
+  },
+  {
+   "name": "app-reviews-mentioning-refund-or-cancel",
+   "title": "App reviews that mention refund, cancel or subscription",
+   "desc": "Spotify reviews in the App Store and Google Play that contain refund, cancel or subscription words, newest first. Spot billing problems before they reach support.",
+   "url": "https://apify.com/panix/app-reviews-scraper/examples/app-reviews-mentioning-refund-or-cancel"
   }
  ]
 }

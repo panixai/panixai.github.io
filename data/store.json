@@ -86,10 +86,10 @@
     },
     "stats": {
       "totalUsers": 13,
-      "totalRuns": 280,
+      "totalRuns": 307,
       "totalUsers7Days": 4,
-      "totalUsers30Days": 7,
-      "totalUsers90Days": 7,
+      "totalUsers30Days": 8,
+      "totalUsers90Days": 8,
       "actorReviewRating": 0,
       "actorReviewCount": 0
     },
@@ -192,11 +192,11 @@
       }
     },
     "stats": {
-      "totalUsers": 23,
-      "totalRuns": 1023,
-      "totalUsers7Days": 11,
-      "totalUsers30Days": 18,
-      "totalUsers90Days": 18,
+      "totalUsers": 24,
+      "totalRuns": 1027,
+      "totalUsers7Days": 9,
+      "totalUsers30Days": 19,
+      "totalUsers90Days": 19,
       "actorReviewRating": 0,
       "actorReviewCount": 0
     },
@@ -313,7 +313,7 @@
     },
     "stats": {
       "totalUsers": 4,
-      "totalRuns": 5606,
+      "totalRuns": 5849,
       "totalUsers7Days": 2,
       "totalUsers30Days": 2,
       "totalUsers90Days": 2,
@@ -440,9 +440,9 @@
       }
     },
     "stats": {
-      "totalUsers": 10,
-      "totalRuns": 96,
-      "totalUsers7Days": 2,
+      "totalUsers": 12,
+      "totalRuns": 108,
+      "totalUsers7Days": 1,
       "totalUsers30Days": 4,
       "totalUsers90Days": 4,
       "actorReviewRating": 0,
@@ -1277,7 +1277,7 @@
     },
     "stats": {
       "totalUsers": 4,
-      "totalRuns": 15754,
+      "totalRuns": 17669,
       "totalUsers7Days": 3,
       "totalUsers30Days": 4,
       "totalUsers90Days": 4,
@@ -1671,7 +1671,7 @@
     },
     "stats": {
       "totalUsers": 5,
-      "totalRuns": 111,
+      "totalRuns": 113,
       "totalUsers7Days": 2,
       "totalUsers30Days": 4,
       "totalUsers90Days": 4,
@@ -2120,11 +2120,11 @@
       }
     },
     "stats": {
-      "totalUsers": 5,
-      "totalRuns": 73,
-      "totalUsers7Days": 0,
-      "totalUsers30Days": 2,
-      "totalUsers90Days": 2,
+      "totalUsers": 7,
+      "totalRuns": 78,
+      "totalUsers7Days": 1,
+      "totalUsers30Days": 3,
+      "totalUsers90Days": 3,
       "actorReviewRating": 0,
       "actorReviewCount": 0
     },
@@ -2401,7 +2401,7 @@
     },
     "stats": {
       "totalUsers": 11,
-      "totalRuns": 4088,
+      "totalRuns": 4089,
       "totalUsers7Days": 4,
       "totalUsers30Days": 7,
       "totalUsers90Days": 7,
@@ -3499,5 +3499,102 @@
       "actorReviewCount": 0
     },
     "url": "https://apify.com/panix/telegram-scraper"
+  },
+  {
+    "id": "tTSUxfOrxhji3bcNL",
+    "title": "App Store & Google Play Reviews Scraper",
+    "name": "app-reviews-scraper",
+    "username": "panix",
+    "description": "Scrape app reviews from the Apple App Store and Google Play: stars, text, date, app version, developer reply and helpful votes. Any country, filter by stars, dates or words, or get only new reviews on every run. No login, no API key.",
+    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
+      "DEVELOPER_AND_TECH",
+      "REVIEW_SITES",
+      "APPLE_APP_STORE",
+      "GOOGLE_PLAY",
+      "REVIEWS",
+      "SEARCH_RESULTS",
+      "RUN"
+    ],
+    "readmeSummary": "## App Store & Google Play Reviews Scraper\n\nA scraper that collects user reviews from both the Apple App Store and Google Play in a single run, aggregating per-country review lists and app metadata. It extracts review-level data such as star rating, title, body text, review date, app version when available, helpful/reaction counts, and developer replies (with reply date), and can also return optional app-level metadata like average rating, star distribution, total ratings, installs, current version, and last update. The Actor supports searching apps by name or by link/ID, pre-run filtering by star ratings, date ranges, keywords, app version and presence of text, sorting by newest or most helpful, multi-country and language selection for store lists, monitoring to deliver only newly seen reviews across runs, parallelized reads for high throughput, and a proxy-fallback mechanism for requests.\n\n## Use cases\n\n- Product and support teams monitoring post-release user complaints and developer replies.  \n- App makers and indie developers mining low-rated reviews to identify missing features and pain points.  \n- Researchers and analysts building review datasets for sentiment analysis, topic modeling, or LLM prompt generation.  \n- ASO teams and agencies tracking average rating, star breakdown and rating trends across apps and countries.  \n- Automation builders pushing new reviews into collaboration and ticketing tools (Slack, Notion, Sheets, helpdesk integrations).  \n- Generating alerts for new reviews on a daily or scheduled cadence (receive only newly discovered reviews).  \n- Finding apps by name and scraping the top matches across both stores for competitive research.  \n- Extracting recent 1- and 2-star complaints across stores and countries.  \n- Comparing competitor apps by lowest-rated reviews and market differences across countries.  \n- Tracking app rating history and star-distribution trends per app and country.  \n- Searching for reviews that mention refunds, cancellations, subscription issues, crashes, or other keywords.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.0005
+          },
+          "review": {
+            "eventTitle": "Review",
+            "eventDescription": "One app review: stars, title, text, date, app version (Google Play), helpful votes, developer reply, review link and the app and country it belongs to. No-result and error rows are free.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.00015
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00009
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.00008
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.00008
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00008
+              }
+            }
+          },
+          "app-info": {
+            "eventTitle": "App facts row",
+            "eventDescription": "One row per app and country with the average rating, the 1 to 5 star breakdown, total ratings and reviews, installs, version and last update. Switch it off with 'Add one row with the app's facts'. Apps that are not found are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0013
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.001
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 36,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/panix/app-reviews-scraper"
   }
 ]
