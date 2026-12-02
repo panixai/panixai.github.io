@@ -1033,6 +1033,48 @@
   ],
   "flow": "Every 30 min · only new listings · Telegram"
  },
+ "etsy-scraper": {
+  "run": "2m63XLbxtccry2FmC",
+  "input": {
+   "searchQueries": [
+    "leather wallet"
+   ],
+   "maxItems": 40
+  },
+  "cols": [
+   "title",
+   "price",
+   "shopSales"
+  ],
+  "rows": [
+   [
+    "Personalized Slim Wallet, Fathers…",
+    "$24.95",
+    "26.9K"
+   ],
+   [
+    "Leather Wallet Handmade leather w…",
+    "$34",
+    "25.9K"
+   ],
+   [
+    "Personalized Leather Wallet Engra…",
+    "$19.5",
+    "29.7K"
+   ],
+   [
+    "Personalized Leather RFID Wallet,…",
+    "$28",
+    "43.4K"
+   ]
+  ],
+  "use": [
+   "Product research and price benchmarking",
+   "Keyword rank and ad-slot tracking",
+   "Competitor shop monitoring"
+  ],
+  "flow": "Daily · rank and prices · Google Sheets"
+ },
  "fiverr-scraper": {
   "run": "pYjuQnUU7goSxe3uZ",
   "input": {

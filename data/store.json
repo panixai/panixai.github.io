@@ -86,7 +86,7 @@
     },
     "stats": {
       "totalUsers": 13,
-      "totalRuns": 308,
+      "totalRuns": 309,
       "totalUsers7Days": 4,
       "totalUsers30Days": 8,
       "totalUsers90Days": 8,
@@ -193,7 +193,7 @@
     },
     "stats": {
       "totalUsers": 24,
-      "totalRuns": 1035,
+      "totalRuns": 1039,
       "totalUsers7Days": 9,
       "totalUsers30Days": 19,
       "totalUsers90Days": 19,
@@ -313,7 +313,7 @@
     },
     "stats": {
       "totalUsers": 4,
-      "totalRuns": 5849,
+      "totalRuns": 5861,
       "totalUsers7Days": 2,
       "totalUsers30Days": 2,
       "totalUsers90Days": 2,
@@ -1277,7 +1277,7 @@
     },
     "stats": {
       "totalUsers": 4,
-      "totalRuns": 18295,
+      "totalRuns": 18655,
       "totalUsers7Days": 3,
       "totalUsers30Days": 4,
       "totalUsers90Days": 4,
@@ -1599,7 +1599,7 @@
     },
     "stats": {
       "totalUsers": 3,
-      "totalRuns": 75,
+      "totalRuns": 76,
       "totalUsers7Days": 2,
       "totalUsers30Days": 2,
       "totalUsers90Days": 2,
@@ -2910,6 +2910,132 @@
     "url": "https://apify.com/panix/espn-sports-scraper"
   },
   {
+    "id": "DQEfadc21TOD6WVEL",
+    "title": "Company Registry & KYB API: Official Company Data",
+    "name": "company-registry-api",
+    "username": "panix",
+    "description": "Check that a company is real, active and matches the name and address you were given, using official registries: UK Companies House, France, Norway, Czechia, Finland, Singapore, Poland and the global LEI index. Officers, LEI, parent company. No keys. Call it over HTTP or run it as a batch.",
+    "pictureUrl": "https://images.apifyusercontent.com/O5yKa5cjO1D4QqTS6VjChv-w6SDsijvzvC_vwfJ7rvE/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItRFFFZmFkYzIxVE9ENldWRUwtUGI0TzBmcXk2Zy1LWUJfQ29tcGFueV9SZWdpc3RyeV9JY29uLnBuZw.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
+      "ENRICH_COMPANY_PROFILES",
+      "AI_AND_ML",
+      "B2B_AND_COMPANY_DATA",
+      "GOVERNMENT_AND_PUBLIC_DATA",
+      "COMPANY_DATA",
+      "CONTACT_DETAILS",
+      "PROFILES",
+      "SEARCH_RESULTS",
+      "MCP_SERVER",
+      "MULTI_TENANT_SERVER"
+    ],
+    "readmeSummary": "## Company Registry & KYB API\n\nA live company-verification Actor that queries official national company registers and the GLEIF LEI index to perform KYB (know-your-business) checks and return a unified, normalized company record. It reads source registers (UK Companies House, France INSEE/RNE, Norway Brønnøysund, Czech ARES/Commercial Register, Finland PRH/YTJ, Singapore ACRA, Poland KRS) and the worldwide LEI index to produce: a KYB verdict with structured checks and risk flags (existence, name similarity, active status, insolvency, address overlap, age-related flags), ranked name-search candidates with a 0–1 name-match score using normalization (ignores legal suffixes, accents, word order, previous names), and a full company profile standardized across countries containing legal name, registration identifiers, status and status text, legal form, incorporation date, address, industry codes, officer listings where published, LEI and direct/ultimate parent group data from GLEIF. Technical capabilities include live register lookups, GLEIF LEI/group resolution, consistent single record shape for multiple registers, fast HTTP server responses (seconds) and batch processing for bulk verification.\n\n## Use cases\n\n- KYB and onboarding checks for compliance teams verifying new customers, suppliers or partners.  \n- Merchant/company pre-activation checks for fintechs, marketplaces and payment platforms.  \n- Cleaning and deduplicating company names and numbers for sales ops and CRM; spotting dissolved or insolvent accounts.  \n- Supplier validation and credit/procurement analysis to confirm trading status and ownership.  \n- Automated workflows and AI agents (e.g., n8n / Make / Zapier integrations) needing a fast \"is this company real?\" decision.  \n- Bulk verification of lists of companies (KYB checks) and batch profiling by registration numbers.  \n- Name-to-registration lookups to find official company numbers from company names.  \n- Parent-company and LEI lookups to obtain direct and ultimate parent relationships via the LEI index.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.00005
+          },
+          "company-profile": {
+            "eventTitle": "Company record",
+            "eventDescription": "One full company record by registration number: status, legal form, address, industry codes, officers (UK, France, Norway, Czechia), LEI and parent companies. A number the registry does not know is free.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.007
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.006
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0054
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0048
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0048
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0048
+              }
+            }
+          },
+          "company-search": {
+            "eventTitle": "Name search",
+            "eventDescription": "One search by company name, billed once however many candidates it returns (up to 25). Searches with no result are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0025
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0018
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0015
+              }
+            }
+          },
+          "kyb-check": {
+            "eventTitle": "KYB check",
+            "eventDescription": "One verification: finds the company in the official registry, compares name and address, checks status and insolvency, and returns a verified / review verdict with the full record. A company that cannot be found (not_found) is free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.018
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.015
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0135
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.012
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.012
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.012
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 11,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/panix/company-registry-api"
+  },
+  {
     "id": "KVBOy5AOdL5gyiDEF",
     "title": "Google Trends API: Interest, Related Queries, Trending Now",
     "name": "google-trends-api",
@@ -3599,25 +3725,27 @@
     "url": "https://apify.com/panix/app-reviews-scraper"
   },
   {
-    "id": "DQEfadc21TOD6WVEL",
-    "title": "Company Registry & KYB API: Official Company Data",
-    "name": "company-registry-api",
+    "id": "0njl11siBZQ9ReIhT",
+    "title": "Etsy Scraper: Listings, Prices, Sales, Ads, Shops",
+    "name": "etsy-scraper",
     "username": "panix",
-    "description": "Check that a company is real, active and matches the name and address you were given, using official registries: UK Companies House, France, Norway, Czechia, Finland, Singapore, Poland and the global LEI index. Officers, LEI, parent company. No keys. Call it over HTTP or run it as a batch.",
-    "pictureUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/vJat0kiqYbbEugciw-actor-DQEfadc21TOD6WVEL-Pb4O0fqy6g-KYB_Company_Registry_Icon.png",
+    "description": "Scrape Etsy without login: search, category, shop and listing pages with prices, sale prices, ratings, Etsy Ads flags, shop sales, favorites and 24-hour demand. Many pages per search, price filters, full listing details and shop profiles for product research and price tracking.",
+    "pictureUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/vJat0kiqYbbEugciw-actor-0njl11siBZQ9ReIhT-rR60Jd4btV-Etsy_Sales_and_Ads_Icon.png",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
     "userFullName": "PANIX AI LAB",
     "notice": "NONE",
     "categories": [
-      "MULTI_TENANT_SERVER"
+      "ECOMMERCE",
+      "AUTOMATION",
+      "LEAD_GENERATION"
     ],
-    "readmeSummary": "",
+    "readmeSummary": "## Etsy Scraper: Listings, Prices, Sales, Ads and Shops (No Login)\n\nA web scraper that extracts Etsy search results, category pages, shop catalogs and single listing pages into structured per-listing records without requiring an Etsy account, cookies, or API key. It opens real Etsy pages as a shopper (renders cards, ad slots and badges), walks search result pages (about 50 listings per page, up to thousands of listings per query), and applies filters and sort orders to collect listing metadata (title, price, sale/original price and discount, rating and review counts, shipping flags, ad indicator, visible badges, photo and URL) plus optional full listing details (description, all photos, category path, stock, favorites, listing date, recent purchase counts, shipping cost and origin, recent reviews) and optional shop profiles (shop sales, rating, location, join year). Technical capabilities include multi-page crawling, real browser rendering, proxy-country selection for localized currency and results, selective per-listing detail fetching (throttled, ~1 listing/second), shop and single-listing mode, and identification of ad placements versus organic results.\n\n## Use cases\n\n- Competitive analysis by Etsy sellers to inspect pricing, ad slot presence and competitors' listings\n- Product research and dropshipping to find fast-moving items (recent purchases, favorites, stock)\n- Market sizing and keyword validation for print-on-demand or digital product creators\n- Monitoring deals and discounts (on-sale items, free-shipping filters, cheapest-first sorting)\n- Spy on a competitor shop to gather all products plus shop-level sales, rating, location and join year\n- Keyword ranking and ad-slot analysis to determine listing positions and which results are paid ads\n- Scheduled tracking for agencies and analysts to follow prices, sales and rankings over time\n- Integration with automation and AI workflows (n8n, Make, Zapier, LangChain) that need Etsy data on demand",
     "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
       "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-12-02T14:31:43.485Z",
-      "startedAt": "2026-12-02T14:31:42.940Z",
+      "createdAt": "2026-12-02T17:18:00.790Z",
+      "startedAt": "2026-12-02T17:17:59.666Z",
       "minimalMaxTotalChargeUsd": null,
       "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
@@ -3626,16 +3754,41 @@
             "eventTitle": "Actor Start",
             "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
             "isOneTimeEvent": true,
-            "eventPriceUsd": 0.00005
+            "eventPriceUsd": 0.005
           },
-          "company-profile": {
-            "eventTitle": "Company record",
-            "eventDescription": "One full company record by registration number: status, legal form, address, industry codes, officers (UK, France, Norway, Czechia), LEI and parent companies. A number the registry does not know is free.",
+          "listing": {
+            "eventTitle": "Listing",
+            "eventDescription": "One Etsy listing from a search, category, market or shop page: title, price, sale price, rating, reviews, free shipping, Etsy Ad flag, badges, shop, photo and link. Listings removed by your filters or already seen are free.",
             "isPrimaryEvent": true,
             "isOneTimeEvent": false,
             "eventTieredPricingUsd": {
               "FREE": {
-                "tieredEventPriceUsd": 0.007
+                "tieredEventPriceUsd": 0.003
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0025
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0019
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0019
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0019
+              }
+            }
+          },
+          "listing-details": {
+            "eventTitle": "Listing details",
+            "eventDescription": "Full details of one listing (only when Add full listing details is on, or for a listing link or ID): description, all photos, category, stock, favorites, listing date, people who bought it in the last 24 hours, shipping cost and origin, recent reviews. Listings that fail to open are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.008
               },
               "BRONZE": {
                 "tieredEventPriceUsd": 0.006
@@ -3654,53 +3807,28 @@
               }
             }
           },
-          "company-search": {
-            "eventTitle": "Name search",
-            "eventDescription": "One search by company name, billed once however many candidates it returns (up to 25). Searches with no result are free.",
+          "shop-profile": {
+            "eventTitle": "Shop profile",
+            "eventDescription": "One shop profile, once per shop (only when Add shop profile data is on): total sales, rating, review count, location, admirers and the year it joined Etsy. Shops that fail to open are free.",
             "isOneTimeEvent": false,
             "eventTieredPricingUsd": {
               "FREE": {
-                "tieredEventPriceUsd": 0.0025
+                "tieredEventPriceUsd": 0.008
               },
               "BRONZE": {
-                "tieredEventPriceUsd": 0.002
+                "tieredEventPriceUsd": 0.006
               },
               "SILVER": {
-                "tieredEventPriceUsd": 0.0018
+                "tieredEventPriceUsd": 0.0054
               },
               "GOLD": {
-                "tieredEventPriceUsd": 0.0015
+                "tieredEventPriceUsd": 0.0048
               },
               "PLATINUM": {
-                "tieredEventPriceUsd": 0.0015
+                "tieredEventPriceUsd": 0.0048
               },
               "DIAMOND": {
-                "tieredEventPriceUsd": 0.0015
-              }
-            }
-          },
-          "kyb-check": {
-            "eventTitle": "KYB check",
-            "eventDescription": "One verification: finds the company in the official registry, compares name and address, checks status and insolvency, and returns a verified / review verdict with the full record. A company that cannot be found (not_found) is free.",
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.018
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.015
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0135
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.012
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.012
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.012
+                "tieredEventPriceUsd": 0.0048
               }
             }
           }
@@ -3709,13 +3837,13 @@
     },
     "stats": {
       "totalUsers": 1,
-      "totalRuns": 10,
+      "totalRuns": 30,
       "totalUsers7Days": 0,
       "totalUsers30Days": 0,
       "totalUsers90Days": 0,
       "actorReviewRating": 0,
       "actorReviewCount": 0
     },
-    "url": "https://apify.com/panix/company-registry-api"
+    "url": "https://apify.com/panix/etsy-scraper"
   }
 ]

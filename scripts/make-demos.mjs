@@ -60,6 +60,8 @@ const C = {
     use: ['Release feedback and complaint tracking', 'Competitor app research', 'New-review alerts to Slack or tickets'], flow: 'Every morning · only new reviews · Slack' },
   'vinted-scraper': { pick: 0, keep: ['searchQueries', 'countries', 'minBelowMedianPercent'], filter: r => r.type === 'listing', cols: [['title', r => cut(r.title, 32)], ['price', r => money(r.price, r.currency)], ['belowUsual', r => r.belowMedianPercent + '%']],
     use: ['Reselling deals below the usual price', 'New-listing and price-drop alerts', 'Price comparison across 28 countries'], flow: 'Every 30 min · only new listings · Telegram' },
+  'etsy-scraper': { pick: 0, keep: ['searchQueries', 'maxItems'], filter: r => !!r.title, cols: [['title', r => cut(r.title, 34)], ['price', r => '$' + r.price], ['shopSales', r => short(r.shopSalesCount)]],
+    use: ['Product research and price benchmarking', 'Keyword rank and ad-slot tracking', 'Competitor shop monitoring'], flow: 'Daily · rank and prices · Google Sheets' },
   'fiverr-scraper': { pick: 0, keep: ['searchQueries', 'maxGigs', 'sellerLevels', 'minReviews'], filter: r => r.type === 'gig', cols: [['title', r => cut(r.title, 38)], ['from', r => '$' + r.priceFrom], ['rating', r => String(r.gigRating)]],
     use: ['Price your own gig', 'Free market report per search', 'Rank and new-gig alerts'], flow: 'Daily · new and changed gigs · Discord' },
   'telegram-scraper': { pick: 0, keep: ['channels', 'maxPostsPerChannel'], filter: r => r.type === 'post' && r.channel === 'WatcherGuru', cols: [['text', r => cut((r.text || '').replace(/^JUST IN:\s*/, ''), 38)], ['views', r => short(r.views)], ['reactions', r => short(r.reactionsTotal)]],
