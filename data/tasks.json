@@ -201,12 +201,6 @@
    "title": "Find companies similar to a competitor on LinkedIn",
    "desc": "Start from one LinkedIn company page and get the similar companies LinkedIn suggests. The example starts from HubSpot. Use it to map competitors in a market.",
    "url": "https://apify.com/panix/linkedin-company-scraper/examples/linkedin-find-competitor-companies"
-  },
-  {
-   "name": "linkedin-company-recent-posts",
-   "title": "Read the recent LinkedIn posts of a company",
-   "desc": "Get the latest posts from a company's LinkedIn page with reactions and comment counts. The example reads Stripe. Use it to see what a competitor or customer is announcing.",
-   "url": "https://apify.com/panix/linkedin-company-scraper/examples/linkedin-company-recent-posts"
   }
  ],
  "instagram-reel-transcript": [
@@ -665,6 +659,12 @@
    "title": "Etsy keyword ranking and ad slots",
    "desc": "The first results for an Etsy keyword with position, page, whether each one is a paid Etsy Ad, badges and shop sales. Run it on a schedule to track rankings and see who buys the top ad slots.",
    "url": "https://apify.com/panix/etsy-scraper/examples/etsy-keyword-ranking-and-ad-slots"
+  },
+  {
+   "name": "etsy-price-drop-and-new-listing-alerts",
+   "title": "Etsy price drop and new listing alerts",
+   "desc": "Watch an Etsy keyword on a schedule. The first run remembers the newest listings; every later run returns only listings that are new, dropped their price or started a sale, and skips everything else for free.",
+   "url": "https://apify.com/panix/etsy-scraper/examples/etsy-price-drop-and-new-listing-alerts"
   }
  ]
 }

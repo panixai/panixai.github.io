@@ -86,7 +86,7 @@
     },
     "stats": {
       "totalUsers": 13,
-      "totalRuns": 309,
+      "totalRuns": 315,
       "totalUsers7Days": 4,
       "totalUsers30Days": 8,
       "totalUsers90Days": 8,
@@ -193,7 +193,7 @@
     },
     "stats": {
       "totalUsers": 24,
-      "totalRuns": 1039,
+      "totalRuns": 1046,
       "totalUsers7Days": 9,
       "totalUsers30Days": 19,
       "totalUsers90Days": 19,
@@ -313,7 +313,7 @@
     },
     "stats": {
       "totalUsers": 4,
-      "totalRuns": 5861,
+      "totalRuns": 5913,
       "totalUsers7Days": 2,
       "totalUsers30Days": 2,
       "totalUsers90Days": 2,
@@ -441,7 +441,7 @@
     },
     "stats": {
       "totalUsers": 12,
-      "totalRuns": 111,
+      "totalRuns": 112,
       "totalUsers7Days": 1,
       "totalUsers30Days": 4,
       "totalUsers90Days": 4,
@@ -1277,7 +1277,7 @@
     },
     "stats": {
       "totalUsers": 4,
-      "totalRuns": 18655,
+      "totalRuns": 18789,
       "totalUsers7Days": 3,
       "totalUsers30Days": 4,
       "totalUsers90Days": 4,
@@ -1598,11 +1598,11 @@
       }
     },
     "stats": {
-      "totalUsers": 3,
-      "totalRuns": 76,
-      "totalUsers7Days": 2,
-      "totalUsers30Days": 2,
-      "totalUsers90Days": 2,
+      "totalUsers": 1,
+      "totalRuns": 77,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 1,
+      "totalUsers90Days": 1,
       "actorReviewRating": 0,
       "actorReviewCount": 0
     },
@@ -2400,11 +2400,11 @@
       }
     },
     "stats": {
-      "totalUsers": 11,
-      "totalRuns": 4089,
-      "totalUsers7Days": 4,
-      "totalUsers30Days": 7,
-      "totalUsers90Days": 7,
+      "totalUsers": 12,
+      "totalRuns": 4094,
+      "totalUsers7Days": 5,
+      "totalUsers30Days": 8,
+      "totalUsers90Days": 8,
       "actorReviewRating": 0,
       "actorReviewCount": 0
     },
@@ -2943,7 +2943,7 @@
             "eventTitle": "Actor Start",
             "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
             "isOneTimeEvent": true,
-            "eventPriceUsd": 0.00005
+            "eventPriceUsd": 5e-05
           },
           "company-profile": {
             "eventTitle": "Company record",
@@ -3065,7 +3065,7 @@
             "eventTitle": "Actor Start",
             "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
             "isOneTimeEvent": true,
-            "eventPriceUsd": 0.00005
+            "eventPriceUsd": 5e-05
           },
           "trend-report": {
             "eventTitle": "Trends report",
@@ -3672,16 +3672,16 @@
                 "tieredEventPriceUsd": 0.0001
               },
               "SILVER": {
-                "tieredEventPriceUsd": 0.00009
+                "tieredEventPriceUsd": 9e-05
               },
               "GOLD": {
-                "tieredEventPriceUsd": 0.00008
+                "tieredEventPriceUsd": 8e-05
               },
               "PLATINUM": {
-                "tieredEventPriceUsd": 0.00008
+                "tieredEventPriceUsd": 8e-05
               },
               "DIAMOND": {
-                "tieredEventPriceUsd": 0.00008
+                "tieredEventPriceUsd": 8e-05
               }
             }
           },
@@ -3729,7 +3729,7 @@
     "title": "Etsy Scraper: Listings, Prices, Sales, Ads, Shops",
     "name": "etsy-scraper",
     "username": "panix",
-    "description": "Scrape Etsy without login: search, category, shop and listing pages with prices, sale prices, ratings, Etsy Ads flags, shop sales, favorites and 24-hour demand. Many pages per search, price filters, full listing details and shop profiles for product research and price tracking.",
+    "description": "Scrape Etsy without login: search, category, shop and listing pages with prices, sale prices, ratings, Etsy Ads flags, shop sales, favorites and 24-hour demand. Many pages per search, full listing details and shop profiles. Monitor price drops and new listings on a schedule, or call it as an API.",
     "pictureUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/vJat0kiqYbbEugciw-actor-0njl11siBZQ9ReIhT-rR60Jd4btV-Etsy_Sales_and_Ads_Icon.png",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
     "userFullName": "PANIX AI LAB",
