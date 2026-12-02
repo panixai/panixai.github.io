@@ -884,6 +884,62 @@
   ],
   "flow": "Call live over HTTP or MCP · or weekly batch · Sheets"
  },
+ "company-registry-api": {
+  "run": "HMOVWbEK2QL288pXx",
+  "input": {
+   "mode": "verify",
+   "companies": [
+    {
+     "name": "Tesco PLC",
+     "country": "GB"
+    },
+    {
+     "name": "Carrefour",
+     "country": "FR",
+     "registrationNumber": "652014051"
+    },
+    {
+     "name": "Equinor ASA",
+     "country": "NO",
+     "registrationNumber": "923609016",
+     "address": "Forusbeen 50, Stavanger"
+    }
+   ]
+  },
+  "cols": [
+   "company",
+   "status",
+   "verdict"
+  ],
+  "rows": [
+   [
+    "",
+    "",
+    "verified"
+   ],
+   [
+    "",
+    "",
+    "verified"
+   ],
+   [
+    "",
+    "",
+    "verified"
+   ],
+   [
+    "",
+    "",
+    "verified"
+   ]
+  ],
+  "use": [
+   "Customer and supplier KYB checks",
+   "Parent company and officer lookup",
+   "Company data for AI agents"
+  ],
+  "flow": "Call live over HTTP or MCP · or batch a list · CRM"
+ },
  "app-reviews-scraper": {
   "run": "KqVb5CAtD2JXCjb1I",
   "input": {

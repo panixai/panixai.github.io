@@ -253,12 +253,6 @@
    "title": "Find Walmart deals under $50 sold by Walmart",
    "desc": "List highly rated wireless headphones under $50 that Walmart sells itself, not third-party sellers. Each row shows price, rating and offer details. Change the product and price cap to hunt other deals.",
    "url": "https://apify.com/panix/walmart-scraper/examples/walmart-deals-sold-by-walmart-under-50"
-  },
-  {
-   "name": "walmart-product-reviews-export",
-   "title": "Export recent customer reviews of Walmart products",
-   "desc": "Pull the newest customer reviews for the top Walmart results of a search. The example reads 20 reviews each for two air fryers. Use it for product research and complaint mining.",
-   "url": "https://apify.com/panix/walmart-scraper/examples/walmart-product-reviews-export"
   }
  ],
  "pinterest-scraper": [
@@ -477,26 +471,6 @@
    "url": "https://apify.com/panix/upwork-jobs-scraper/examples/upwork-new-fixed-price-automation-jobs"
   }
  ],
- "espn-sports-scraper": [
-  {
-   "name": "espn-scores-and-schedules",
-   "title": "Get today's sports scores and schedules from ESPN",
-   "desc": "Export yesterday's results, live games and tomorrow's schedule for NBA, NFL, MLB, NHL and the Premier League: teams, score, status, venue, TV channel and the betting line when ESPN lists one. Change the leagues or dates to cover any of 50+ leagues.",
-   "url": "https://apify.com/panix/espn-sports-scraper/examples/espn-scores-and-schedules"
-  },
-  {
-   "name": "espn-box-scores-and-odds",
-   "title": "Get ESPN box scores, player stats and betting odds",
-   "desc": "Export finished games of the last three days with the full box score: team stats, every player's stats, spread, total and moneyline with opening and closing numbers, officials and the recap. The example reads NBA, NHL, MLB and NFL games.",
-   "url": "https://apify.com/panix/espn-sports-scraper/examples/espn-box-scores-and-odds"
-  },
-  {
-   "name": "espn-injury-report",
-   "title": "Get the NFL, NBA, MLB and NHL injury report from ESPN",
-   "desc": "Export the current injury list with player, team, status, injury, body part, side, expected return date and the analyst note. The example reads NBA, NHL and WNBA; add NFL, MLB or college football. Turn on Only new to get just the changes each morning.",
-   "url": "https://apify.com/panix/espn-sports-scraper/examples/espn-injury-report"
-  }
- ],
  "google-trends-api": [
   {
    "name": "google-trends-compare-keywords",
@@ -663,6 +637,32 @@
    "title": "App reviews that mention refund, cancel or subscription",
    "desc": "Spotify reviews in the App Store and Google Play that contain refund, cancel or subscription words, newest first. Spot billing problems before they reach support.",
    "url": "https://apify.com/panix/app-reviews-scraper/examples/app-reviews-mentioning-refund-or-cancel"
+  }
+ ],
+ "company-registry-api": [
+  {
+   "name": "kyb-check-company-list",
+   "title": "Verify a list of companies against official registries (KYB)",
+   "desc": "Check that each company on your list exists, is active and matches the name and address you have. The example verifies a UK retailer, a Norwegian energy company and a Finnish telecom company and returns a verified, review or not_found verdict with the checks and risk flags. Replace the list with your suppliers or customers.",
+   "url": "https://apify.com/panix/company-registry-api/examples/kyb-check-company-list"
+  },
+  {
+   "name": "find-uk-company-number-by-name",
+   "title": "Find UK company numbers by company name",
+   "desc": "Turn company names into UK Companies House numbers. The example searches for Tesco, Marks and Spencer and Rolls-Royce and returns the best matching companies with company number, status, address and a name match score, so you can pick the right legal entity.",
+   "url": "https://apify.com/panix/company-registry-api/examples/find-uk-company-number-by-name"
+  },
+  {
+   "name": "company-parent-and-lei-lookup",
+   "title": "Find the parent company and LEI of a legal entity",
+   "desc": "Look up a company by LEI and get its legal name, status, registered address, registration authority number and its direct and ultimate parent from the global LEI index. The example looks up Tesco PLC and Amazon.com Services LLC.",
+   "url": "https://apify.com/panix/company-registry-api/examples/company-parent-and-lei-lookup"
+  },
+  {
+   "name": "company-records-with-officers",
+   "title": "Company records with officers: UK, France, Norway, Czechia",
+   "desc": "Get the full official record of companies by registration number: legal name, status, legal form, address, industry codes, officers with roles, LEI and parent company. The example reads Tesco (UK), Carrefour (France), Equinor (Norway) and Asseco (Czechia) in one run.",
+   "url": "https://apify.com/panix/company-registry-api/examples/company-records-with-officers"
   }
  ]
 }

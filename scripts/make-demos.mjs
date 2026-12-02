@@ -54,6 +54,8 @@ const C = {
     use: ['Betting models with odds and box scores', 'Injury alerts for fantasy players', 'Daily recap newsletters and dashboards'], flow: 'Every morning · only new or changed rows · Slack' },
   'google-trends-api': { pick: 0, keep: ['keywords', 'geos', 'timeRange'], short: { timeRange: 'past_5_years' }, filter: r => r.type === 'trends', cols: [['keyword', r => cut(r.keyword, 22)], ['peakDate', r => r.peakDate], ['direction', r => r.direction]],
     use: ['Seasonal demand and keyword research', 'Trend dashboards and alerts', 'Live search data for AI agents'], flow: 'Call live over HTTP or MCP · or weekly batch · Sheets' },
+  'company-registry-api': { pick: 1, keep: ['mode', 'companies'], filter: r => r.type === 'kyb', cols: [['company', r => cut(r.input.name || '', 24)], ['status', r => r.company.status], ['verdict', r => r.verdict]],
+    use: ['Customer and supplier KYB checks', 'Parent company and officer lookup', 'Company data for AI agents'], flow: 'Call live over HTTP or MCP · or batch a list · CRM' },
   'app-reviews-scraper': { pick: 0, keep: ['apps', 'ratings', 'dateFrom', 'maxReviewsPerApp'], filter: r => r.type === 'review', cols: [['store', r => r.store === 'app_store' ? 'App Store' : 'Google Play'], ['rating', r => '★'.repeat(r.rating)], ['text', r => cut(r.text, 34)]],
     use: ['Release feedback and complaint tracking', 'Competitor app research', 'New-review alerts to Slack or tickets'], flow: 'Every morning · only new reviews · Slack' },
   'vinted-scraper': { pick: 0, keep: ['searchQueries', 'countries', 'minBelowMedianPercent'], filter: r => r.type === 'listing', cols: [['title', r => cut(r.title, 32)], ['price', r => money(r.price, r.currency)], ['belowUsual', r => r.belowMedianPercent + '%']],

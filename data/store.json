@@ -86,7 +86,7 @@
     },
     "stats": {
       "totalUsers": 13,
-      "totalRuns": 307,
+      "totalRuns": 308,
       "totalUsers7Days": 4,
       "totalUsers30Days": 8,
       "totalUsers90Days": 8,
@@ -193,7 +193,7 @@
     },
     "stats": {
       "totalUsers": 24,
-      "totalRuns": 1027,
+      "totalRuns": 1035,
       "totalUsers7Days": 9,
       "totalUsers30Days": 19,
       "totalUsers90Days": 19,
@@ -441,7 +441,7 @@
     },
     "stats": {
       "totalUsers": 12,
-      "totalRuns": 108,
+      "totalRuns": 111,
       "totalUsers7Days": 1,
       "totalUsers30Days": 4,
       "totalUsers90Days": 4,
@@ -1277,7 +1277,7 @@
     },
     "stats": {
       "totalUsers": 4,
-      "totalRuns": 17669,
+      "totalRuns": 18295,
       "totalUsers7Days": 3,
       "totalUsers30Days": 4,
       "totalUsers90Days": 4,
@@ -3506,6 +3506,7 @@
     "name": "app-reviews-scraper",
     "username": "panix",
     "description": "Scrape app reviews from the Apple App Store and Google Play: stars, text, date, app version, developer reply and helpful votes. Any country, filter by stars, dates or words, or get only new reviews on every run. No login, no API key.",
+    "pictureUrl": "https://images.apifyusercontent.com/ULiIJrr6zsVFF7SIJX6b1D9D5oL4IXBRyC8-AM34Ebo/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItdFRTVXhmT3J4aGppM2JjTkwtbTFaR3pVZFNDcS01LVN0YXJfQXBwX1N0b3JlX1JhdGluZ3MucG5n.webp",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
     "userFullName": "PANIX AI LAB",
     "notice": "NONE",
@@ -3596,5 +3597,125 @@
       "actorReviewCount": 0
     },
     "url": "https://apify.com/panix/app-reviews-scraper"
+  },
+  {
+    "id": "DQEfadc21TOD6WVEL",
+    "title": "Company Registry & KYB API: Official Company Data",
+    "name": "company-registry-api",
+    "username": "panix",
+    "description": "Check that a company is real, active and matches the name and address you were given, using official registries: UK Companies House, France, Norway, Czechia, Finland, Singapore, Poland and the global LEI index. Officers, LEI, parent company. No keys. Call it over HTTP or run it as a batch.",
+    "pictureUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/vJat0kiqYbbEugciw-actor-DQEfadc21TOD6WVEL-Pb4O0fqy6g-KYB_Company_Registry_Icon.png",
+    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "MULTI_TENANT_SERVER"
+    ],
+    "readmeSummary": "",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "apifyMarginPercentage": 0.2,
+      "createdAt": "2026-12-02T14:31:43.485Z",
+      "startedAt": "2026-12-02T14:31:42.940Z",
+      "minimalMaxTotalChargeUsd": null,
+      "reasonForChange": "Launch pricing.",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.00005
+          },
+          "company-profile": {
+            "eventTitle": "Company record",
+            "eventDescription": "One full company record by registration number: status, legal form, address, industry codes, officers (UK, France, Norway, Czechia), LEI and parent companies. A number the registry does not know is free.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.007
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.006
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0054
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0048
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0048
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0048
+              }
+            }
+          },
+          "company-search": {
+            "eventTitle": "Name search",
+            "eventDescription": "One search by company name, billed once however many candidates it returns (up to 25). Searches with no result are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0025
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0018
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0015
+              }
+            }
+          },
+          "kyb-check": {
+            "eventTitle": "KYB check",
+            "eventDescription": "One verification: finds the company in the official registry, compares name and address, checks status and insolvency, and returns a verified / review verdict with the full record. A company that cannot be found (not_found) is free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.018
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.015
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0135
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.012
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.012
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.012
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 10,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/panix/company-registry-api"
   }
 ]
