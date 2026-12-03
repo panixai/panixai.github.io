@@ -62,6 +62,8 @@ const C = {
     use: ['Reselling deals below the usual price', 'New-listing and price-drop alerts', 'Price comparison across 28 countries'], flow: 'Every 30 min · only new listings · Telegram' },
   'etsy-scraper': { pick: 0, keep: ['searchQueries', 'maxItems'], filter: r => !!r.title, cols: [['title', r => cut(r.title, 34)], ['price', r => '$' + r.price], ['shopSales', r => short(r.shopSalesCount)]],
     use: ['Product research and price benchmarking', 'Keyword rank and ad-slot tracking', 'Competitor shop monitoring'], flow: 'Daily · rank and prices · Google Sheets' },
+  'wellfound-scraper': { pick: 1, keep: ['roles', 'onlyNewJobs', 'maxItems'], distinct: 'companyName', filter: r => r.salaryCurrency === 'USD', cols: [['title', r => cut(r.title, 30)], ['company', r => cut(r.companyName, 16)], ['salary', r => r.salaryText]],
+    use: ['Startup job alerts and job boards', 'Salary and equity benchmarks', 'Hiring signals for sales and recruiting'], flow: 'Daily · only new jobs · Google Sheets' },
   'fiverr-scraper': { pick: 0, keep: ['searchQueries', 'maxGigs', 'sellerLevels', 'minReviews'], filter: r => r.type === 'gig', cols: [['title', r => cut(r.title, 38)], ['from', r => '$' + r.priceFrom], ['rating', r => String(r.gigRating)]],
     use: ['Price your own gig', 'Free market report per search', 'Rank and new-gig alerts'], flow: 'Daily · new and changed gigs · Discord' },
   'telegram-scraper': { pick: 0, keep: ['channels', 'maxPostsPerChannel'], filter: r => r.type === 'post' && r.channel === 'WatcherGuru', cols: [['text', r => cut((r.text || '').replace(/^JUST IN:\s*/, ''), 38)], ['views', r => short(r.views)], ['reactions', r => short(r.reactionsTotal)]],

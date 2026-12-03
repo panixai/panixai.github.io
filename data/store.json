@@ -3067,7 +3067,7 @@
             "eventTitle": "Actor Start",
             "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
             "isOneTimeEvent": true,
-            "eventPriceUsd": 0.00005
+            "eventPriceUsd": 5e-05
           },
           "company-profile": {
             "eventTitle": "Company record",
@@ -3189,7 +3189,7 @@
             "eventTitle": "Actor Start",
             "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
             "isOneTimeEvent": true,
-            "eventPriceUsd": 0.00005
+            "eventPriceUsd": 5e-05
           },
           "trend-report": {
             "eventTitle": "Trends report",
@@ -3796,16 +3796,16 @@
                 "tieredEventPriceUsd": 0.0001
               },
               "SILVER": {
-                "tieredEventPriceUsd": 0.00009
+                "tieredEventPriceUsd": 9e-05
               },
               "GOLD": {
-                "tieredEventPriceUsd": 0.00008
+                "tieredEventPriceUsd": 8e-05
               },
               "PLATINUM": {
-                "tieredEventPriceUsd": 0.00008
+                "tieredEventPriceUsd": 8e-05
               },
               "DIAMOND": {
-                "tieredEventPriceUsd": 0.00008
+                "tieredEventPriceUsd": 8e-05
               }
             }
           },
@@ -3847,5 +3847,102 @@
       "actorReviewCount": 0
     },
     "url": "https://apify.com/panix/app-reviews-scraper"
+  },
+  {
+    "id": "35FzDHIAOgoEz0PlD",
+    "title": "Wellfound Jobs Scraper: Startup Jobs, Salary & Equity",
+    "name": "wellfound-scraper",
+    "username": "panix",
+    "description": "Scrape startup jobs from Wellfound without login: by role, location or whole company job list. Parsed salary and equity, remote, company stage and size, full descriptions. Free filters, monitor for new jobs only, webhook. For recruiters, lead gen and job market research.",
+    "pictureUrl": null,
+    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "JOBS",
+      "LEAD_GENERATION",
+      "AUTOMATION"
+    ],
+    "readmeSummary": "## Wellfound Jobs Scraper\n\nA scraper for Wellfound (formerly AngelList Talent) that extracts startup job listings and structured hiring data: it crawls public role, location and company pages to produce one canonical job record per listing containing title, company context (size, stage, badges, website), locations and remote type, parsed salary and equity as numeric values with currency and period, experience and job type, and—optionally—the full job description in text and HTML plus city/region/country, benefits and industry. The Actor performs role/location/company-level crawling, deduplicates results, parses salary and equity into numeric ranges, and supports monitored runs that return only newly seen jobs; it also provides filtering by common hiring attributes (remote, recency, salary thresholds, experience, company stage, job type and keywords).\n\n## Use cases\n\n- Recruiters and sourcers tracking which startups hire for which roles and at what pay.  \n- Sales and lead-generation teams using new job openings as buying signals.  \n- Job market analysts comparing salary and equity by role, city and company stage.  \n- Job seekers compiling spreadsheets of remote or high-paying startup jobs with full descriptions.  \n- Investors monitoring hiring activity at companies filtered by stage or badges.  \n- Pull complete open-job lists for a specific company (not just highlighted role listings).  \n- Generate feeds of only new jobs (monitoring) for daily alerts or downstream processing.  \n- Build salary or equity tables and filtered job datasets for analysis (e.g., high-paying roles in a city).",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "apifyMarginPercentage": 0.2,
+      "createdAt": "2026-12-03T11:43:06.720Z",
+      "startedAt": "2026-12-03T11:43:05.683Z",
+      "minimalMaxTotalChargeUsd": null,
+      "reasonForChange": "Launch pricing.",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.001
+          },
+          "job": {
+            "eventTitle": "Job",
+            "eventDescription": "One Wellfound job from a role, location or company list: title, company, parsed salary and equity, locations, remote, experience, description snippet, company size, stage and badges. Filtered, duplicate, already-seen (monitor) and missing jobs are free.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00072
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.00065
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.00065
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00065
+              }
+            }
+          },
+          "job-detail": {
+            "eventTitle": "Job with full details",
+            "eventDescription": "One job with everything in a job row plus the full description (text and HTML), structured salary, city, region and country, benefits and industry. Charged instead of the job price, never both. Jobs whose page cannot be read are delivered and charged as a plain job.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0024
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0018
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0016
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0016
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0016
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 13,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/panix/wellfound-scraper"
   }
 ]

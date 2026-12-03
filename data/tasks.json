@@ -45,6 +45,18 @@
    "title": "Get betting odds for upcoming top football matches",
    "desc": "Collect pre-match odds for the next three days of top football from Flashscore, such as the Premier League, LaLiga and the Champions League: 1X2, over/under and both teams to score, from the bookmakers shown in your chosen country, with opening prices and movement. Use it for odds tracking, value betting models and comparison sites.",
    "url": "https://apify.com/panix/flashscore-scraper/examples/football-betting-odds"
+  },
+  {
+   "name": "flashscore-premier-league-season-and-table",
+   "title": "Premier League season results and final table",
+   "desc": "Matches of the 2024/25 Premier League season with scores and kick-off times, plus the final league table. Change the season link to get any other league or year.",
+   "url": "https://apify.com/panix/flashscore-scraper/examples/flashscore-premier-league-season-and-table"
+  },
+  {
+   "name": "flashscore-live-nba-basketball-scores",
+   "title": "Live NBA scores and results from Flashscore",
+   "desc": "NBA games from today and yesterday, live and finished, with quarter scores and status. Schedule it every minute with Only changed on and it returns just the games whose score moved.",
+   "url": "https://apify.com/panix/flashscore-scraper/examples/flashscore-live-nba-basketball-scores"
   }
  ],
  "resume-cv-json-parser": [
@@ -83,16 +95,16 @@
    "url": "https://apify.com/panix/amazon-product-scraper/examples/amazon-best-sellers"
   },
   {
-   "name": "amazon-product-research",
-   "title": "Find Amazon products to sell with sales and rank data",
-   "desc": "Product research for Amazon FBA, dropshipping and private label. Search Amazon for a niche and keep only well-reviewed products, with price, rating, number of ratings, \"bought in past month\" sales, Best Sellers Rank, seller and whether Amazon fulfils the order. The example looks for yoga mats rated 4 stars or more with at least 500 ratings on amazon.com.",
-   "url": "https://apify.com/panix/amazon-product-scraper/examples/amazon-product-research"
-  },
-  {
    "name": "amazon-price-tracker",
    "title": "Track Amazon prices and stock for a list of ASINs",
    "desc": "Monitor a fixed list of Amazon products. Each run reads the current price, list price, coupon, stock, seller and rating of every ASIN and compares it with the previous run: the changes field shows the price before and after, the change in percent and stock changes. Schedule it daily and turn on Only changed products to receive just the products whose price or stock moved.",
    "url": "https://apify.com/panix/amazon-product-scraper/examples/amazon-price-tracker"
+  },
+  {
+   "name": "amazon-germany-prices",
+   "title": "Get Amazon.de prices for a German delivery address",
+   "desc": "Read amazon.de prices, delivery dates and stock as a shopper in Germany sees them, with German VAT included, by setting a German delivery postcode (here Berlin, 10115). The example searches for coffee machines and returns price, list price, coupon, seller, Fulfilled by Amazon, availability and delivery date. Works the same for amazon.co.uk, .fr, .it, .es and the other stores.",
+   "url": "https://apify.com/panix/amazon-product-scraper/examples/amazon-germany-prices"
   }
  ],
  "ats-jobs-scraper": [
@@ -157,6 +169,12 @@
    "url": "https://apify.com/panix/linkedin-jobs-scraper/examples/remote-python-jobs-on-linkedin"
   },
   {
+   "name": "linkedin-jobs-with-salary",
+   "title": "Find LinkedIn data analyst jobs that show a salary",
+   "desc": "Search LinkedIn for data analyst jobs in the United Kingdom and keep only the ones that list pay. Each row has the pay range, company, location and link. Swap the title and country to compare pay in your market.",
+   "url": "https://apify.com/panix/linkedin-jobs-scraper/examples/linkedin-jobs-with-salary"
+  },
+  {
    "name": "entry-level-easy-apply-jobs-linkedin",
    "title": "Find entry-level LinkedIn jobs with Easy Apply",
    "desc": "List entry-level marketing jobs in Canada posted in the past week that use LinkedIn Easy Apply. Each row has title, company, location, date and link. Good for new graduates who want quick applications.",
@@ -171,22 +189,28 @@
  ],
  "tiktok-scraper": [
   {
-   "name": "tiktok-profile-latest-videos",
-   "title": "Export the latest videos of a TikTok account",
-   "desc": "Get the newest videos of any public TikTok account with views, likes, comments, shares and caption. The example reads the latest 20 videos of National Geographic. Paste any username to analyze a competitor or creator.",
-   "url": "https://apify.com/panix/tiktok-scraper/examples/tiktok-profile-latest-videos"
-  },
-  {
    "name": "tiktok-video-transcripts",
    "title": "Get the transcript of a TikTok video",
    "desc": "Pull the spoken text of a TikTok video from its captions. Paste one or more video links and each row returns the transcript with the video's stats. Use it to repurpose content or search what creators say.",
    "url": "https://apify.com/panix/tiktok-scraper/examples/tiktok-video-transcripts"
   },
   {
+   "name": "tiktok-creator-profile-stats",
+   "title": "Compare follower counts and stats of TikTok creators",
+   "desc": "Get followers, likes, video counts and bio for several TikTok creators in one run. The example compares NASA, National Geographic and Red Bull. Use it to shortlist creators for influencer outreach.",
+   "url": "https://apify.com/panix/tiktok-scraper/examples/tiktok-creator-profile-stats"
+  },
+  {
    "name": "tiktok-viral-videos-over-100k-views",
    "title": "Find a TikTok account's videos with over 100,000 views",
    "desc": "Read the latest videos of a TikTok account and keep only those above 100,000 views. The example uses NASA. Use it to find which formats go viral for an account you follow.",
    "url": "https://apify.com/panix/tiktok-scraper/examples/tiktok-viral-videos-over-100k-views"
+  },
+  {
+   "name": "tiktok-competitor-videos-last-30-days",
+   "title": "See a brand's best TikTok videos from the last 30 days",
+   "desc": "Duolingo's TikTok videos from the last 30 days with at least 10,000 views, with views, likes, shares, hashtags and sound. Swap in any competitor to see what content works for them.",
+   "url": "https://apify.com/panix/tiktok-scraper/examples/tiktok-competitor-videos-last-30-days"
   }
  ],
  "linkedin-company-scraper": [
@@ -245,10 +269,16 @@
    "url": "https://apify.com/panix/pinterest-scraper/examples/pinterest-shoppable-linen-dresses"
   },
   {
-   "name": "pinterest-keyword-ideas-meal-prep",
-   "title": "Get Pinterest keyword ideas for healthy meal prep",
-   "desc": "Get related search suggestions Pinterest shows for a topic, plus top pins. The example uses healthy meal prep. Use the suggestions to plan content and SEO.",
-   "url": "https://apify.com/panix/pinterest-scraper/examples/pinterest-keyword-ideas-meal-prep"
+   "name": "pinterest-workout-videos",
+   "title": "Find popular workout video pins on Pinterest",
+   "desc": "Search Pinterest for workout routine videos and see their saves and creators. Change the query to scout video ideas in any niche.",
+   "url": "https://apify.com/panix/pinterest-scraper/examples/pinterest-workout-videos"
+  },
+  {
+   "name": "pinterest-pins-linking-to-etsy",
+   "title": "Find Pinterest pins that send traffic to Etsy",
+   "desc": "Boho earring pins that link to Etsy and have been saved at least 20 times, with the shop link, saves and creator. Use it to see which pins and products get attention before you design or price yours.",
+   "url": "https://apify.com/panix/pinterest-scraper/examples/pinterest-pins-linking-to-etsy"
   }
  ],
  "youtube-comments-scraper": [
@@ -435,10 +465,16 @@
    "url": "https://apify.com/panix/upwork-jobs-scraper/examples/upwork-web-scraping-jobs-verified-big-spenders"
   },
   {
-   "name": "upwork-new-fixed-price-automation-jobs",
-   "title": "Find new fixed-price automation jobs on Upwork",
-   "desc": "List automation jobs posted in the last 24 hours with fixed price. Schedule it for fast job alerts.",
-   "url": "https://apify.com/panix/upwork-jobs-scraper/examples/upwork-new-fixed-price-automation-jobs"
+   "name": "upwork-expert-react-hourly-jobs",
+   "title": "Find expert-level React hourly jobs on Upwork",
+   "desc": "List expert React jobs paying at least $40 an hour. Each row has the rate, client and link.",
+   "url": "https://apify.com/panix/upwork-jobs-scraper/examples/upwork-expert-react-hourly-jobs"
+  },
+  {
+   "name": "upwork-shopify-jobs-low-competition",
+   "title": "Find new Shopify jobs on Upwork with few proposals",
+   "desc": "Shopify jobs posted in the last 3 days with a verified payment method and at most 10 proposals so far. Each job has a hiring score, so you can bid early on clients who really hire.",
+   "url": "https://apify.com/panix/upwork-jobs-scraper/examples/upwork-shopify-jobs-low-competition"
   }
  ],
  "google-trends-api": [
@@ -479,12 +515,6 @@
    "title": "Compare Telegram channels before buying ads",
    "desc": "Get one row per channel with subscribers, average and median views, view rate (views as a % of subscribers), reaction rate, posts per day and last post time. Paste the channels you are thinking of buying a post in.",
    "url": "https://apify.com/panix/telegram-scraper/examples/telegram-channel-stats-for-ads"
-  },
-  {
-   "name": "telegram-posts-with-comments",
-   "title": "Export Telegram posts with their comments",
-   "desc": "Get posts of channels that have a public discussion group together with the comments under each post: text, date, reactions and reply-to. Good for sentiment analysis of what a community says.",
-   "url": "https://apify.com/panix/telegram-scraper/examples/telegram-posts-with-comments"
   }
  ],
  "fiverr-scraper": [
@@ -505,18 +535,6 @@
    "title": "Track where a Fiverr seller ranks for a keyword",
    "desc": "Find out if and where your gig, or a competitor's, shows up in Fiverr search results for each keyword. The example checks two designers across the first 5 pages (240 gigs) of two searches. Replace them with your own.",
    "url": "https://apify.com/panix/fiverr-scraper/examples/fiverr-seller-rank-tracker"
-  },
-  {
-   "name": "fiverr-competitor-seller-watch",
-   "title": "Spy on Fiverr competitors: profiles and all gigs with packages",
-   "desc": "Get a full profile for each competitor seller (level, rating, response time, skills, member since, recent reviews) plus every one of their gigs with all packages, paid extras and FAQ. Replace the usernames with yours.",
-   "url": "https://apify.com/panix/fiverr-scraper/examples/fiverr-competitor-seller-watch"
-  },
-  {
-   "name": "fiverr-gig-packages-comparison",
-   "title": "Compare Fiverr gig packages side by side",
-   "desc": "Pull the Basic, Standard and Premium package of the best-reviewed Shopify store gigs: price, delivery days, revisions, what is included and the paid extras. Good for pricing your own packages.",
-   "url": "https://apify.com/panix/fiverr-scraper/examples/fiverr-gig-packages-comparison"
   }
  ],
  "remote-jobs-scraper": [
@@ -537,18 +555,6 @@
    "title": "Worldwide remote jobs: apply from anywhere",
    "desc": "Get every remote job from the last 3 days that accepts applicants from anywhere in the world, across nine job boards and all kinds of roles. Good for job seekers outside the US and Europe and for job newsletters.",
    "url": "https://apify.com/panix/remote-jobs-scraper/examples/worldwide-remote-jobs"
-  },
-  {
-   "name": "remote-engineering-jobs-with-salary",
-   "title": "Remote engineering jobs paying $100k+",
-   "desc": "Get full-time remote engineering jobs that publish a salary of at least $100,000 a year (converted to US dollars per year), with the original pay range, currency and company.",
-   "url": "https://apify.com/panix/remote-jobs-scraper/examples/remote-engineering-jobs-with-salary"
-  },
-  {
-   "name": "daily-remote-job-alert",
-   "title": "Daily remote job alert: only new jobs",
-   "desc": "A ready-made daily alert: new remote customer support and marketing jobs from nine boards, delivered once. Schedule it daily and connect it to email, Slack, Telegram or Google Sheets. Change the keywords to any role.",
-   "url": "https://apify.com/panix/remote-jobs-scraper/examples/daily-remote-job-alert"
   }
  ],
  "vinted-scraper": [
@@ -569,12 +575,6 @@
    "title": "Compare Vinted prices across countries",
    "desc": "The newest Ralph Lauren polo listings on Vinted France, Germany, UK, Italy and Poland, each in its own currency, to see where an item is cheapest and to source stock for resale.",
    "url": "https://apify.com/panix/vinted-scraper/examples/vinted-price-comparison-across-countries"
-  },
-  {
-   "name": "vinted-listings-with-full-details",
-   "title": "Vinted listings with full details and seller rating",
-   "desc": "Stone Island listings on vinted.fr with the description, all photos, colour, material, category, upload time and the seller's rating, reviews and last-seen time.",
-   "url": "https://apify.com/panix/vinted-scraper/examples/vinted-listings-with-full-details"
   }
  ],
  "app-reviews-scraper": [
@@ -595,18 +595,6 @@
    "title": "Compare competitor apps: complaints in the top apps of a niche",
    "desc": "Type a niche such as 'meditation app'. The top 3 matches in the App Store and in Google Play are found for you and their newest 1 and 2 star reviews are collected.",
    "url": "https://apify.com/panix/app-reviews-scraper/examples/compare-competitor-apps-reviews"
-  },
-  {
-   "name": "app-rating-tracker",
-   "title": "Track app ratings: average, star breakdown, installs",
-   "desc": "One row per app and country with the average rating, the 1 to 5 star counts, total ratings, installs and last update, for fitness apps in the US, UK and Germany. Run it daily to chart the rating.",
-   "url": "https://apify.com/panix/app-reviews-scraper/examples/app-rating-tracker"
-  },
-  {
-   "name": "app-reviews-mentioning-refund-or-cancel",
-   "title": "App reviews that mention refund, cancel or subscription",
-   "desc": "Spotify reviews in the App Store and Google Play that contain refund, cancel or subscription words, newest first. Spot billing problems before they reach support.",
-   "url": "https://apify.com/panix/app-reviews-scraper/examples/app-reviews-mentioning-refund-or-cancel"
   }
  ],
  "company-registry-api": [
@@ -627,12 +615,6 @@
    "title": "Find the parent company and LEI of a legal entity",
    "desc": "Look up a company by LEI and get its legal name, status, registered address, registration authority number and its direct and ultimate parent from the global LEI index. The example looks up Tesco PLC and Amazon.com Services LLC.",
    "url": "https://apify.com/panix/company-registry-api/examples/company-parent-and-lei-lookup"
-  },
-  {
-   "name": "company-records-with-officers",
-   "title": "Company records with officers: UK, France, Norway, Czechia",
-   "desc": "Get the full official record of companies by registration number: legal name, status, legal form, address, industry codes, officers with roles, LEI and parent company. The example reads Tesco (UK), Carrefour (France), Equinor (Norway) and Asseco (Czechia) in one run.",
-   "url": "https://apify.com/panix/company-registry-api/examples/company-records-with-officers"
   }
  ],
  "etsy-scraper": [
@@ -641,12 +623,6 @@
    "title": "Etsy product research: what sells in the last 24 hours",
    "desc": "Personalized pet portrait listings on Etsy with full details: people who bought each one in the last 24 hours, favorites, stock left, listing date, category, shipping and shop sales. Pick winning niches before you list.",
    "url": "https://apify.com/panix/etsy-scraper/examples/etsy-product-research-24h-demand"
-  },
-  {
-   "name": "etsy-sale-listings-free-shipping",
-   "title": "Etsy deals: on-sale listings with free shipping",
-   "desc": "Ceramic mug listings on Etsy that are on sale and ship free, cheapest first, without ads. Each row shows the sale price, the original price and the % off.",
-   "url": "https://apify.com/panix/etsy-scraper/examples/etsy-sale-listings-free-shipping"
   },
   {
    "name": "etsy-competitor-shop-spy",
@@ -659,12 +635,38 @@
    "title": "Etsy keyword ranking and ad slots",
    "desc": "The first results for an Etsy keyword with position, page, whether each one is a paid Etsy Ad, badges and shop sales. Run it on a schedule to track rankings and see who buys the top ad slots.",
    "url": "https://apify.com/panix/etsy-scraper/examples/etsy-keyword-ranking-and-ad-slots"
+  }
+ ],
+ "wellfound-scraper": [
+  {
+   "name": "wellfound-remote-software-jobs-with-salary",
+   "title": "Remote software engineer jobs at startups that show a salary",
+   "desc": "Remote software engineer jobs on Wellfound that list a pay range, with parsed minimum and maximum salary, equity, company stage and size. Change the role to see pay for your own field.",
+   "url": "https://apify.com/panix/wellfound-scraper/examples/wellfound-remote-software-jobs-with-salary"
   },
   {
-   "name": "etsy-price-drop-and-new-listing-alerts",
-   "title": "Etsy price drop and new listing alerts",
-   "desc": "Watch an Etsy keyword on a schedule. The first run remembers the newest listings; every later run returns only listings that are new, dropped their price or started a sale, and skips everything else for free.",
-   "url": "https://apify.com/panix/etsy-scraper/examples/etsy-price-drop-and-new-listing-alerts"
+   "name": "wellfound-stripe-all-open-jobs",
+   "title": "List every open job at one startup or company",
+   "desc": "The complete open job list of a company on Wellfound, using Stripe as the example, with title, location, salary, experience and link. Swap the company name to watch any employer you track.",
+   "url": "https://apify.com/panix/wellfound-scraper/examples/wellfound-stripe-all-open-jobs"
+  },
+  {
+   "name": "wellfound-new-york-high-paying-startup-jobs",
+   "title": "High-paying startup jobs in New York",
+   "desc": "Software engineer jobs in New York at startups that pay at least $180,000 a year, with salary, equity, company stage and link. Change the city and the minimum pay to fit your search.",
+   "url": "https://apify.com/panix/wellfound-scraper/examples/wellfound-new-york-high-paying-startup-jobs"
+  },
+  {
+   "name": "wellfound-product-manager-jobs-full-descriptions",
+   "title": "Product manager startup jobs with full descriptions",
+   "desc": "Product manager jobs on Wellfound with the complete job description, benefits, city, region and country, ready for analysis or a job board. Change the role for any other title.",
+   "url": "https://apify.com/panix/wellfound-scraper/examples/wellfound-product-manager-jobs-full-descriptions"
+  },
+  {
+   "name": "wellfound-daily-new-startup-job-alerts",
+   "title": "Get only new data science jobs on every run",
+   "desc": "Data scientist jobs on Wellfound, returning only jobs you have not received before. Run it on a schedule, for example once a day, and send new jobs to Sheets, Slack or a webhook.",
+   "url": "https://apify.com/panix/wellfound-scraper/examples/wellfound-daily-new-startup-job-alerts"
   }
  ]
 }

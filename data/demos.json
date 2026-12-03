@@ -1075,6 +1075,49 @@
   ],
   "flow": "Daily · rank and prices · Google Sheets"
  },
+ "wellfound-scraper": {
+  "run": "XgbOPrljmsel7jDQH",
+  "input": {
+   "roles": [
+    "data-scientist"
+   ],
+   "onlyNewJobs": true,
+   "maxItems": 25
+  },
+  "cols": [
+   "title",
+   "company",
+   "salary"
+  ],
+  "rows": [
+   [
+    "Data Scientist",
+    "Manulife",
+    "$90k – $167k"
+   ],
+   [
+    "Data Scientist",
+    "Prachub",
+    "$110k – $150k"
+   ],
+   [
+    "Data Scientist",
+    "CGI",
+    "$58k – $123k"
+   ],
+   [
+    "Data Scientist/Senior Data Sc…",
+    "C3 AI",
+    "$136k – $183k"
+   ]
+  ],
+  "use": [
+   "Startup job alerts and job boards",
+   "Salary and equity benchmarks",
+   "Hiring signals for sales and recruiting"
+  ],
+  "flow": "Daily · only new jobs · Google Sheets"
+ },
  "fiverr-scraper": {
   "run": "pYjuQnUU7goSxe3uZ",
   "input": {
