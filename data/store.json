@@ -313,8 +313,8 @@
     },
     "stats": {
       "totalUsers": 4,
-      "totalRuns": 6171,
-      "totalUsers7Days": 2,
+      "totalRuns": 6185,
+      "totalUsers7Days": 1,
       "totalUsers30Days": 2,
       "totalUsers90Days": 2,
       "actorReviewRating": 0,
@@ -1277,7 +1277,7 @@
     },
     "stats": {
       "totalUsers": 4,
-      "totalRuns": 23281,
+      "totalRuns": 23329,
       "totalUsers7Days": 3,
       "totalUsers30Days": 4,
       "totalUsers90Days": 4,
@@ -3121,7 +3121,7 @@
     },
     "stats": {
       "totalUsers": 1,
-      "totalRuns": 68,
+      "totalRuns": 69,
       "totalUsers7Days": 0,
       "totalUsers30Days": 0,
       "totalUsers90Days": 0,
@@ -3951,7 +3951,7 @@
     "name": "trustpilot-reviews-api",
     "username": "panix",
     "description": "Scrape Trustpilot reviews and TrustScore by company domain, past the 200-review limit. Filter by stars, language, date, keyword. Monitor mode returns only new reviews and sends negative-review alerts to a webhook. Call it as an HTTP or MCP API, or run batches. No login.",
-    "pictureUrl": null,
+    "pictureUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/vJat0kiqYbbEugciw-actor-gnZSANIbPhkXlvgaR-heIsWbqk0Y-Glowing_Ascending_Star_Rating_Chart.png",
     "userPictureUrl": null,
     "userFullName": null,
     "notice": null,
