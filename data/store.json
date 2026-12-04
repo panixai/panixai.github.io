@@ -86,7 +86,7 @@
     },
     "stats": {
       "totalUsers": 13,
-      "totalRuns": 319,
+      "totalRuns": 330,
       "totalUsers7Days": 4,
       "totalUsers30Days": 8,
       "totalUsers90Days": 8,
@@ -192,11 +192,11 @@
       }
     },
     "stats": {
-      "totalUsers": 26,
-      "totalRuns": 1048,
+      "totalUsers": 28,
+      "totalRuns": 1111,
       "totalUsers7Days": 10,
-      "totalUsers30Days": 20,
-      "totalUsers90Days": 20,
+      "totalUsers30Days": 21,
+      "totalUsers90Days": 21,
       "actorReviewRating": 0,
       "actorReviewCount": 0
     },
@@ -220,7 +220,7 @@
       "MCP_SERVER",
       "RUN"
     ],
-    "readmeSummary": "## Flashscore Scraper\n\nA scraper that extracts fixtures, live scores, finished results and bookmaker odds from Flashscore for 29 sports and returns uniform, structured match rows and supplementary rows for league tables; outputs include period-by-period scores (halves, quarters, sets, innings), official result metadata and stage, match incidents (goals, assists, cards, substitutions, methods and rounds for fights), detailed statistics (including expected goals where available), full and predicted lineups, injured/missing players, bookmaker prices with opening/closing lines and movement, head-to-head history, tennis point-by-point, venue/referee/attendance metadata, and a per-source SUMMARY with counts and error reasons. The Actor reads Flashscore’s public data feeds used by the website, handles feed-server rotation and request retries (including re-reading feed keys from site JavaScript), supports URL- and date-range-based discovery (league, team, match, or daily lists), provides time-zone-aware timestamps, and offers scheduled polling that can deliver only new or changed matches; all sports share one consistent output schema so downstream tools and LLM agents can consume fixtures, live updates, odds and rich match details as clean rows.\n\n## Use cases\n\n- Get today's or a date-range set of football fixtures, live scores and finished results for top leagues and competitions.  \n- Collect pre-match bookmaker odds for upcoming matches to feed odds comparison sites or tipster services.  \n- Produce a season’s matches and final league table for a competition (past seasons via league URL).  \n- Deliver live basketball, hockey or tennis scores with quarter/period/set and point-by-point detail for scoreboards and widgets.  \n- Provide scheduled live polling that returns only new or changed matches for alerts and bots (Telegram, Discord, Slack).  \n- Supply goals, cards, substitutions, lineups, injuries and statistics for fantasy/prediction games and scoring systems.  \n- Feed bettors and betting analysts with match results, xG, line movement and closing odds for models and backtests.  \n- Supply sports media, newsletters and automated reports with daily results, scorers, venues and tables.  \n- Provide clean JSON and optional Markdown summaries for data scientists, AI teams and LLM pipelines (RAG/agent-ready).",
+    "readmeSummary": "## Flashscore Scraper\n\nA web scraper that extracts fixtures, live scores and historical results from Flashscore across 29 sports and converts them into structured match records: competition and tour metadata, UTC and local start times, match status and stage, period/quarter/set scores, final result and winner, incident timelines (goals with assists and score-after, cards, substitutions), advanced statistics (including expected goals and per-period stats), lineups and predicted lineups, injured/suspended players, betting odds from multiple bookmakers with opening prices and movement, head-to-head history, tennis point-by-point scoring, and league standings. The Actor can target sports, date ranges, league/team/match URLs or match identifiers; it supports live polling that returns only changed matches, fetching whole seasons via league URLs, dynamic reading of Flashscore feed keys, retries across feed servers and IP addresses, de-duplication of matches found via multiple sources, per-match detail metadata indicating which detail sections returned data, and a run-level summary reporting sources, delivered/filtered counts and errors.\n\n## Use cases\n\n- Bettors and betting analysts: collect results, expected goals (xG), line movement and closing odds for models and backtests.  \n- Odds comparison and tipster sites: gather pre-match prices from multiple bookmakers per country.  \n- Live score apps, widgets and bots (Telegram, Discord, Slack): scheduled snapshots or polls that return only changed matches for alerts.  \n- Fantasy and prediction games: import fixtures, lineups, injuries, goals, assists and cards for scoring entries.  \n- Sports media and newsletters: automate daily results, scorers, venues and league tables for reporting.  \n- Data scientists and AI teams: obtain clean, structured match JSON and optional per-match Markdown summaries for models, dashboards and LLM pipelines.",
     "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
@@ -441,7 +441,7 @@
     },
     "stats": {
       "totalUsers": 13,
-      "totalRuns": 119,
+      "totalRuns": 128,
       "totalUsers7Days": 1,
       "totalUsers30Days": 4,
       "totalUsers90Days": 4,
@@ -541,11 +541,11 @@
       }
     },
     "stats": {
-      "totalUsers": 4,
-      "totalRuns": 110,
-      "totalUsers7Days": 2,
-      "totalUsers30Days": 3,
-      "totalUsers90Days": 3,
+      "totalUsers": 5,
+      "totalRuns": 168,
+      "totalUsers7Days": 3,
+      "totalUsers30Days": 4,
+      "totalUsers90Days": 4,
       "actorReviewRating": 0,
       "actorReviewCount": 0
     },
@@ -643,11 +643,11 @@
       }
     },
     "stats": {
-      "totalUsers": 4,
-      "totalRuns": 41,
-      "totalUsers7Days": 1,
-      "totalUsers30Days": 1,
-      "totalUsers90Days": 1,
+      "totalUsers": 5,
+      "totalRuns": 43,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 2,
+      "totalUsers90Days": 2,
       "actorReviewRating": 0,
       "actorReviewCount": 0
     },
@@ -1277,7 +1277,7 @@
     },
     "stats": {
       "totalUsers": 4,
-      "totalRuns": 20015,
+      "totalRuns": 23281,
       "totalUsers7Days": 3,
       "totalUsers30Days": 4,
       "totalUsers90Days": 4,
@@ -2120,11 +2120,11 @@
       }
     },
     "stats": {
-      "totalUsers": 7,
-      "totalRuns": 78,
-      "totalUsers7Days": 1,
-      "totalUsers30Days": 3,
-      "totalUsers90Days": 3,
+      "totalUsers": 8,
+      "totalRuns": 86,
+      "totalUsers7Days": 2,
+      "totalUsers30Days": 4,
+      "totalUsers90Days": 4,
       "actorReviewRating": 0,
       "actorReviewCount": 0
     },
@@ -2401,7 +2401,7 @@
     },
     "stats": {
       "totalUsers": 13,
-      "totalRuns": 4097,
+      "totalRuns": 4100,
       "totalUsers7Days": 5,
       "totalUsers30Days": 9,
       "totalUsers90Days": 9,
@@ -3032,6 +3032,103 @@
       "actorReviewCount": 0
     },
     "url": "https://apify.com/panix/etsy-scraper"
+  },
+  {
+    "id": "35FzDHIAOgoEz0PlD",
+    "title": "Wellfound Jobs Scraper: Startup Jobs, Salary & Equity",
+    "name": "wellfound-scraper",
+    "username": "panix",
+    "description": "Scrape startup jobs from Wellfound without login: by role, location or whole company job list. Parsed salary and equity, remote, company stage and size, full descriptions. Free filters, monitor for new jobs only, webhook. For recruiters, lead gen and job market research.",
+    "pictureUrl": "https://images.apifyusercontent.com/YCU3Z6IxIxdzZfdnOHZXXQd5dv1yGZ-FifnwUFoQmm4/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItMzVGekRISUFPZ29FejBQbEQtOFhMTlhGU1VRTy1HZW1pbmlfR2VuZXJhdGVkX0ltYWdlXzdndG0weDdndG0weDdndG0uanBn.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "GENERATE_LEADS",
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "B2B_AND_COMPANY_DATA",
+      "JOB_PLATFORMS",
+      "COMPANY_DATA",
+      "JOB_LISTINGS",
+      "PROFILES",
+      "RUN"
+    ],
+    "readmeSummary": "## Wellfound Jobs Scraper\n\nA web scraper for Wellfound (AngelList Talent) that extracts startup job listings into structured, searchable rows: one row per job with job identifiers and links, parsed salary (numeric min/max, currency, period) and parsed equity (percent min/max), job title and role classification, locations and remote type, experience range, job type and posting timestamps, company metadata (name, size, stage, badges, website, tagline, logo), and optionally full description in text and HTML plus benefits and industry. The Actor reads public Wellfound pages without authentication, can crawl role pages, location pages and complete company job lists, normalizes role/location names, applies filters (remote, recency, salary thresholds, experience, job type, company stage, keywords), performs deduplication, supports monitor mode to return only new jobs between runs, and uses proxy configuration to reduce blocking.\n\n## Use cases\n\n- Recruiters and sourcers tracking which startups hire for specific roles and at what pay  \n- Sales and lead generation teams using fresh hiring events as buying signals  \n- Job market analysts comparing salary and equity by role, city and company stage  \n- Job seekers building spreadsheets of remote or high-paying startup jobs and getting daily alerts  \n- Investors monitoring hiring activity at companies by stage or badge  \n- Find remote software engineer jobs that disclose a salary, with parsed pay and equity data  \n- Retrieve every open job at a specific startup or company (complete company job lists)  \n- Produce feeds of only newly posted jobs on each run (monitoring for new data scientist, product, or other roles)  \n- Build salary tables for a given role and city using numeric salary ranges and filters  \n- Track competitor hiring over time by reading full job descriptions and comparing listings week to week  \n- Discover early-stage startups hiring senior engineers using title keyword filters and company-stage filters",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.001
+          },
+          "job": {
+            "eventTitle": "Job",
+            "eventDescription": "One Wellfound job from a role, location or company list: title, company, parsed salary and equity, locations, remote, experience, description snippet, company size, stage and badges. Filtered, duplicate, already-seen (monitor) and missing jobs are free.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00072
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.00065
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.00065
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00065
+              }
+            }
+          },
+          "job-detail": {
+            "eventTitle": "Job with full details",
+            "eventDescription": "One job with everything in a job row plus the full description (text and HTML), structured salary, city, region and country, benefits and industry. Charged instead of the job price, never both. Jobs whose page cannot be read are delivered and charged as a plain job.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0024
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0018
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0016
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0016
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0016
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 68,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/panix/wellfound-scraper"
   },
   {
     "id": "DQEfadc21TOD6WVEL",
@@ -3849,27 +3946,27 @@
     "url": "https://apify.com/panix/app-reviews-scraper"
   },
   {
-    "id": "35FzDHIAOgoEz0PlD",
-    "title": "Wellfound Jobs Scraper: Startup Jobs, Salary & Equity",
-    "name": "wellfound-scraper",
+    "id": "gnZSANIbPhkXlvgaR",
+    "title": "Trustpilot Reviews Scraper & Monitor API",
+    "name": "trustpilot-reviews-api",
     "username": "panix",
-    "description": "Scrape startup jobs from Wellfound without login: by role, location or whole company job list. Parsed salary and equity, remote, company stage and size, full descriptions. Free filters, monitor for new jobs only, webhook. For recruiters, lead gen and job market research.",
+    "description": "Scrape Trustpilot reviews and TrustScore by company domain, past the 200-review limit. Filter by stars, language, date, keyword. Monitor mode returns only new reviews and sends negative-review alerts to a webhook. Call it as an HTTP or MCP API, or run batches. No login.",
     "pictureUrl": null,
-    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
-    "userFullName": "PANIX AI LAB",
-    "notice": "NONE",
+    "userPictureUrl": null,
+    "userFullName": null,
+    "notice": null,
     "categories": [
-      "JOBS",
       "LEAD_GENERATION",
+      "ECOMMERCE",
       "AUTOMATION"
     ],
-    "readmeSummary": "## Wellfound Jobs Scraper\n\nA scraper for Wellfound (formerly AngelList Talent) that extracts startup job listings and structured hiring data: it crawls public role, location and company pages to produce one canonical job record per listing containing title, company context (size, stage, badges, website), locations and remote type, parsed salary and equity as numeric values with currency and period, experience and job type, and—optionally—the full job description in text and HTML plus city/region/country, benefits and industry. The Actor performs role/location/company-level crawling, deduplicates results, parses salary and equity into numeric ranges, and supports monitored runs that return only newly seen jobs; it also provides filtering by common hiring attributes (remote, recency, salary thresholds, experience, company stage, job type and keywords).\n\n## Use cases\n\n- Recruiters and sourcers tracking which startups hire for which roles and at what pay.  \n- Sales and lead-generation teams using new job openings as buying signals.  \n- Job market analysts comparing salary and equity by role, city and company stage.  \n- Job seekers compiling spreadsheets of remote or high-paying startup jobs with full descriptions.  \n- Investors monitoring hiring activity at companies filtered by stage or badges.  \n- Pull complete open-job lists for a specific company (not just highlighted role listings).  \n- Generate feeds of only new jobs (monitoring) for daily alerts or downstream processing.  \n- Build salary or equity tables and filtered job datasets for analysis (e.g., high-paying roles in a city).",
-    "isVerified": true,
+    "readmeSummary": null,
+    "isVerified": null,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
       "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-12-03T11:43:06.720Z",
-      "startedAt": "2026-12-03T11:43:05.683Z",
+      "createdAt": "2026-12-04T17:24:06.869Z",
+      "startedAt": "2026-12-04T17:24:05.996Z",
       "minimalMaxTotalChargeUsd": null,
       "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
@@ -3878,56 +3975,81 @@
             "eventTitle": "Actor Start",
             "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
             "isOneTimeEvent": true,
-            "eventPriceUsd": 0.001
+            "eventPriceUsd": 0.0025
           },
-          "job": {
-            "eventTitle": "Job",
-            "eventDescription": "One Wellfound job from a role, location or company list: title, company, parsed salary and equity, locations, remote, experience, description snippet, company size, stage and badges. Filtered, duplicate, already-seen (monitor) and missing jobs are free.",
+          "review": {
+            "eventTitle": "Review",
+            "eventDescription": "One Trustpilot review with rating, title, text, dates, language, reviewer name and country, verified flag and the company's reply. Reviews already seen by a monitor are free.",
             "isPrimaryEvent": true,
             "isOneTimeEvent": false,
             "eventTieredPricingUsd": {
               "FREE": {
-                "tieredEventPriceUsd": 0.001
+                "tieredEventPriceUsd": 0.0005
               },
               "BRONZE": {
-                "tieredEventPriceUsd": 0.0008
+                "tieredEventPriceUsd": 0.00045
               },
               "SILVER": {
-                "tieredEventPriceUsd": 0.00072
+                "tieredEventPriceUsd": 0.0004
               },
               "GOLD": {
-                "tieredEventPriceUsd": 0.00065
+                "tieredEventPriceUsd": 0.0003
               },
               "PLATINUM": {
-                "tieredEventPriceUsd": 0.00065
+                "tieredEventPriceUsd": 0.0003
               },
               "DIAMOND": {
-                "tieredEventPriceUsd": 0.00065
+                "tieredEventPriceUsd": 0.0003
               }
             }
           },
-          "job-detail": {
-            "eventTitle": "Job with full details",
-            "eventDescription": "One job with everything in a job row plus the full description (text and HTML), structured salary, city, region and country, benefits and industry. Charged instead of the job price, never both. Jobs whose page cannot be read are delivered and charged as a plain job.",
+          "company-profile": {
+            "eventTitle": "Company profile",
+            "eventDescription": "One company row: TrustScore, stars, review count, 1-5 star distribution, categories, claimed status, reply rate, Trustpilot's AI summary, similar companies, plus the free summary of the fetched reviews and monitor changes. Companies not on Trustpilot are free.",
             "isOneTimeEvent": false,
             "eventTieredPricingUsd": {
               "FREE": {
-                "tieredEventPriceUsd": 0.0024
+                "tieredEventPriceUsd": 0.003
               },
               "BRONZE": {
-                "tieredEventPriceUsd": 0.002
+                "tieredEventPriceUsd": 0.0025
               },
               "SILVER": {
-                "tieredEventPriceUsd": 0.0018
+                "tieredEventPriceUsd": 0.0022
               },
               "GOLD": {
-                "tieredEventPriceUsd": 0.0016
+                "tieredEventPriceUsd": 0.002
               },
               "PLATINUM": {
-                "tieredEventPriceUsd": 0.0016
+                "tieredEventPriceUsd": 0.002
               },
               "DIAMOND": {
-                "tieredEventPriceUsd": 0.0016
+                "tieredEventPriceUsd": 0.002
+              }
+            }
+          },
+          "company-search": {
+            "eventTitle": "Company search",
+            "eventDescription": "One search term with its matching companies (up to 100), each with domain, TrustScore, review count, country and categories. Searches without results are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0025
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.002
               }
             }
           }
@@ -3935,14 +4057,17 @@
       }
     },
     "stats": {
+      "totalBuilds": 5,
+      "totalRuns": 14,
       "totalUsers": 1,
-      "totalRuns": 13,
       "totalUsers7Days": 0,
       "totalUsers30Days": 0,
       "totalUsers90Days": 0,
+      "actorReviewCount": 0,
       "actorReviewRating": 0,
-      "actorReviewCount": 0
+      "bookmarkCount": 0,
+      "lastRunStartedAt": "2026-12-04T18:21:55.644Z"
     },
-    "url": "https://apify.com/panix/wellfound-scraper"
+    "url": "https://apify.com/panix/trustpilot-reviews-api"
   }
 ]

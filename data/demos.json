@@ -940,6 +940,44 @@
   ],
   "flow": "Call live over HTTP or MCP · or batch a list · CRM"
  },
+ "trustpilot-reviews-api": {
+  "run": "MKney7AQvgDZeL3qB",
+  "input": {
+   "companies": [
+    "www.amazon.com",
+    "temu.com",
+    "www.booking.com"
+   ],
+   "maxReviewsPerCompany": 25
+  },
+  "cols": [
+   "company",
+   "rating",
+   "title"
+  ],
+  "rows": [
+   [
+    "Amazon",
+    "★",
+    "Does Amazon hire the dumbest deli…"
+   ],
+   [
+    "Amazon",
+    "★",
+    "Amazon and its sellers are crooks."
+   ],
+   [
+    "Amazon",
+    "★",
+    "Amazon Closed my account"
+   ],
+   [
+    "Amazon",
+    "★★★★★",
+    "Consegna effettuata con puntualit…"
+   ]
+  ]
+ },
  "app-reviews-scraper": {
   "run": "KqVb5CAtD2JXCjb1I",
   "input": {

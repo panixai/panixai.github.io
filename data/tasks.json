@@ -47,12 +47,6 @@
    "url": "https://apify.com/panix/flashscore-scraper/examples/football-betting-odds"
   },
   {
-   "name": "flashscore-premier-league-season-and-table",
-   "title": "Premier League season results and final table",
-   "desc": "Matches of the 2024/25 Premier League season with scores and kick-off times, plus the final league table. Change the season link to get any other league or year.",
-   "url": "https://apify.com/panix/flashscore-scraper/examples/flashscore-premier-league-season-and-table"
-  },
-  {
    "name": "flashscore-live-nba-basketball-scores",
    "title": "Live NBA scores and results from Flashscore",
    "desc": "NBA games from today and yesterday, live and finished, with quarter scores and status. Schedule it every minute with Only changed on and it returns just the games whose score moved.",
@@ -651,22 +645,30 @@
    "url": "https://apify.com/panix/wellfound-scraper/examples/wellfound-stripe-all-open-jobs"
   },
   {
-   "name": "wellfound-new-york-high-paying-startup-jobs",
-   "title": "High-paying startup jobs in New York",
-   "desc": "Software engineer jobs in New York at startups that pay at least $180,000 a year, with salary, equity, company stage and link. Change the city and the minimum pay to fit your search.",
-   "url": "https://apify.com/panix/wellfound-scraper/examples/wellfound-new-york-high-paying-startup-jobs"
-  },
-  {
-   "name": "wellfound-product-manager-jobs-full-descriptions",
-   "title": "Product manager startup jobs with full descriptions",
-   "desc": "Product manager jobs on Wellfound with the complete job description, benefits, city, region and country, ready for analysis or a job board. Change the role for any other title.",
-   "url": "https://apify.com/panix/wellfound-scraper/examples/wellfound-product-manager-jobs-full-descriptions"
-  },
-  {
    "name": "wellfound-daily-new-startup-job-alerts",
    "title": "Get only new data science jobs on every run",
    "desc": "Data scientist jobs on Wellfound, returning only jobs you have not received before. Run it on a schedule, for example once a day, and send new jobs to Sheets, Slack or a webhook.",
    "url": "https://apify.com/panix/wellfound-scraper/examples/wellfound-daily-new-startup-job-alerts"
+  }
+ ],
+ "trustpilot-reviews-api": [
+  {
+   "name": "trustpilot-negative-reviews-of-a-company",
+   "title": "Negative Trustpilot reviews of a company (1-2 stars)",
+   "desc": "The newest 1 and 2 star Trustpilot reviews of a company from the last 3 months, in all languages, with text, date, country and the company's reply, plus a summary of the most common complaints.",
+   "url": "https://apify.com/panix/trustpilot-reviews-api/examples/trustpilot-negative-reviews-of-a-company"
+  },
+  {
+   "name": "trustpilot-new-review-alerts",
+   "title": "Only new Trustpilot reviews on every run (monitor)",
+   "desc": "Monitor a company on Trustpilot: the first run remembers the latest reviews, every later run returns only reviews published since and the TrustScore change. Add a schedule and a webhook for alerts.",
+   "url": "https://apify.com/panix/trustpilot-reviews-api/examples/trustpilot-new-review-alerts"
+  },
+  {
+   "name": "trustpilot-trustscore-comparison",
+   "title": "Compare TrustScores of several companies",
+   "desc": "TrustScore, stars, review count, 1-5 star distribution, reply rate and category for a list of companies, one row each. Good for competitor tables.",
+   "url": "https://apify.com/panix/trustpilot-reviews-api/examples/trustpilot-trustscore-comparison"
   }
  ]
 }

@@ -17,7 +17,7 @@ const CATS = [
   ['jobs', 'Jobs & hiring', ['ats-jobs-scraper', 'linkedin-jobs-scraper', 'remote-jobs-scraper', 'upwork-jobs-scraper', 'fiverr-scraper', 'linkedin-company-scraper', 'resume-cv-json-parser', 'wellfound-scraper']],
   ['ads', 'Ad intelligence', ['facebook-ads-library-scraper', 'google-ads-transparency-scraper', 'linkedin-ad-library-scraper', 'tiktok-ads-scraper']],
   ['commerce', 'E-commerce', ['amazon-product-scraper', 'amazon-arbitrage-finder', 'walmart-scraper', 'aliexpress-scraper', 'vinted-scraper', 'etsy-scraper']],
-  ['social', 'Social & video', ['youtube-scraper', 'youtube-comments-scraper', 'tiktok-scraper', 'pinterest-scraper', 'threads-scraper', 'telegram-scraper', 'app-reviews-scraper']],
+  ['social', 'Social & video', ['youtube-scraper', 'youtube-comments-scraper', 'tiktok-scraper', 'pinterest-scraper', 'threads-scraper', 'telegram-scraper', 'app-reviews-scraper', 'trustpilot-reviews-api']],
   ['transcripts', 'Transcripts', ['youtube-transcript-scraper', 'video-transcript-scraper', 'instagram-reel-transcript']],
   ['more', 'Travel, news & sports', ['booking-scraper', 'airbnb-scraper', 'google-news-scraper', 'flashscore-scraper', 'espn-sports-scraper', 'google-trends-api']],
   ['company', 'Company data', ['company-registry-api']],
@@ -93,7 +93,7 @@ for (const d of fs.readdirSync(SRC)) {
 
 const actors = store.map(a => {
   // Titles without ':' get a short name and tagline here.
-  const SPLIT = { 'booking-scraper': ['Booking.com Scraper', 'Hotel Prices, Price Calendar & Tracker'], 'app-reviews-scraper': ['App Reviews Scraper', 'App Store & Google Play, Filters, Only New'] };
+  const SPLIT = { 'booking-scraper': ['Booking.com Scraper', 'Hotel Prices, Price Calendar & Tracker'], 'app-reviews-scraper': ['App Reviews Scraper', 'App Store & Google Play, Filters, Only New'], 'trustpilot-reviews-api': ['Trustpilot Reviews Scraper', 'Monitor, Alerts & API'] };
   const [short, ...rest] = SPLIT[a.name] || a.title.split(/:\s+/);
   const c = catOf(a.name);
   const r = a.stats?.publicActorRunStats30Days || {};
@@ -291,6 +291,7 @@ const VIDEO_META = {
   'tiktok-scraper': { label: "TikTok", len: '30 seconds', points: ["Type a profile name or paste a video link","Get views, likes, shares, saves and engagement","Add the spoken transcript of every video","Build trend research, influencer vetting or reports"] },
   'remote-jobs-scraper': { label: 'Remote Jobs', len: '30 seconds', points: ['Type a role and the country you live in', 'Get remote jobs from 9 boards, duplicates merged', 'Keep only jobs you can apply for: worldwide, your region or country', 'Build daily job alerts, remote job boards or salary research'] },
   'app-reviews-scraper': { label: 'App Reviews', len: '30 seconds', points: ['Paste App Store and Google Play links, IDs or app names', 'Get stars, text, dates, app versions and developer replies', 'Filter by stars, dates and words, in any country', 'Build release feedback, competitor research or new-review alerts'] },
+  'trustpilot-reviews-api': { label: 'Trustpilot Reviews', len: '30 seconds', points: ['Type company websites or paste Trustpilot links', 'Get reviews past the 200 limit, in every language', 'TrustScore, 1-5 star split and top complaint phrases', 'Monitor only new reviews, alert on 1-star ones, or call it as an API'] },
   'vinted-scraper': { label: 'Vinted', len: '30 seconds', points: ['Type what you look for and pick any of 28 Vinted countries', 'Get every listing with price, brand, size, condition, photo and seller', 'See the usual price of the search and how far below it each item is', 'Build reselling deal finders, new-listing alerts or price trackers'] },
   'etsy-scraper': { label: 'Etsy', len: '30 seconds', points: ['Type a keyword, or paste a shop, category or listing link', 'Get prices, sale prices, ratings, ads, badges and shop sales for every listing', 'Add full details: people who bought in the last 24 hours, favorites, stock, shipping', 'Turn on monitor mode for price drops and new listings, or call it as a live API'] },
   'wellfound-scraper': { label: 'Wellfound', len: '30 seconds', points: ['Type a role, a place or a company and press Start', 'Get startup jobs with salary and equity already parsed into numbers', 'Add full descriptions, filter by pay and remote, or get only new jobs', 'Build job boards, daily alerts, salary research or hiring-signal lead lists'] },
