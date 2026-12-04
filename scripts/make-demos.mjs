@@ -56,6 +56,7 @@ const C = {
     use: ['Seasonal demand and keyword research', 'Trend dashboards and alerts', 'Live search data for AI agents'], flow: 'Call live over HTTP or MCP · or weekly batch · Sheets' },
   'company-registry-api': { pick: 1, keep: ['mode', 'companies'], filter: r => r.type === 'kyb', cols: [['company', r => cut(r.input.name || '', 24)], ['status', r => r.company.status], ['verdict', r => r.verdict]],
     use: ['Customer and supplier KYB checks', 'Parent company and officer lookup', 'Company data for AI agents'], flow: 'Call live over HTTP or MCP · or batch a list · CRM' },
+  'glassdoor-scraper': { pick: 0, keep: ['companies', 'maxReviewsPerCompany'], filter: r => r.type === 'review', cols: [['company', r => r.employerName], ['rating', r => '★'.repeat(r.rating)], ['title', r => cut(r.title || '', 34)]] },
   'trustpilot-reviews-api': { pick: 0, keep: ['companies', 'maxReviewsPerCompany'], filter: r => r.type === 'review', cols: [['company', r => r.companyName], ['rating', r => '★'.repeat(r.rating)], ['title', r => cut(r.title || '', 34)]] },
   'app-reviews-scraper': { pick: 0, keep: ['apps', 'ratings', 'dateFrom', 'maxReviewsPerApp'], filter: r => r.type === 'review', cols: [['store', r => r.store === 'app_store' ? 'App Store' : 'Google Play'], ['rating', r => '★'.repeat(r.rating)], ['text', r => cut(r.text, 34)]],
     use: ['Release feedback and complaint tracking', 'Competitor app research', 'New-review alerts to Slack or tickets'], flow: 'Every morning · only new reviews · Slack' },

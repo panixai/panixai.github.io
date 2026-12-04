@@ -313,7 +313,7 @@
     },
     "stats": {
       "totalUsers": 4,
-      "totalRuns": 6185,
+      "totalRuns": 6232,
       "totalUsers7Days": 1,
       "totalUsers30Days": 2,
       "totalUsers90Days": 2,
@@ -348,7 +348,7 @@
       "MCP_SERVER",
       "RUN"
     ],
-    "readmeSummary": "## TikTok Scraper\n\nA TikTok-focused web scraper that extracts structured profile, post and transcript data from public TikTok pages: profile-level metrics (followers, total likes, video counts, account creation date, recent average and median views, engagement rate and posts-per-week computed over recent posts), per-post metadata (caption text, post date, numeric views/likes/comments/shares/saves, duration, hashtags, mentioned accounts, music/sound metadata and origin, ad flag, country, content categories, on-screen text, cover and media links, slideshow images), and spoken-text transcripts sourced from TikTok captions with optional timestamped segments. Technical capabilities include batch processing of profiles and individual post links, computed engagement metrics at profile and video level, free filtering by date and minimum engagement thresholds, incremental monitoring that returns only newly posted videos since the previous run, exact numeric counts as shown on TikTok, lightweight operation without a full browser, and structured records for profiles, videos and transcript entries plus error records for unavailable items.\n\n## Use cases\n\n- Vet influencers and creators using engagement rate, median/average views and posting rhythm for influencer marketing and agency decisions.  \n- Track competitors’ recent posts, hashtags and sounds with date-range and minimum-views/likes filters for brand and social media monitoring.  \n- Collect spoken-text transcripts and post metadata for research, journalism, content analysis, fact-checking and trend studies.  \n- Convert TikTok videos into text for notes, blog posts, AI pipelines, retrieval-augmented generation (RAG) and search index ingestion.  \n- Compare follower counts and profile statistics for multiple creators in one batch for competitive analysis.  \n- Find and export an account’s latest videos or identify videos above a specified view threshold for campaign scouting and creative benchmarking.  \n- Monitor several brands daily with incremental runs that deliver only newly posted videos since the last run.  \n- Retrieve single-video transcripts and optional timestamped transcript segments for repurposing or caption analysis.",
+    "readmeSummary": "## TikTok Scraper: Profiles, Videos & Transcripts\n\nA TikTok scraping Actor that collects structured profile records, per-post records (video and photo posts) and spoken-text transcripts from public TikTok pages; it extracts profile statistics and computes engagement metrics (average and median views, engagement rate, posting frequency) across recent posts, captures per-post metadata (views, likes, comments, shares, saves, duration, hashtags, mentioned accounts, sound metadata and attribution, ad flag, country and content categories, on-screen text, cover and media links), and returns transcripts as plain text with optional timestamped segments sourced from TikTok captions and automatic speech recognition. The Actor reads public pages without login or cookies, operates without a browser (lightweight), supports batch profile and single-post inputs, applies free filters (date range, minimum views/likes, post type) and only-new-video monitoring, and emits structured rows for profiles, posts, transcripts and error items.\n\n## Use cases\n\n- Extract transcripts from individual TikTok videos for content repurposing, notes or AI ingestion.  \n- Vet influencers and compare creators using followers, recent average/median views, engagement rate and posting rhythm.  \n- Monitor competitors and brands to surface top-performing videos, hashtags and sounds within a date range or minimum-engagement threshold.  \n- Daily scheduled monitoring that returns only newly posted videos since the last run.  \n- Collect posts and spoken text for research, journalism, content analysis, trend studies and fact-checking.  \n- Feed TikTok transcripts and metadata into LLM pipelines, retrieval-augmented generation, search indexes or content production workflows.  \n- Programmatic access for developers to obtain profile analytics, per-post metrics and transcripts in batch.",
     "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
@@ -440,11 +440,11 @@
       }
     },
     "stats": {
-      "totalUsers": 13,
-      "totalRuns": 128,
-      "totalUsers7Days": 1,
-      "totalUsers30Days": 4,
-      "totalUsers90Days": 4,
+      "totalUsers": 14,
+      "totalRuns": 130,
+      "totalUsers7Days": 2,
+      "totalUsers30Days": 5,
+      "totalUsers90Days": 5,
       "actorReviewRating": 0,
       "actorReviewCount": 0
     },
@@ -474,7 +474,7 @@
       "AI_TOOLS",
       "RUN"
     ],
-    "readmeSummary": "## LinkedIn Jobs Scraper\n\nA web scraper for LinkedIn public job listings that reads search results and individual job pages to produce one structured row per job with parsed and normalized metadata: job identifier and URL, title, company, location and country, full description text, employment type and seniority, parsed salary as numeric min/max/currency/period and annualized values with source, workplace type (Remote/Hybrid/On-site) inferred from title/location/description, applicant counts, Easy Apply flag, agency flag, extracted skills, years of experience, education level, posting date/age and rank within the search. The Actor runs page-by-page on LinkedIn public search or supplied search URLs, applies filters after reading job pages (including workplace type, employment type, experience level and salary), performs deduplication across overlapping searches, supports a deep-search mode that merges date and Easy Apply variants, and can run scheduled monitors that return only newly seen jobs; it operates via plain HTTP (no browser, no login or cookies) and produces stable, schema-like rows suitable for indexing or downstream processing.\n\n## Use cases\n\n- Create daily or scheduled job-alerts that deliver only newly posted jobs since the last run.  \n- Find remote developer jobs (example: remote Python developer searches).  \n- Filter searches to only listings that state a salary and sort by minimum yearly pay.  \n- Locate entry-level roles that use LinkedIn Easy Apply.  \n- Monitor specific roles (e.g., product manager) for new postings in the past 24 hours.  \n- Recruiter and staffing analysis: identify who is hiring for which roles, locations and applicant counts.  \n- Sales and lead-generation: detect companies actively hiring for target roles as buying signals.  \n- Labor market and salary research: aggregate employment type, seniority, industries, parsed pay, skills and experience requirements.  \n- Job board and aggregator content ingestion: obtain fresh listings with full descriptions and structured metadata.  \n- Size a job market cheaply using search-card-only mode for high-volume counts without full page reads.  \n- Monitor jobs at specific companies by company identifier or search variants.  \n- Integrate with automated agents and retrieval-augmented pipelines that need consistent, parsed job text and metadata.",
+    "readmeSummary": "## LinkedIn Jobs Scraper\n\nA LinkedIn job listings scraper that reads public LinkedIn job search pages and individual job pages to produce structured, searchable job records: title and company identifiers, location and workplace type (Remote / Hybrid / On-site), posting date and estimated time, employment type and seniority, industry tags, applicant counts, Easy Apply and agency flags, full job description (text/Markdown/HTML), extracted skills, years of experience, education and visa indicators, badges, parsed pay ranges with currency/period and computed annual equivalents, and search/rank metadata. The Actor runs searches page-by-page (with an option to extend beyond single-search limits by merging search variants), fetches full job pages for precise filtering, applies workplace/experience/employment and other filters after reading each job page, extracts structured signals from unstructured description text, tracks delivered job IDs to support only-new scheduled runs, and operates against LinkedIn public guest pages using plain HTTP requests.\n\n## Use cases\n\n- Daily job alerts that return only newly posted jobs since the last run (job seeker monitoring / job alert tools)\n- Find remote jobs meeting a minimum annual salary threshold\n- Find jobs that explicitly list pay/salary\n- List entry-level jobs that offer Easy Apply\n- Monitor hiring activity at specific companies (by company identifiers)\n- Recruiter and staffing research: discover open roles, applicant counts and posted pay\n- Sales and lead generation: identify companies actively hiring as buying signals, with company LinkedIn identifiers\n- Labor market and salary research: collect employment type, seniority, industries, parsed pay (hourly/monthly → annual), skills and experience requirements\n- Job board and aggregator ingestion: obtain fresh listings with full descriptions and structured metadata\n- AI agents and RAG pipelines: supply clean text descriptions, extracted skills/requirements and a stable schema for downstream NLP or search\n- Deep-search scenarios to extend beyond per-search result limits by merging date/Easy Apply/search variants and deduplicating results",
     "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
@@ -542,7 +542,7 @@
     },
     "stats": {
       "totalUsers": 5,
-      "totalRuns": 168,
+      "totalRuns": 172,
       "totalUsers7Days": 3,
       "totalUsers30Days": 4,
       "totalUsers90Days": 4,
@@ -1209,7 +1209,7 @@
       "AUTOMATION",
       "RUN"
     ],
-    "readmeSummary": "## Upwork Jobs Scraper\n\nA scraper and job-alert Actor that monitors Upwork search results and job links to extract structured job metadata and client metrics, rank opportunities by a computed hiring-likelihood score, and deliver alerts for new matches. Core functionality includes live scraping of Upwork job listings without logging in, returning one structured record per job containing job details (title, full description, budget or hourly range, experience level, project length, hours/week, category, skills, posting time and link), competition metrics (exact proposal counts, interviews, invites, hires, positions open), client history and signals (country, payment verification, total spend, hires, active contracts, hours billed, rating/reviews, member age, company size, first-job indicator, AI-written post flag), and requirement filters (accepted countries, minimum job-success metrics, English level, portfolio). The Actor computes a 0–100 hiring score with an explainable breakdown of contributing factors, supports advanced filtering beyond Upwork’s UI, handles large searches by splitting past Upwork’s display limits, and can run scheduled “only new” watches with built-in alerting to messaging and webhook endpoints.\n\n## Use cases\n\n- Freelancers who want to find and bid early on high-likelihood Upwork jobs and avoid wasting Connects.  \n- Agencies monitoring multiple niches and routing top leads to team channels (Slack, Discord or webhooks).  \n- Lead generation and sales teams seeking companies actively hiring for specific services.  \n- Job boards, newsletters, and SaaS products that need a steady feed of fresh Upwork job listings.  \n- Market researchers tracking demand, budgets, rates and hiring activity for skills over time.  \n- AI agents and automation flows that score jobs and draft proposals or trigger downstream actions.  \n- Targeted searches such as: find jobs for a specific skill ranked by hiring likelihood; find jobs from verified clients with high spend; find recent fixed-price or expert-level hourly roles; find niche platform jobs (e.g., Shopify) with low competition.",
+    "readmeSummary": "## Upwork Jobs Scraper & Job Alerts\n\nScrapes Upwork search results in real time and returns one structured row per job containing job metadata (title, full description, hourly rate or fixed budget, experience level, project length, hours/week, category, skills, posting time and link), competition metrics (exact proposal counts, how many are interviewing, invites, hires and positions open), client history (country, activity, payment verification status, total spend, hires, active contracts, billed hours, rating/reviews, member tenure, company size, first-time poster, use of AI job writer), and hiring requirements (accepted countries, minimum success score/hours, English level, portfolio requirement). Computes a 0–100% hiring score with plain-language reasons derived from multiple components (proposals, client spend, client hires, freshness, payment verification, hiring progress, client rating, job clarity, client activity) and ranks jobs by hiring likelihood. Supports advanced filtering beyond Upwork's UI, scheduled checks with \"only new\" mode, alerts via webhooks (Discord, Slack, Telegram or custom), and automatic splitting of large searches to work past Upwork result limits.\n\n## Use cases\n\n- Bid early on high-likelihood jobs for specific skills (example: find Python or React jobs ranked by hiring likelihood).  \n- Discover niche or verified high-spend clients (example: web scraping jobs from clients with verified payment and high total spend).  \n- Find new platform-specific work with low competition (example: new Shopify jobs with few proposals).  \n- Agencies monitoring multiple niches and sending prioritized leads to team channels.  \n- Lead generation and sales teams locating companies actively hiring for services.  \n- Job boards, newsletters and SaaS tools needing continuous feeds of Upwork listings.  \n- Market researchers tracking demand, budgets and rates for skills over time.  \n- Automation and AI agents that score jobs, filter by custom criteria, and trigger alerts or proposal drafting.",
     "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
@@ -1277,7 +1277,7 @@
     },
     "stats": {
       "totalUsers": 4,
-      "totalRuns": 23329,
+      "totalRuns": 23460,
       "totalUsers7Days": 3,
       "totalUsers30Days": 4,
       "totalUsers90Days": 4,
@@ -3121,7 +3121,7 @@
     },
     "stats": {
       "totalUsers": 1,
-      "totalRuns": 69,
+      "totalRuns": 73,
       "totalUsers7Days": 0,
       "totalUsers30Days": 0,
       "totalUsers90Days": 0,
@@ -4069,5 +4069,155 @@
       "lastRunStartedAt": "2026-12-04T18:21:55.644Z"
     },
     "url": "https://apify.com/panix/trustpilot-reviews-api"
+  },
+  {
+    "id": "vhGeUTvdb867AVoWm",
+    "title": "Glassdoor Scraper: Reviews, Jobs, Salaries & Companies",
+    "name": "glassdoor-scraper",
+    "username": "panix",
+    "description": "Scrape Glassdoor without login: employee reviews with no 200-review cap, company ratings and CEO approval, and jobs with salary ranges and full descriptions. Monitor new reviews or new jobs with webhook alerts. Call it as an HTTP or MCP API, or run batches.",
+    "pictureUrl": null,
+    "userPictureUrl": null,
+    "userFullName": null,
+    "notice": null,
+    "categories": [
+      "JOBS",
+      "LEAD_GENERATION",
+      "AUTOMATION"
+    ],
+    "readmeSummary": null,
+    "isVerified": null,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "apifyMarginPercentage": 0.2,
+      "createdAt": "2026-12-04T20:27:06.379Z",
+      "startedAt": "2026-12-04T20:27:05.547Z",
+      "minimalMaxTotalChargeUsd": null,
+      "reasonForChange": "Launch pricing.",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.0025
+          },
+          "review": {
+            "eventTitle": "Review",
+            "eventDescription": "One Glassdoor employee review: rating, title, pros, cons, advice, date, job title, location, employment status, sub-ratings, CEO approval, outlook and the employer's response. Reviews already seen by a monitor or removed by your filters are free.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0012
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0008
+              }
+            }
+          },
+          "job": {
+            "eventTitle": "Job",
+            "eventDescription": "One Glassdoor job listing: title, company, company rating, location, remote, salary range (min, median, max), Easy Apply, age, skills and the full description. Jobs already seen by a monitor or removed by your filters are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.00045
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0004
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.00035
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.00035
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00035
+              }
+            }
+          },
+          "company-profile": {
+            "eventTitle": "Company profile",
+            "eventDescription": "One company row: rating, six sub-ratings, CEO approval, recommend and outlook percentages, size, revenue, industry, HQ, founded, CEO, competitors, counts, plus the free summary of fetched reviews. Companies not found are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0025
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.002
+              }
+            }
+          },
+          "company-search": {
+            "eventTitle": "Company search",
+            "eventDescription": "One company name looked up, with up to 25 matching companies and their Glassdoor employer IDs. Searches without results are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0018
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0016
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0015
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalBuilds": 6,
+      "totalRuns": 21,
+      "totalUsers": 1,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "lastRunStartedAt": "2026-12-04T20:56:24.947Z",
+      "actorReviewCount": 0,
+      "actorReviewRating": 0,
+      "bookmarkCount": 0
+    },
+    "url": "https://apify.com/panix/glassdoor-scraper"
   }
 ]

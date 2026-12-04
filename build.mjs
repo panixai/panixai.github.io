@@ -14,7 +14,7 @@ const EMAIL = 'saoud.pro@gmail.com';
 const V = Date.now().toString(36); // cache-busting for css/js
 
 const CATS = [
-  ['jobs', 'Jobs & hiring', ['ats-jobs-scraper', 'linkedin-jobs-scraper', 'remote-jobs-scraper', 'upwork-jobs-scraper', 'fiverr-scraper', 'linkedin-company-scraper', 'resume-cv-json-parser', 'wellfound-scraper']],
+  ['jobs', 'Jobs & hiring', ['ats-jobs-scraper', 'linkedin-jobs-scraper', 'remote-jobs-scraper', 'upwork-jobs-scraper', 'fiverr-scraper', 'linkedin-company-scraper', 'resume-cv-json-parser', 'wellfound-scraper', 'glassdoor-scraper']],
   ['ads', 'Ad intelligence', ['facebook-ads-library-scraper', 'google-ads-transparency-scraper', 'linkedin-ad-library-scraper', 'tiktok-ads-scraper']],
   ['commerce', 'E-commerce', ['amazon-product-scraper', 'amazon-arbitrage-finder', 'walmart-scraper', 'aliexpress-scraper', 'vinted-scraper', 'etsy-scraper']],
   ['social', 'Social & video', ['youtube-scraper', 'youtube-comments-scraper', 'tiktok-scraper', 'pinterest-scraper', 'threads-scraper', 'telegram-scraper', 'app-reviews-scraper', 'trustpilot-reviews-api']],
@@ -291,6 +291,7 @@ const VIDEO_META = {
   'tiktok-scraper': { label: "TikTok", len: '30 seconds', points: ["Type a profile name or paste a video link","Get views, likes, shares, saves and engagement","Add the spoken transcript of every video","Build trend research, influencer vetting or reports"] },
   'remote-jobs-scraper': { label: 'Remote Jobs', len: '30 seconds', points: ['Type a role and the country you live in', 'Get remote jobs from 9 boards, duplicates merged', 'Keep only jobs you can apply for: worldwide, your region or country', 'Build daily job alerts, remote job boards or salary research'] },
   'app-reviews-scraper': { label: 'App Reviews', len: '30 seconds', points: ['Paste App Store and Google Play links, IDs or app names', 'Get stars, text, dates, app versions and developer replies', 'Filter by stars, dates and words, in any country', 'Build release feedback, competitor research or new-review alerts'] },
+  'glassdoor-scraper': { label: 'Glassdoor', len: '30 seconds', points: ['Type company names, or job keywords and a city', 'Get every employee review, with no 200-review cap', 'Company ratings, CEO approval and jobs with salary ranges', 'Monitor new reviews or jobs, or call it as an API'] },
   'trustpilot-reviews-api': { label: 'Trustpilot Reviews', len: '30 seconds', points: ['Type company websites or paste Trustpilot links', 'Get reviews past the 200 limit, in every language', 'TrustScore, 1-5 star split and top complaint phrases', 'Monitor only new reviews, alert on 1-star ones, or call it as an API'] },
   'vinted-scraper': { label: 'Vinted', len: '30 seconds', points: ['Type what you look for and pick any of 28 Vinted countries', 'Get every listing with price, brand, size, condition, photo and seller', 'See the usual price of the search and how far below it each item is', 'Build reselling deal finders, new-listing alerts or price trackers'] },
   'etsy-scraper': { label: 'Etsy', len: '30 seconds', points: ['Type a keyword, or paste a shop, category or listing link', 'Get prices, sale prices, ratings, ads, badges and shop sales for every listing', 'Add full details: people who bought in the last 24 hours, favorites, stock, shipping', 'Turn on monitor mode for price drops and new listings, or call it as a live API'] },

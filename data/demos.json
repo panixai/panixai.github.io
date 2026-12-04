@@ -940,6 +940,44 @@
   ],
   "flow": "Call live over HTTP or MCP · or batch a list · CRM"
  },
+ "glassdoor-scraper": {
+  "run": "6ZLg4CC1Sl1tCC1j4",
+  "input": {
+   "companies": [
+    "Google",
+    "Amazon",
+    "Tesla"
+   ],
+   "maxReviewsPerCompany": 25
+  },
+  "cols": [
+   "company",
+   "rating",
+   "title"
+  ],
+  "rows": [
+   [
+    "Google",
+    "★★★",
+    "Great culture and perks, but slow…"
+   ],
+   [
+    "Google",
+    "★★★★★",
+    "Great culture and exciting work w…"
+   ],
+   [
+    "Google",
+    "★★★",
+    "Good pay and benefits, but long h…"
+   ],
+   [
+    "Google",
+    "★★★★★",
+    "Great work experience with no dow…"
+   ]
+  ]
+ },
  "trustpilot-reviews-api": {
   "run": "MKney7AQvgDZeL3qB",
   "input": {

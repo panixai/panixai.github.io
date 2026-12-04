@@ -173,12 +173,6 @@
    "title": "Find entry-level LinkedIn jobs with Easy Apply",
    "desc": "List entry-level marketing jobs in Canada posted in the past week that use LinkedIn Easy Apply. Each row has title, company, location, date and link. Good for new graduates who want quick applications.",
    "url": "https://apify.com/panix/linkedin-jobs-scraper/examples/entry-level-easy-apply-jobs-linkedin"
-  },
-  {
-   "name": "linkedin-new-product-manager-job-alerts",
-   "title": "Get alerts for new product manager jobs on LinkedIn",
-   "desc": "Check LinkedIn for product manager jobs posted in the last 24 hours. Schedule it every day with only new jobs switched on, so each run lists only jobs you have not seen. Pair it with an Apify integration to send the rows to Slack or email.",
-   "url": "https://apify.com/panix/linkedin-jobs-scraper/examples/linkedin-new-product-manager-job-alerts"
   }
  ],
  "tiktok-scraper": [
@@ -193,12 +187,6 @@
    "title": "Compare follower counts and stats of TikTok creators",
    "desc": "Get followers, likes, video counts and bio for several TikTok creators in one run. The example compares NASA, National Geographic and Red Bull. Use it to shortlist creators for influencer outreach.",
    "url": "https://apify.com/panix/tiktok-scraper/examples/tiktok-creator-profile-stats"
-  },
-  {
-   "name": "tiktok-viral-videos-over-100k-views",
-   "title": "Find a TikTok account's videos with over 100,000 views",
-   "desc": "Read the latest videos of a TikTok account and keep only those above 100,000 views. The example uses NASA. Use it to find which formats go viral for an account you follow.",
-   "url": "https://apify.com/panix/tiktok-scraper/examples/tiktok-viral-videos-over-100k-views"
   },
   {
    "name": "tiktok-competitor-videos-last-30-days",
@@ -459,12 +447,6 @@
    "url": "https://apify.com/panix/upwork-jobs-scraper/examples/upwork-web-scraping-jobs-verified-big-spenders"
   },
   {
-   "name": "upwork-expert-react-hourly-jobs",
-   "title": "Find expert-level React hourly jobs on Upwork",
-   "desc": "List expert React jobs paying at least $40 an hour. Each row has the rate, client and link.",
-   "url": "https://apify.com/panix/upwork-jobs-scraper/examples/upwork-expert-react-hourly-jobs"
-  },
-  {
    "name": "upwork-shopify-jobs-low-competition",
    "title": "Find new Shopify jobs on Upwork with few proposals",
    "desc": "Shopify jobs posted in the last 3 days with a verified payment method and at most 10 proposals so far. Each job has a hiring score, so you can bid early on clients who really hire.",
@@ -669,6 +651,26 @@
    "title": "Compare TrustScores of several companies",
    "desc": "TrustScore, stars, review count, 1-5 star distribution, reply rate and category for a list of companies, one row each. Good for competitor tables.",
    "url": "https://apify.com/panix/trustpilot-reviews-api/examples/trustpilot-trustscore-comparison"
+  }
+ ],
+ "glassdoor-scraper": [
+  {
+   "name": "glassdoor-negative-employee-reviews",
+   "title": "Negative Glassdoor reviews of a company (1-2 stars)",
+   "desc": "The newest 1 and 2 star Glassdoor reviews of a company from the last 6 months, with pros, cons, job title, location and sub-ratings, plus the most common complaint phrases.",
+   "url": "https://apify.com/panix/glassdoor-scraper/examples/glassdoor-negative-employee-reviews"
+  },
+  {
+   "name": "glassdoor-jobs-with-salaries",
+   "title": "Glassdoor jobs with salary ranges in a city",
+   "desc": "Data analyst jobs in London from Glassdoor with the salary range (min, median, max), company rating, remote flag, Easy Apply and the full description.",
+   "url": "https://apify.com/panix/glassdoor-scraper/examples/glassdoor-jobs-with-salaries"
+  },
+  {
+   "name": "glassdoor-company-ratings-comparison",
+   "title": "Compare Glassdoor ratings of several companies",
+   "desc": "Glassdoor rating, six sub-ratings, CEO approval, recommend-to-a-friend share, size, revenue and industry for five tech companies, one row each.",
+   "url": "https://apify.com/panix/glassdoor-scraper/examples/glassdoor-company-ratings-comparison"
   }
  ]
 }
