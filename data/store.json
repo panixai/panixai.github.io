@@ -3164,7 +3164,7 @@
             "eventTitle": "Actor Start",
             "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
             "isOneTimeEvent": true,
-            "eventPriceUsd": 5E-05
+            "eventPriceUsd": 5e-05
           },
           "company-profile": {
             "eventTitle": "Company record",
@@ -3286,7 +3286,7 @@
             "eventTitle": "Actor Start",
             "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
             "isOneTimeEvent": true,
-            "eventPriceUsd": 5E-05
+            "eventPriceUsd": 5e-05
           },
           "trend-report": {
             "eventTitle": "Trends report",
@@ -4022,16 +4022,16 @@
                 "tieredEventPriceUsd": 0.0001
               },
               "SILVER": {
-                "tieredEventPriceUsd": 9E-05
+                "tieredEventPriceUsd": 9e-05
               },
               "GOLD": {
-                "tieredEventPriceUsd": 8E-05
+                "tieredEventPriceUsd": 8e-05
               },
               "PLATINUM": {
-                "tieredEventPriceUsd": 8E-05
+                "tieredEventPriceUsd": 8e-05
               },
               "DIAMOND": {
-                "tieredEventPriceUsd": 8E-05
+                "tieredEventPriceUsd": 8e-05
               }
             }
           },
@@ -4315,22 +4315,22 @@
             "isOneTimeEvent": false,
             "eventTieredPricingUsd": {
               "FREE": {
-                "tieredEventPriceUsd": 0.001
+                "tieredEventPriceUsd": 0.0015
               },
               "BRONZE": {
-                "tieredEventPriceUsd": 0.0008
+                "tieredEventPriceUsd": 0.0012
               },
               "SILVER": {
-                "tieredEventPriceUsd": 0.00072
+                "tieredEventPriceUsd": 0.00108
               },
               "GOLD": {
-                "tieredEventPriceUsd": 0.00064
+                "tieredEventPriceUsd": 0.00096
               },
               "PLATINUM": {
-                "tieredEventPriceUsd": 0.00064
+                "tieredEventPriceUsd": 0.00096
               },
               "DIAMOND": {
-                "tieredEventPriceUsd": 0.00064
+                "tieredEventPriceUsd": 0.00096
               }
             }
           }
