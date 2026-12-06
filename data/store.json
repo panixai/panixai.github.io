@@ -193,7 +193,7 @@
     },
     "stats": {
       "totalUsers": 29,
-      "totalRuns": 1133,
+      "totalRuns": 1134,
       "totalUsers7Days": 7,
       "totalUsers30Days": 21,
       "totalUsers90Days": 21,
@@ -313,7 +313,7 @@
     },
     "stats": {
       "totalUsers": 4,
-      "totalRuns": 6543,
+      "totalRuns": 6620,
       "totalUsers7Days": 1,
       "totalUsers30Days": 2,
       "totalUsers90Days": 2,
@@ -441,7 +441,7 @@
     },
     "stats": {
       "totalUsers": 16,
-      "totalRuns": 142,
+      "totalRuns": 144,
       "totalUsers7Days": 1,
       "totalUsers30Days": 4,
       "totalUsers90Days": 4,
@@ -541,11 +541,11 @@
       }
     },
     "stats": {
-      "totalUsers": 6,
-      "totalRuns": 252,
-      "totalUsers7Days": 3,
-      "totalUsers30Days": 5,
-      "totalUsers90Days": 5,
+      "totalUsers": 5,
+      "totalRuns": 258,
+      "totalUsers7Days": 2,
+      "totalUsers30Days": 4,
+      "totalUsers90Days": 4,
       "actorReviewRating": 0,
       "actorReviewCount": 0
     },
@@ -1277,7 +1277,7 @@
     },
     "stats": {
       "totalUsers": 4,
-      "totalRuns": 27230,
+      "totalRuns": 27520,
       "totalUsers7Days": 3,
       "totalUsers30Days": 4,
       "totalUsers90Days": 4,
@@ -3121,7 +3121,7 @@
     },
     "stats": {
       "totalUsers": 1,
-      "totalRuns": 149,
+      "totalRuns": 155,
       "totalUsers7Days": 0,
       "totalUsers30Days": 0,
       "totalUsers90Days": 0,
@@ -3164,7 +3164,7 @@
             "eventTitle": "Actor Start",
             "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
             "isOneTimeEvent": true,
-            "eventPriceUsd": 0.00005
+            "eventPriceUsd": 5E-05
           },
           "company-profile": {
             "eventTitle": "Company record",
@@ -3286,7 +3286,7 @@
             "eventTitle": "Actor Start",
             "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
             "isOneTimeEvent": true,
-            "eventPriceUsd": 0.00005
+            "eventPriceUsd": 5E-05
           },
           "trend-report": {
             "eventTitle": "Trends report",
@@ -4022,16 +4022,16 @@
                 "tieredEventPriceUsd": 0.0001
               },
               "SILVER": {
-                "tieredEventPriceUsd": 0.00009
+                "tieredEventPriceUsd": 9E-05
               },
               "GOLD": {
-                "tieredEventPriceUsd": 0.00008
+                "tieredEventPriceUsd": 8E-05
               },
               "PLATINUM": {
-                "tieredEventPriceUsd": 0.00008
+                "tieredEventPriceUsd": 8E-05
               },
               "DIAMOND": {
-                "tieredEventPriceUsd": 0.00008
+                "tieredEventPriceUsd": 8E-05
               }
             }
           },
@@ -4230,5 +4230,122 @@
       "actorReviewCount": 0
     },
     "url": "https://apify.com/panix/glassdoor-scraper"
+  },
+  {
+    "id": "DVszuHSheFU5atyx9",
+    "title": "Reddit Scraper - Posts, Comments, Search, No Login",
+    "name": "reddit-scraper",
+    "username": "panix",
+    "description": "Scrape Reddit without login or API keys: keyword search, subreddits (hot, new, top), users and posts with nested comments. Score, upvote ratio, flair, dates. Free filters, monitor for new posts only, webhook. From $0.96 per 1,000 posts.",
+    "pictureUrl": null,
+    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "SOCIAL_MEDIA",
+      "LEAD_GENERATION",
+      "AUTOMATION"
+    ],
+    "readmeSummary": "",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.001
+          },
+          "post": {
+            "eventTitle": "Post",
+            "eventDescription": "One Reddit post from a keyword search, subreddit or user: title, text, author, score, upvote ratio, comment count, flair, type, linked URL, dates, age and score per hour. Filtered, duplicate, already-seen (monitor) and missing posts are free.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0012
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00108
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.00096
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.00096
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00096
+              }
+            }
+          },
+          "post-detail": {
+            "eventTitle": "Post read with its page",
+            "eventDescription": "One post read through its own page (a post link, or any post when comments are on), with the full text. Charged instead of the post price, never both.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.005
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.004
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0036
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0032
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0032
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0032
+              }
+            }
+          },
+          "comment": {
+            "eventTitle": "Comment",
+            "eventDescription": "One comment with depth, parent, author, score, reply count and date, from a post page or a user's comments tab. Filtered comments are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00072
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.00064
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.00064
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00064
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 75,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/panix/reddit-scraper"
   }
 ]

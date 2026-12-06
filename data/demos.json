@@ -940,6 +940,50 @@
   ],
   "flow": "Call live over HTTP or MCP · or batch a list · CRM"
  },
+ "reddit-scraper": {
+  "run": "PY12bVnVQHILT9o4Q",
+  "input": {
+   "subreddits": [
+    "python"
+   ],
+   "sort": "top",
+   "timeFilter": "week",
+   "maxItems": 25
+  },
+  "cols": [
+   "title",
+   "score",
+   "comments"
+  ],
+  "rows": [
+   [
+    "ty 1.0 is now out: Astral's Rust-…",
+    "567",
+    "79"
+   ],
+   [
+    "Polars for data-heavy datasets",
+    "113",
+    "45"
+   ],
+   [
+    "I compared the libraries Python p…",
+    "75",
+    "39"
+   ],
+   [
+    "Advent of Code 2026",
+    "31",
+    "2"
+   ]
+  ],
+  "use": [
+   "Brand mention alerts and lead finding",
+   "Subreddit trend and market research",
+   "Threads and comments for AI agents"
+  ],
+  "flow": "Hourly · only new posts · Slack"
+ },
  "glassdoor-scraper": {
   "run": "6ZLg4CC1Sl1tCC1j4",
   "input": {

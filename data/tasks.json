@@ -255,12 +255,6 @@
    "title": "Find popular workout video pins on Pinterest",
    "desc": "Search Pinterest for workout routine videos and see their saves and creators. Change the query to scout video ideas in any niche.",
    "url": "https://apify.com/panix/pinterest-scraper/examples/pinterest-workout-videos"
-  },
-  {
-   "name": "pinterest-pins-linking-to-etsy",
-   "title": "Find Pinterest pins that send traffic to Etsy",
-   "desc": "Boho earring pins that link to Etsy and have been saved at least 20 times, with the shop link, saves and creator. Use it to see which pins and products get attention before you design or price yours.",
-   "url": "https://apify.com/panix/pinterest-scraper/examples/pinterest-pins-linking-to-etsy"
   }
  ],
  "youtube-comments-scraper": [
@@ -305,12 +299,6 @@
    "url": "https://apify.com/panix/video-transcript-scraper/examples/youtube-video-transcript-from-captions"
   },
   {
-   "name": "video-transcript-with-timestamps-srt",
-   "title": "Get a timestamped video transcript with SRT subtitles",
-   "desc": "Get a transcript with start and end times for every line, plus an SRT subtitle file. Use it for captions, clips and quote lookup.",
-   "url": "https://apify.com/panix/video-transcript-scraper/examples/video-transcript-with-timestamps-srt"
-  },
-  {
    "name": "video-transcript-markdown-chunks-for-ai",
    "title": "Turn a video into Markdown chunks for AI and RAG",
    "desc": "Convert a video transcript into Markdown split into 60 second chunks, ready for a vector database or an LLM prompt.",
@@ -329,12 +317,6 @@
    "title": "Find board games on Target to resell on Amazon FBA",
    "desc": "Search Target for board games and check each against Amazon with FBA fees. Each row has a verdict, so you can see which ones are worth buying.",
    "url": "https://apify.com/panix/amazon-arbitrage-finder/examples/amazon-fba-board-games-from-target"
-  },
-  {
-   "name": "amazon-uk-vs-germany-price-gap",
-   "title": "Find products cheaper on Amazon Germany than on Amazon UK",
-   "desc": "Search Amazon and compare the same product between Amazon UK and Germany and France, after cross-border costs. Use it to spot price gaps between markets.",
-   "url": "https://apify.com/panix/amazon-arbitrage-finder/examples/amazon-uk-vs-germany-price-gap"
   }
  ],
  "google-ads-transparency-scraper": [
@@ -505,12 +487,6 @@
    "title": "Get alerts for new AI and automation gigs on Fiverr",
    "desc": "Watch Fiverr for new gigs about n8n automation and AI agents. Run it on a schedule and each run returns only gigs that are new or whose price or reviews changed. Add a Discord, Slack or Telegram link for instant alerts.",
    "url": "https://apify.com/panix/fiverr-scraper/examples/fiverr-new-ai-gigs-alerts"
-  },
-  {
-   "name": "fiverr-seller-rank-tracker",
-   "title": "Track where a Fiverr seller ranks for a keyword",
-   "desc": "Find out if and where your gig, or a competitor's, shows up in Fiverr search results for each keyword. The example checks two designers across the first 5 pages (240 gigs) of two searches. Replace them with your own.",
-   "url": "https://apify.com/panix/fiverr-scraper/examples/fiverr-seller-rank-tracker"
   }
  ],
  "remote-jobs-scraper": [
@@ -585,12 +561,6 @@
    "title": "Find UK company numbers by company name",
    "desc": "Turn company names into UK Companies House numbers. The example searches for Tesco, Marks and Spencer and Rolls-Royce and returns the best matching companies with company number, status, address and a name match score, so you can pick the right legal entity.",
    "url": "https://apify.com/panix/company-registry-api/examples/find-uk-company-number-by-name"
-  },
-  {
-   "name": "company-parent-and-lei-lookup",
-   "title": "Find the parent company and LEI of a legal entity",
-   "desc": "Look up a company by LEI and get its legal name, status, registered address, registration authority number and its direct and ultimate parent from the global LEI index. The example looks up Tesco PLC and Amazon.com Services LLC.",
-   "url": "https://apify.com/panix/company-registry-api/examples/company-parent-and-lei-lookup"
   }
  ],
  "etsy-scraper": [
@@ -671,6 +641,38 @@
    "title": "Compare Glassdoor ratings of several companies",
    "desc": "Glassdoor rating, six sub-ratings, CEO approval, recommend-to-a-friend share, size, revenue and industry for five tech companies, one row each.",
    "url": "https://apify.com/panix/glassdoor-scraper/examples/glassdoor-company-ratings-comparison"
+  }
+ ],
+ "reddit-scraper": [
+  {
+   "name": "reddit-keyword-mentions-monitor",
+   "title": "Get only new Reddit posts that mention your brand or keyword",
+   "desc": "New Reddit posts that mention a keyword, here ChatGPT, returning only posts you have not received before. Schedule it hourly or daily and send new mentions to Slack, Sheets or a webhook.",
+   "url": "https://apify.com/panix/reddit-scraper/examples/reddit-keyword-mentions-monitor"
+  },
+  {
+   "name": "reddit-subreddit-top-posts-this-week",
+   "title": "Top posts of a subreddit this week",
+   "desc": "The most upvoted posts of a community in the past week, here r/python, with score, upvote ratio, comment count, flair, text and link. Change the subreddit or the time range for any community.",
+   "url": "https://apify.com/panix/reddit-scraper/examples/reddit-subreddit-top-posts-this-week"
+  },
+  {
+   "name": "reddit-post-comments-export",
+   "title": "Export the comments of a Reddit post",
+   "desc": "A Reddit post with its comments and replies: author, text, score, date, depth and parent, ready for sentiment analysis or a spreadsheet. Paste your own post links to export their discussions.",
+   "url": "https://apify.com/panix/reddit-scraper/examples/reddit-post-comments-export"
+  },
+  {
+   "name": "reddit-search-top-posts-on-a-topic",
+   "title": "Most upvoted Reddit posts about a topic this month",
+   "desc": "Search all of Reddit for a topic, here web scraping, and get the most upvoted posts of the past month with subreddit, score, comment count and text. Good for market research and content ideas.",
+   "url": "https://apify.com/panix/reddit-scraper/examples/reddit-search-top-posts-on-a-topic"
+  },
+  {
+   "name": "reddit-user-posts-and-comments",
+   "title": "Posts and comments of a Reddit user",
+   "desc": "The latest public posts and comments of a Reddit user, here u/spez, with subreddit, score, date and text. Add more user names or profile links to follow other accounts.",
+   "url": "https://apify.com/panix/reddit-scraper/examples/reddit-user-posts-and-comments"
   }
  ]
 }
