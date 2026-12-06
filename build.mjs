@@ -19,7 +19,7 @@ const CATS = [
   ['commerce', 'E-commerce', ['amazon-product-scraper', 'amazon-arbitrage-finder', 'walmart-scraper', 'aliexpress-scraper', 'vinted-scraper', 'etsy-scraper']],
   ['social', 'Social & video', ['youtube-scraper', 'youtube-comments-scraper', 'tiktok-scraper', 'pinterest-scraper', 'threads-scraper', 'telegram-scraper', 'app-reviews-scraper', 'trustpilot-reviews-api', 'reddit-scraper']],
   ['transcripts', 'Transcripts', ['youtube-transcript-scraper', 'video-transcript-scraper', 'instagram-reel-transcript']],
-  ['more', 'Travel, news & sports', ['booking-scraper', 'airbnb-scraper', 'google-news-scraper', 'flashscore-scraper', 'espn-sports-scraper', 'google-trends-api']],
+  ['more', 'Travel, news & sports', ['booking-scraper', 'google-flights-scraper', 'airbnb-scraper', 'google-news-scraper', 'flashscore-scraper', 'espn-sports-scraper', 'google-trends-api']],
   ['company', 'Company data', ['company-registry-api']],
   ['docs', 'Documents', ['invoice-table-json-extractor']]
 ];
@@ -292,6 +292,7 @@ const VIDEO_META = {
   'remote-jobs-scraper': { label: 'Remote Jobs', len: '30 seconds', points: ['Type a role and the country you live in', 'Get remote jobs from 9 boards, duplicates merged', 'Keep only jobs you can apply for: worldwide, your region or country', 'Build daily job alerts, remote job boards or salary research'] },
   'app-reviews-scraper': { label: 'App Reviews', len: '30 seconds', points: ['Paste App Store and Google Play links, IDs or app names', 'Get stars, text, dates, app versions and developer replies', 'Filter by stars, dates and words, in any country', 'Build release feedback, competitor research or new-review alerts'] },
   'reddit-scraper': { label: 'Reddit', len: '30 seconds', points: ['Type a keyword, a subreddit or a user and press Start', 'Get posts with score, upvote ratio, flair and nested comments', 'No login or API key, and a monitor mode for only new posts', 'Build brand alerts, lead lists, market research and AI datasets'] },
+  'google-flights-scraper': { label: 'Google Flights', len: '30 seconds', points: ['Type a route and a date, or a whole range of dates', 'Get every itinerary with price, stops, layovers, times and CO2', 'Find the cheapest day to fly with one row per date', 'Track prices and get flights only when a fare drops'] },
   'glassdoor-scraper': { label: 'Glassdoor', len: '30 seconds', points: ['Type company names, or job keywords and a city', 'Get every employee review, with no 200-review cap', 'Company ratings, CEO approval and jobs with salary ranges', 'Monitor new reviews or jobs, or call it as an API'] },
   'trustpilot-reviews-api': { label: 'Trustpilot Reviews', len: '30 seconds', points: ['Type company websites or paste Trustpilot links', 'Get reviews past the 200 limit, in every language', 'TrustScore, 1-5 star split and top complaint phrases', 'Monitor only new reviews, alert on 1-star ones, or call it as an API'] },
   'vinted-scraper': { label: 'Vinted', len: '30 seconds', points: ['Type what you look for and pick any of 28 Vinted countries', 'Get every listing with price, brand, size, condition, photo and seller', 'See the usual price of the search and how far below it each item is', 'Build reselling deal finders, new-listing alerts or price trackers'] },

@@ -3164,7 +3164,7 @@
             "eventTitle": "Actor Start",
             "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
             "isOneTimeEvent": true,
-            "eventPriceUsd": 5e-05
+            "eventPriceUsd": 0.00005
           },
           "company-profile": {
             "eventTitle": "Company record",
@@ -3286,7 +3286,7 @@
             "eventTitle": "Actor Start",
             "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
             "isOneTimeEvent": true,
-            "eventPriceUsd": 5e-05
+            "eventPriceUsd": 0.00005
           },
           "trend-report": {
             "eventTitle": "Trends report",
@@ -4022,16 +4022,16 @@
                 "tieredEventPriceUsd": 0.0001
               },
               "SILVER": {
-                "tieredEventPriceUsd": 9e-05
+                "tieredEventPriceUsd": 0.00009
               },
               "GOLD": {
-                "tieredEventPriceUsd": 8e-05
+                "tieredEventPriceUsd": 0.00008
               },
               "PLATINUM": {
-                "tieredEventPriceUsd": 8e-05
+                "tieredEventPriceUsd": 0.00008
               },
               "DIAMOND": {
-                "tieredEventPriceUsd": 8e-05
+                "tieredEventPriceUsd": 0.00008
               }
             }
           },
@@ -4347,5 +4347,97 @@
       "actorReviewCount": 0
     },
     "url": "https://apify.com/panix/reddit-scraper"
+  },
+  {
+    "id": "7Ih7jbwqAxf4crFKu",
+    "title": "Google Flights Scraper: Prices, Date Ranges & Price Alerts",
+    "name": "google-flights-scraper",
+    "username": "panix",
+    "description": "Get Google Flights prices without an API key: airline, stops, times, duration, layovers and CO2 for one-way and round trips. Check a whole date range for the cheapest day, filter by cabin, stops and airline, and track fares to get alerts only when a price drops.",
+    "pictureUrl": null,
+    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "TRAVEL",
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "TRACK_PRODUCTS_AND_PRICES"
+    ],
+    "readmeSummary": "Get Google Flights prices without an API key: airline, stops, times, duration, layovers and CO2 for one-way and round trips. Check a whole date range for the cheapest day, filter by cabin, stops and airline, and track fares to get alerts only when a price drops.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.001
+          },
+          "flight": {
+            "eventTitle": "Flight",
+            "eventDescription": "One priced itinerary: airline, flight numbers, price, stops, layovers, times, duration and CO2. The free search summary rows, failed searches and filtered-out flights are not charged.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0009
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0006
+              }
+            }
+          },
+          "price-check": {
+            "eventTitle": "Price check",
+            "eventDescription": "One row with the cheapest fare of a route and date (result type 'Cheapest price per search'), including the cheapest non-stop price, fastest time and price change. Searches without flights and failed searches are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.004
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0025
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.002
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 43,
+      "totalUsers7Days": 1,
+      "totalUsers30Days": 1,
+      "totalUsers90Days": 1,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/panix/google-flights-scraper"
   }
 ]

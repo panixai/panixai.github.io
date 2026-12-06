@@ -984,6 +984,48 @@
   ],
   "flow": "Hourly · only new posts · Slack"
  },
+ "google-flights-scraper": {
+  "run": "tW7jiCcSFQ5bmRw0h",
+  "input": {
+   "origin": "JFK",
+   "destination": "LHR",
+   "departureDate": "45 days",
+   "returnDate": "52 days"
+  },
+  "cols": [
+   "airlines",
+   "price",
+   "stops"
+  ],
+  "rows": [
+   [
+    "Aer Lingus",
+    "$709",
+    "1 stop"
+   ],
+   [
+    "Aer Lingus",
+    "$709",
+    "1 stop"
+   ],
+   [
+    "British Airways",
+    "$793",
+    "non-stop"
+   ],
+   [
+    "British Airways",
+    "$793",
+    "non-stop"
+   ]
+  ],
+  "use": [
+   "Cheapest-day price calendars",
+   "Fare drop alerts for any trip",
+   "Live fares for AI agents and apps"
+  ],
+  "flow": "Daily · only price drops · Slack"
+ },
  "glassdoor-scraper": {
   "run": "6ZLg4CC1Sl1tCC1j4",
   "input": {

@@ -147,12 +147,6 @@
    "title": "Export the latest videos of a YouTube channel",
    "desc": "List the newest videos of any YouTube channel with views, likes, duration and publish date. The example reads the latest 20 videos of Veritasium. Paste a channel handle or link to analyze a competitor or build a content calendar.",
    "url": "https://apify.com/panix/youtube-scraper/examples/youtube-channel-latest-videos"
-  },
-  {
-   "name": "youtube-shorts-ideas-for-a-niche",
-   "title": "Find popular YouTube Shorts ideas for any niche",
-   "desc": "Search YouTube Shorts for a topic and see which ones get views. Each row has the title, channel, views and link. The example searches home workout Shorts. Use it to find formats worth copying.",
-   "url": "https://apify.com/panix/youtube-scraper/examples/youtube-shorts-ideas-for-a-niche"
   }
  ],
  "linkedin-jobs-scraper": [
@@ -283,12 +277,6 @@
    "title": "Export guest reviews of Airbnb listings in Barcelona",
    "desc": "Collect recent guest reviews for the top Airbnb listings in Barcelona. The example reads 20 reviews each for 3 listings. Use it to find what guests praise or complain about.",
    "url": "https://apify.com/panix/airbnb-scraper/examples/airbnb-reviews-barcelona"
-  },
-  {
-   "name": "airbnb-investment-research-austin",
-   "title": "Research top-rated 2-bedroom Airbnbs in Austin",
-   "desc": "Find 2-bedroom listings in Austin rated 4.8 or higher, with prices and review counts. Use it to benchmark a short-term rental.",
-   "url": "https://apify.com/panix/airbnb-scraper/examples/airbnb-investment-research-austin"
   }
  ],
  "video-transcript-scraper": [
@@ -367,12 +355,6 @@
    "title": "Monitor news mentions of OpenAI",
    "desc": "Watch Google News for mentions of a brand over the last 7 days and return only articles you have not seen. Schedule it and send new rows to Slack or email.",
    "url": "https://apify.com/panix/google-news-scraper/examples/google-news-brand-mention-monitor-openai"
-  },
-  {
-   "name": "google-news-articles-with-full-text",
-   "title": "Get news articles with full text for climate change",
-   "desc": "Search Google News and also extract the readable text of each article. Use it for summaries, sentiment analysis or AI pipelines.",
-   "url": "https://apify.com/panix/google-news-scraper/examples/google-news-articles-with-full-text"
   }
  ],
  "threads-scraper": [
@@ -673,6 +655,26 @@
    "title": "Posts and comments of a Reddit user",
    "desc": "The latest public posts and comments of a Reddit user, here u/spez, with subreddit, score, date and text. Add more user names or profile links to follow other accounts.",
    "url": "https://apify.com/panix/reddit-scraper/examples/reddit-user-posts-and-comments"
+  }
+ ],
+ "google-flights-scraper": [
+  {
+   "name": "google-flights-cheapest-day-to-fly",
+   "title": "Find the cheapest day to fly (price calendar)",
+   "desc": "The cheapest fare for every departure date in a two-week window, as a one-row-per-date price calendar for a 7-day round trip. Change the airports and the dates for your own trip.",
+   "url": "https://apify.com/panix/google-flights-scraper/examples/google-flights-cheapest-day-to-fly"
+  },
+  {
+   "name": "google-flights-nonstop-business-class",
+   "title": "Non-stop business class fares, cheapest first",
+   "desc": "Non-stop business class round trips for two adults from New York to London, sorted cheapest first with airline, times, duration and CO2. Change the cabin, passengers and stops for your own search.",
+   "url": "https://apify.com/panix/google-flights-scraper/examples/google-flights-nonstop-business-class"
+  },
+  {
+   "name": "google-flights-price-drop-alert",
+   "title": "Alert me when a fare drops below my price",
+   "desc": "Delivers flights only when the cheapest fare of a trip is below your alert price or lower than at the last run. Schedule it daily and you pay only on the days a deal appears.",
+   "url": "https://apify.com/panix/google-flights-scraper/examples/google-flights-price-drop-alert"
   }
  ]
 }
