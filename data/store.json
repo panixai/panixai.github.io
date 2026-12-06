@@ -86,8 +86,8 @@
     },
     "stats": {
       "totalUsers": 13,
-      "totalRuns": 330,
-      "totalUsers7Days": 4,
+      "totalRuns": 340,
+      "totalUsers7Days": 3,
       "totalUsers30Days": 8,
       "totalUsers90Days": 8,
       "actorReviewRating": 0,
@@ -192,9 +192,9 @@
       }
     },
     "stats": {
-      "totalUsers": 28,
-      "totalRuns": 1111,
-      "totalUsers7Days": 10,
+      "totalUsers": 29,
+      "totalRuns": 1133,
+      "totalUsers7Days": 7,
       "totalUsers30Days": 21,
       "totalUsers90Days": 21,
       "actorReviewRating": 0,
@@ -313,7 +313,7 @@
     },
     "stats": {
       "totalUsers": 4,
-      "totalRuns": 6232,
+      "totalRuns": 6543,
       "totalUsers7Days": 1,
       "totalUsers30Days": 2,
       "totalUsers90Days": 2,
@@ -440,11 +440,11 @@
       }
     },
     "stats": {
-      "totalUsers": 14,
-      "totalRuns": 130,
-      "totalUsers7Days": 2,
-      "totalUsers30Days": 5,
-      "totalUsers90Days": 5,
+      "totalUsers": 16,
+      "totalRuns": 142,
+      "totalUsers7Days": 1,
+      "totalUsers30Days": 4,
+      "totalUsers90Days": 4,
       "actorReviewRating": 0,
       "actorReviewCount": 0
     },
@@ -541,11 +541,11 @@
       }
     },
     "stats": {
-      "totalUsers": 5,
-      "totalRuns": 172,
+      "totalUsers": 6,
+      "totalRuns": 252,
       "totalUsers7Days": 3,
-      "totalUsers30Days": 4,
-      "totalUsers90Days": 4,
+      "totalUsers30Days": 5,
+      "totalUsers90Days": 5,
       "actorReviewRating": 0,
       "actorReviewCount": 0
     },
@@ -1016,11 +1016,11 @@
       }
     },
     "stats": {
-      "totalUsers": 1,
-      "totalRuns": 90,
+      "totalUsers": 2,
+      "totalRuns": 93,
       "totalUsers7Days": 1,
-      "totalUsers30Days": 1,
-      "totalUsers90Days": 1,
+      "totalUsers30Days": 2,
+      "totalUsers90Days": 2,
       "actorReviewRating": 0,
       "actorReviewCount": 0
     },
@@ -1277,7 +1277,7 @@
     },
     "stats": {
       "totalUsers": 4,
-      "totalRuns": 23460,
+      "totalRuns": 27230,
       "totalUsers7Days": 3,
       "totalUsers30Days": 4,
       "totalUsers90Days": 4,
@@ -1670,11 +1670,11 @@
       }
     },
     "stats": {
-      "totalUsers": 5,
-      "totalRuns": 113,
+      "totalUsers": 7,
+      "totalRuns": 148,
       "totalUsers7Days": 2,
-      "totalUsers30Days": 4,
-      "totalUsers90Days": 4,
+      "totalUsers30Days": 5,
+      "totalUsers90Days": 5,
       "actorReviewRating": 0,
       "actorReviewCount": 0
     },
@@ -2120,11 +2120,11 @@
       }
     },
     "stats": {
-      "totalUsers": 8,
-      "totalRuns": 86,
-      "totalUsers7Days": 2,
-      "totalUsers30Days": 4,
-      "totalUsers90Days": 4,
+      "totalUsers": 10,
+      "totalRuns": 91,
+      "totalUsers7Days": 3,
+      "totalUsers30Days": 5,
+      "totalUsers90Days": 5,
       "actorReviewRating": 0,
       "actorReviewCount": 0
     },
@@ -2401,8 +2401,8 @@
     },
     "stats": {
       "totalUsers": 13,
-      "totalRuns": 4100,
-      "totalUsers7Days": 5,
+      "totalRuns": 4103,
+      "totalUsers7Days": 4,
       "totalUsers30Days": 9,
       "totalUsers90Days": 9,
       "actorReviewRating": 0,
@@ -3121,7 +3121,7 @@
     },
     "stats": {
       "totalUsers": 1,
-      "totalRuns": 73,
+      "totalRuns": 149,
       "totalUsers7Days": 0,
       "totalUsers30Days": 0,
       "totalUsers90Days": 0,
@@ -3164,7 +3164,7 @@
             "eventTitle": "Actor Start",
             "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
             "isOneTimeEvent": true,
-            "eventPriceUsd": 5e-05
+            "eventPriceUsd": 0.00005
           },
           "company-profile": {
             "eventTitle": "Company record",
@@ -3286,7 +3286,7 @@
             "eventTitle": "Actor Start",
             "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
             "isOneTimeEvent": true,
-            "eventPriceUsd": 5e-05
+            "eventPriceUsd": 0.00005
           },
           "trend-report": {
             "eventTitle": "Trends report",
@@ -3629,6 +3629,135 @@
     "url": "https://apify.com/panix/vinted-scraper"
   },
   {
+    "id": "gnZSANIbPhkXlvgaR",
+    "title": "Trustpilot Reviews Scraper & Monitor API",
+    "name": "trustpilot-reviews-api",
+    "username": "panix",
+    "description": "Scrape Trustpilot reviews and TrustScore by company domain, past the 200-review limit. Filter by stars, language, date, keyword. Monitor mode returns only new reviews and sends negative-review alerts to a webhook. Call it as an HTTP or MCP API, or run batches. No login.",
+    "pictureUrl": "https://images.apifyusercontent.com/y__5rftCJoT_8sMoscHe2ea_VUpNETuBas3gdxtcn_0/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItZ25aU0FOSWJQaGtYbHZnYVItaGVJc1dicWswWS1HbG93aW5nX0FzY2VuZGluZ19TdGFyX1JhdGluZ19DaGFydC5wbmc.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "BRAND_MONITORING",
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
+      "AI_AND_ML",
+      "REVIEW_SITES",
+      "SOCIAL_MEDIA",
+      "DISCORD",
+      "TRUSTPILOT",
+      "COMPANY_DATA",
+      "PROFILES",
+      "REVIEWS",
+      "AI_TOOLS",
+      "AUTOMATION",
+      "MCP_SERVER",
+      "MULTI_TENANT_SERVER"
+    ],
+    "readmeSummary": "## Trustpilot Reviews Scraper & Monitor API\n\nA web scraping and monitoring Actor that extracts Trustpilot review content, TrustScore and star-distribution data for companies, produces company profiles and aggregated review summaries, and issues alerts for new low-rated reviews or TrustScore drops; it uses a headless browser to pass Trustpilot bot checks, iterates by star rating/language/topic to bypass Trustpilot’s per-filter limits and retrieve thousands of reviews, supports multi-language scraping, provides company search, and exposes programmatic access via HTTP/MCP endpoints and webhook alerting for integration with notification tools.\n\n## Use cases\n\n- Retrieve all reviews and review text for a company, including ratings, publication and experience dates, language, reviewer metadata, verification and reply information.  \n- Get company-level metrics: TrustScore, star distribution, total and recent review counts, categories, reply rates, similar companies and Trustpilot AI summaries.  \n- Produce an aggregated summary of fetched reviews: average rating, star counts, negative/positive share, top complaint words and phrases.  \n- Monitor mode: detect and return only reviews published since the last run, track TrustScore changes, and remember seen review IDs to avoid duplicates.  \n- Send webhook alerts for new low-rated reviews or TrustScore drops to destinations such as Slack, Discord, Zapier, Make or n8n.  \n- Search Trustpilot for companies by name or keyword and retrieve matching company brief profiles.  \n- Collect large review datasets (multi-language or language-filtered) for sentiment analysis, LLM training, retrieval-augmented generation (RAG) or other data/AI workflows.  \n- Compare TrustScores, star splits and complaint themes across multiple competitors or create scheduled reputation reports for agencies and CX teams.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.0025
+          },
+          "review": {
+            "eventTitle": "Review",
+            "eventDescription": "One Trustpilot review with rating, title, text, dates, language, reviewer name and country, verified flag and the company's reply. Reviews already seen by a monitor are free.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.00045
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0004
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0003
+              }
+            }
+          },
+          "company-profile": {
+            "eventTitle": "Company profile",
+            "eventDescription": "One company row: TrustScore, stars, review count, 1-5 star distribution, categories, claimed status, reply rate, Trustpilot's AI summary, similar companies, plus the free summary of the fetched reviews and monitor changes. Companies not on Trustpilot are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0025
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.002
+              }
+            }
+          },
+          "company-search": {
+            "eventTitle": "Company search",
+            "eventDescription": "One search term with its matching companies (up to 100), each with domain, TrustScore, review count, country and categories. Searches without results are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0025
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.002
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 14,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/panix/trustpilot-reviews-api"
+  },
+  {
     "id": "kHdqIifx93GR6H2Ra",
     "title": "Remote Jobs Scraper: 9 Boards, Worldwide & Country Filter",
     "name": "remote-jobs-scraper",
@@ -3893,16 +4022,16 @@
                 "tieredEventPriceUsd": 0.0001
               },
               "SILVER": {
-                "tieredEventPriceUsd": 9e-05
+                "tieredEventPriceUsd": 0.00009
               },
               "GOLD": {
-                "tieredEventPriceUsd": 8e-05
+                "tieredEventPriceUsd": 0.00008
               },
               "PLATINUM": {
-                "tieredEventPriceUsd": 8e-05
+                "tieredEventPriceUsd": 0.00008
               },
               "DIAMOND": {
-                "tieredEventPriceUsd": 8e-05
+                "tieredEventPriceUsd": 0.00008
               }
             }
           },
@@ -3936,7 +4065,7 @@
     },
     "stats": {
       "totalUsers": 1,
-      "totalRuns": 36,
+      "totalRuns": 38,
       "totalUsers7Days": 0,
       "totalUsers30Days": 0,
       "totalUsers90Days": 0,
@@ -3946,154 +4075,39 @@
     "url": "https://apify.com/panix/app-reviews-scraper"
   },
   {
-    "id": "gnZSANIbPhkXlvgaR",
-    "title": "Trustpilot Reviews Scraper & Monitor API",
-    "name": "trustpilot-reviews-api",
-    "username": "panix",
-    "description": "Scrape Trustpilot reviews and TrustScore by company domain, past the 200-review limit. Filter by stars, language, date, keyword. Monitor mode returns only new reviews and sends negative-review alerts to a webhook. Call it as an HTTP or MCP API, or run batches. No login.",
-    "pictureUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/vJat0kiqYbbEugciw-actor-gnZSANIbPhkXlvgaR-heIsWbqk0Y-Glowing_Ascending_Star_Rating_Chart.png",
-    "userPictureUrl": null,
-    "userFullName": null,
-    "notice": null,
-    "categories": [
-      "LEAD_GENERATION",
-      "ECOMMERCE",
-      "AUTOMATION"
-    ],
-    "readmeSummary": null,
-    "isVerified": null,
-    "currentPricingInfo": {
-      "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-12-04T17:24:06.869Z",
-      "startedAt": "2026-12-04T17:24:05.996Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
-      "pricingPerEvent": {
-        "actorChargeEvents": {
-          "apify-actor-start": {
-            "eventTitle": "Actor Start",
-            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-            "isOneTimeEvent": true,
-            "eventPriceUsd": 0.0025
-          },
-          "review": {
-            "eventTitle": "Review",
-            "eventDescription": "One Trustpilot review with rating, title, text, dates, language, reviewer name and country, verified flag and the company's reply. Reviews already seen by a monitor are free.",
-            "isPrimaryEvent": true,
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.0005
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.00045
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0004
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.0003
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.0003
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.0003
-              }
-            }
-          },
-          "company-profile": {
-            "eventTitle": "Company profile",
-            "eventDescription": "One company row: TrustScore, stars, review count, 1-5 star distribution, categories, claimed status, reply rate, Trustpilot's AI summary, similar companies, plus the free summary of the fetched reviews and monitor changes. Companies not on Trustpilot are free.",
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.003
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.0025
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0022
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.002
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.002
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.002
-              }
-            }
-          },
-          "company-search": {
-            "eventTitle": "Company search",
-            "eventDescription": "One search term with its matching companies (up to 100), each with domain, TrustScore, review count, country and categories. Searches without results are free.",
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.003
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.0025
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0022
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.002
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.002
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.002
-              }
-            }
-          }
-        }
-      }
-    },
-    "stats": {
-      "totalBuilds": 5,
-      "totalRuns": 14,
-      "totalUsers": 1,
-      "totalUsers7Days": 0,
-      "totalUsers30Days": 0,
-      "totalUsers90Days": 0,
-      "actorReviewCount": 0,
-      "actorReviewRating": 0,
-      "bookmarkCount": 0,
-      "lastRunStartedAt": "2026-12-04T18:21:55.644Z"
-    },
-    "url": "https://apify.com/panix/trustpilot-reviews-api"
-  },
-  {
     "id": "vhGeUTvdb867AVoWm",
     "title": "Glassdoor Scraper: Reviews, Jobs, Salaries & Companies",
     "name": "glassdoor-scraper",
     "username": "panix",
     "description": "Scrape Glassdoor without login: employee reviews with no 200-review cap, company ratings and CEO approval, and jobs with salary ranges and full descriptions. Monitor new reviews or new jobs with webhook alerts. Call it as an HTTP or MCP API, or run batches.",
-    "pictureUrl": null,
-    "userPictureUrl": null,
-    "userFullName": null,
-    "notice": null,
+    "pictureUrl": "https://images.apifyusercontent.com/oxxLvcE9Fd2puY8itfIo-sE60IjGAKxwfOeiWYBWLXg/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItdmhHZVVUdmRiODY3QVZvV20tS2VKYWhVb3k1OS1Db3Jwb3JhdGVfSGVhZHF1YXJ0ZXJzX0NoYXRfUmF0aW5nX0ljb24ucG5n.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
     "categories": [
-      "JOBS",
-      "LEAD_GENERATION",
-      "AUTOMATION"
+      "BRAND_MONITORING",
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
+      "AI_AND_ML",
+      "B2B_AND_COMPANY_DATA",
+      "JOB_PLATFORMS",
+      "REVIEW_SITES",
+      "SOCIAL_MEDIA",
+      "DISCORD",
+      "GLASSDOOR",
+      "COMPANY_DATA",
+      "JOB_LISTINGS",
+      "PROFILES",
+      "REVIEWS",
+      "SEARCH_RESULTS",
+      "AI_TOOLS",
+      "MCP_SERVER",
+      "MULTI_TENANT_SERVER"
     ],
-    "readmeSummary": null,
-    "isVerified": null,
+    "readmeSummary": "## Glassdoor Scraper\n\nA data-extraction Actor that harvests Glassdoor employee reviews, company profiles and job listings with salary ranges and full descriptions. It reads Glassdoor's data feed to retrieve complete review histories across countries and languages, returns per-review data (rating, text, dates, employment status, sub-ratings, employer replies and original-language text where applicable), company-level profiles and aggregates (overall rating, sub-ratings, CEO approval and summary statistics and common phrases), and job listings with salary min/median/max, currency, period and source plus company rating, remote/Easy Apply flags, skills and full job descriptions. Technical capabilities include deep paging through Glassdoor's feed for complete coverage, multilingual review capture with original text, extraction of structured salary ranges and job metadata, on-demand and scheduled monitoring that detects and flags new reviews or jobs and can emit alerts, and lightweight HTTP-based operation without a browser.\n\n## Use cases\n\n- Extract every Glassdoor review for a company for large-scale analysis or dataset building.  \n- Collect negative or low-rated employee reviews for competitor analysis or reputation monitoring.  \n- Gather jobs with salary ranges and full descriptions for city- or region-level job market research.  \n- Compare multiple employers by rating, sub-ratings and CEO approval for benchmarking.  \n- Monitor companies for newly posted low-rated reviews and trigger alerting workflows.  \n- Find companies with many open roles or unhappy staff for recruiting or sales prospecting.  \n- Populate job boards and salary tools with verified salary ranges and job metadata.  \n- Build training datasets for sentiment analysis, LLM fine-tuning or retrieval-augmented generation (RAG).",
+    "isVerified": true,
     "currentPricingInfo": {
       "pricingModel": "PAY_PER_EVENT",
-      "apifyMarginPercentage": 0.2,
-      "createdAt": "2026-12-04T20:27:06.379Z",
-      "startedAt": "2026-12-04T20:27:05.547Z",
-      "minimalMaxTotalChargeUsd": null,
-      "reasonForChange": "Launch pricing.",
       "pricingPerEvent": {
         "actorChargeEvents": {
           "apify-actor-start": {
@@ -4207,16 +4221,13 @@
       }
     },
     "stats": {
-      "totalBuilds": 6,
-      "totalRuns": 21,
       "totalUsers": 1,
+      "totalRuns": 21,
       "totalUsers7Days": 0,
       "totalUsers30Days": 0,
       "totalUsers90Days": 0,
-      "lastRunStartedAt": "2026-12-04T20:56:24.947Z",
-      "actorReviewCount": 0,
       "actorReviewRating": 0,
-      "bookmarkCount": 0
+      "actorReviewCount": 0
     },
     "url": "https://apify.com/panix/glassdoor-scraper"
   }
