@@ -245,7 +245,7 @@
     },
     "stats": {
       "totalUsers": 4,
-      "totalRuns": 30180,
+      "totalRuns": 30217,
       "totalUsers7Days": 3,
       "totalUsers30Days": 4,
       "totalUsers90Days": 4,
@@ -1204,164 +1204,6 @@
     "url": "https://apify.com/panix/amazon-arbitrage-finder"
   },
   {
-    "id": "CGSwe9HSIU5wWwES0",
-    "title": "Google Ads Transparency Center Scraper & API",
-    "name": "google-ads-transparency-scraper",
-    "username": "panix",
-    "description": "See the ads any company runs on Google Search, YouTube, Shopping, Maps and Play. Get ad text, YouTube video links, landing pages, dates, countries, EU reach and targeting. For competitor ad research, ad checks and new-ad alerts. No login.",
-    "pictureUrl": "https://images.apifyusercontent.com/1X6BkkXiYp15wlo70engplii1L4_Hja601_ttKZRt3M/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItQ0dTd2U5SFNJVTV3V3dFUzAtTjNQN1c5Q0g3MS1CbHVlX01hZ25pZmllcl9BZF9JY29uLnBuZw.webp",
-    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
-    "userFullName": "PANIX AI LAB",
-    "notice": "NONE",
-    "categories": [
-      "RESEARCH_MARKETS_AND_COMPETITORS",
-      "TRACK_COMPETITORS",
-      "B2B_AND_COMPANY_DATA",
-      "DEVELOPER_AND_TECH",
-      "ECOMMERCE",
-      "ENTERTAINMENT_AND_STREAMING",
-      "MAPS_AND_LOCAL_BUSINESSES",
-      "SEARCH_ENGINES_AND_SEO",
-      "SOCIAL_MEDIA",
-      "GOOGLE",
-      "GOOGLE_MAPS",
-      "GOOGLE_PLAY",
-      "YOUTUBE",
-      "COMPANY_DATA",
-      "CONTACT_DETAILS",
-      "PRODUCTS",
-      "PROFILES",
-      "VIDEOS",
-      "RUN"
-    ],
-    "readmeSummary": "## Google Ads Transparency Center Scraper & API\n\nScrapes Google’s public Ads Transparency Center to collect every ad an advertiser runs across Google Search, YouTube, Shopping, Maps and Play and returns structured per-ad and per-advertiser records: ad copy (headlines, descriptions, sitelinks), media links (preview images, YouTube video URLs), landing page domains, ad format and content type, first and last shown dates and days shown, regional exposure with per-country dates, EU reach and platform impression ranges, audience targeting categories, payer/advertiser attribution, ad variations and monitoring metadata. Supports searches by brand name, domain, advertiser identifier, or direct Transparency Center links; provides advertiser-level lookups and a watchlist for new-ad monitoring; uses proxy IP rotation and a non-browser scraping mechanism; produces fast, row-oriented results suitable for competitor analysis, ad copy collection, reach and targeting research, and programmatic workflows.\n\n## Use cases\n\n- Competitor ad intelligence: list every ad a competitor runs across Google platforms and see where and since when each ad ran.  \n- Identify high-performing creatives: filter or sort by long-running ads to find ads likely to be profitable.  \n- New-ad alerts and monitoring: detect and deliver only ads launched since the last check via a per-task watchlist.  \n- Advertiser discovery and lead generation: check which companies run Google Ads and obtain advertiser identifiers and ad counts.  \n- Collect ad copy and media for swipe files, AI training, or messaging research (headlines, descriptions, sitelinks, video links, images, landing pages).  \n- Research regional reach and targeting in the EU: per-country first/last dates, impression ranges by platform, and audience targeting categories.  \n- Track political/election ads with spend and impression ranges published by Google.  \n- Brand protection and verification: find who advertises for a domain (resellers, affiliates, counterfeit shops).  \n- Bulk advertiser checks: run lists of company names or websites and receive advertiser matches, counts, and no-ad confirmations.",
-    "isVerified": true,
-    "currentPricingInfo": {
-      "pricingModel": "PAY_PER_EVENT",
-      "pricingPerEvent": {
-        "actorChargeEvents": {
-          "apify-actor-start": {
-            "eventTitle": "Actor Start",
-            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-            "isOneTimeEvent": true,
-            "eventPriceUsd": 0.001
-          },
-          "ad": {
-            "eventTitle": "Ad",
-            "eventDescription": "One ad from the Google Ads Transparency Center with advertiser, format, first and last shown dates, days shown, website, preview image and links. Political ads include spend and impression ranges.",
-            "isPrimaryEvent": true,
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.0025
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.0022
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.002
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.002
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.002
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.002
-              }
-            }
-          },
-          "ad-details": {
-            "eventTitle": "Ad details",
-            "eventDescription": "Only with 'Add ad details': every country the ad ran in with dates, Google's times-shown ranges per country and platform, audience targeting, who paid, variations and landing page when listed. Charged per ad whose details were read.",
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.0006
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.0005
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0004
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.0003
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.0003
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.0003
-              }
-            }
-          },
-          "ad-content": {
-            "eventTitle": "Ad text and media",
-            "eventDescription": "Only with 'Add ad text and media': headline, description, display URL and sitelinks, Shopping product title, YouTube video link or landing page. Charged only for ads where any of these was found.",
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.0012
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.001
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0008
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.0007
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.0007
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.0007
-              }
-            }
-          },
-          "advertiser": {
-            "eventTitle": "Advertiser",
-            "eventDescription": "One advertiser row in 'Advertisers (ad check)' mode: account name, country, legal name, verification and ad count. Websites and names without ads are listed free.",
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.0025
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.002
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0018
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.0015
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.0015
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.0015
-              }
-            }
-          }
-        }
-      }
-    },
-    "stats": {
-      "totalUsers": 3,
-      "totalRuns": 68,
-      "totalUsers7Days": 2,
-      "totalUsers30Days": 2,
-      "totalUsers90Days": 2,
-      "actorReviewRating": 0,
-      "actorReviewCount": 0
-    },
-    "url": "https://apify.com/panix/google-ads-transparency-scraper"
-  },
-  {
     "id": "AYzuJzKbH29YTXkmT",
     "title": "Airbnb Scraper: Listings, Prices, Reviews & Calendar",
     "name": "airbnb-scraper",
@@ -1660,6 +1502,164 @@
       "actorReviewCount": 0
     },
     "url": "https://apify.com/panix/telegram-scraper"
+  },
+  {
+    "id": "CGSwe9HSIU5wWwES0",
+    "title": "Google Ads Transparency Center Scraper & API",
+    "name": "google-ads-transparency-scraper",
+    "username": "panix",
+    "description": "See the ads any company runs on Google Search, YouTube, Shopping, Maps and Play. Get ad text, YouTube video links, landing pages, dates, countries, EU reach and targeting. For competitor ad research, ad checks and new-ad alerts. No login.",
+    "pictureUrl": "https://images.apifyusercontent.com/1X6BkkXiYp15wlo70engplii1L4_Hja601_ttKZRt3M/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItQ0dTd2U5SFNJVTV3V3dFUzAtTjNQN1c5Q0g3MS1CbHVlX01hZ25pZmllcl9BZF9JY29uLnBuZw.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "TRACK_COMPETITORS",
+      "B2B_AND_COMPANY_DATA",
+      "DEVELOPER_AND_TECH",
+      "ECOMMERCE",
+      "ENTERTAINMENT_AND_STREAMING",
+      "MAPS_AND_LOCAL_BUSINESSES",
+      "SEARCH_ENGINES_AND_SEO",
+      "SOCIAL_MEDIA",
+      "GOOGLE",
+      "GOOGLE_MAPS",
+      "GOOGLE_PLAY",
+      "YOUTUBE",
+      "COMPANY_DATA",
+      "CONTACT_DETAILS",
+      "PRODUCTS",
+      "PROFILES",
+      "VIDEOS",
+      "RUN"
+    ],
+    "readmeSummary": "## Google Ads Transparency Center Scraper & API\n\nScrapes Google’s public Ads Transparency Center to collect every ad an advertiser runs across Google Search, YouTube, Shopping, Maps and Play and returns structured per-ad and per-advertiser records: ad copy (headlines, descriptions, sitelinks), media links (preview images, YouTube video URLs), landing page domains, ad format and content type, first and last shown dates and days shown, regional exposure with per-country dates, EU reach and platform impression ranges, audience targeting categories, payer/advertiser attribution, ad variations and monitoring metadata. Supports searches by brand name, domain, advertiser identifier, or direct Transparency Center links; provides advertiser-level lookups and a watchlist for new-ad monitoring; uses proxy IP rotation and a non-browser scraping mechanism; produces fast, row-oriented results suitable for competitor analysis, ad copy collection, reach and targeting research, and programmatic workflows.\n\n## Use cases\n\n- Competitor ad intelligence: list every ad a competitor runs across Google platforms and see where and since when each ad ran.  \n- Identify high-performing creatives: filter or sort by long-running ads to find ads likely to be profitable.  \n- New-ad alerts and monitoring: detect and deliver only ads launched since the last check via a per-task watchlist.  \n- Advertiser discovery and lead generation: check which companies run Google Ads and obtain advertiser identifiers and ad counts.  \n- Collect ad copy and media for swipe files, AI training, or messaging research (headlines, descriptions, sitelinks, video links, images, landing pages).  \n- Research regional reach and targeting in the EU: per-country first/last dates, impression ranges by platform, and audience targeting categories.  \n- Track political/election ads with spend and impression ranges published by Google.  \n- Brand protection and verification: find who advertises for a domain (resellers, affiliates, counterfeit shops).  \n- Bulk advertiser checks: run lists of company names or websites and receive advertiser matches, counts, and no-ad confirmations.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.001
+          },
+          "ad": {
+            "eventTitle": "Ad",
+            "eventDescription": "One ad from the Google Ads Transparency Center with advertiser, format, first and last shown dates, days shown, website, preview image and links. Political ads include spend and impression ranges.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0025
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.002
+              }
+            }
+          },
+          "ad-details": {
+            "eventTitle": "Ad details",
+            "eventDescription": "Only with 'Add ad details': every country the ad ran in with dates, Google's times-shown ranges per country and platform, audience targeting, who paid, variations and landing page when listed. Charged per ad whose details were read.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0004
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0003
+              }
+            }
+          },
+          "ad-content": {
+            "eventTitle": "Ad text and media",
+            "eventDescription": "Only with 'Add ad text and media': headline, description, display URL and sitelinks, Shopping product title, YouTube video link or landing page. Charged only for ads where any of these was found.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0012
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0007
+              }
+            }
+          },
+          "advertiser": {
+            "eventTitle": "Advertiser",
+            "eventDescription": "One advertiser row in 'Advertisers (ad check)' mode: account name, country, legal name, verification and ad count. Websites and names without ads are listed free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0025
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0018
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0015
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 3,
+      "totalRuns": 68,
+      "totalUsers7Days": 2,
+      "totalUsers30Days": 2,
+      "totalUsers90Days": 2,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/panix/google-ads-transparency-scraper"
   },
   {
     "id": "jaQMQ5UkyB5wNpwtT",
@@ -2179,76 +2179,6 @@
     "url": "https://apify.com/panix/google-news-scraper"
   },
   {
-    "id": "kHdqIifx93GR6H2Ra",
-    "title": "Remote Jobs Scraper: 9 Boards, Worldwide & Country Filter",
-    "name": "remote-jobs-scraper",
-    "username": "panix",
-    "description": "Remote jobs from 9 job boards in one deduplicated feed: Himalayas, We Work Remotely, Remote OK, 4 Day Week, Jobgether, Jobicy, Remotive and more. Filter by the country you live in or worldwide only, salary in USD, job type and level. Only-new-jobs alerts for job seekers, job sites and recruiters.",
-    "pictureUrl": "https://images.apifyusercontent.com/XTzoBrjAc3nx9XM9qxdw6MX_rMzFaStTwDE6pt_-wLQ/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3Ita0hkcUlpZng5M0dSNkgyUmEtVTJhMDdsV0dKcC1Db25uZWN0ZWRfSG9tZV9MYXB0b3BfSWNvbi5wbmc.webp",
-    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
-    "userFullName": "PANIX AI LAB",
-    "notice": "NONE",
-    "categories": [
-      "COLLECT_AND_DISTRIBUTE_CONTENT",
-      "RESEARCH_MARKETS_AND_COMPETITORS",
-      "BUILD_FEEDS_AND_DIRECTORIES",
-      "JOB_PLATFORMS",
-      "JOB_LISTINGS",
-      "RUN"
-    ],
-    "readmeSummary": "## Remote Jobs Scraper\n\nA remote-jobs aggregation Actor that scrapes nine job boards (Himalayas, We Work Remotely, Remote OK, 4 Day Week, Jobgether, Jobicy, Remotive, Working Nomads, Arbeitnow), deduplicates cross-postings, and applies country/region eligibility filtering to return one standardized row per remote job. It reads public board APIs/feeds, merges duplicate postings preferring the richest data, extracts job metadata (title, company, logo, company website, category, tags/skills, job type, seniority) and the full plain-text description, parses location/eligibility rules into worldwide/region/country applicability and an applicant-specific open-to-applicant flag, captures posted/expiry timestamps and board/apply links, and normalizes posted salary amounts into yearly USD using daily European Central Bank exchange rates while preserving the original salary and period. The Actor processes each board independently (so a single-board failure does not stop the run), supports scheduling with run-level deduplication to return only newly discovered jobs, and balances results across sources when limits are reached.\n\n## Use cases\n\n- Job seekers filtering remote listings to show only positions they can apply for from their country or region.  \n- Job alert and newsletter builders that collect deduplicated, filtered remote jobs for daily or frequent updates.  \n- Remote job boards and niche sites needing a steady, deduplicated feed of remote roles by skill or region.  \n- Recruiters and sales teams sourcing companies hiring remotely, with company info and salary ranges.  \n- Automation and AI agents that require clean, predictable remote-job records for further processing.  \n- Researchers tracking remote salaries, skills in demand, and geographic distribution of remote roles.",
-    "isVerified": true,
-    "currentPricingInfo": {
-      "pricingModel": "PAY_PER_EVENT",
-      "pricingPerEvent": {
-        "actorChargeEvents": {
-          "apify-actor-start": {
-            "eventTitle": "Actor Start",
-            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-            "isOneTimeEvent": true,
-            "eventPriceUsd": 0.001
-          },
-          "job": {
-            "eventTitle": "Job",
-            "eventDescription": "One remote job delivered: title, company, who can apply (worldwide, regions, countries), salary with yearly USD, type, level, tags, description and apply link. Jobs left out by filters, duplicates across boards, jobs seen in earlier runs (only-new mode) and boards that can't be reached are free.",
-            "isPrimaryEvent": true,
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.0015
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.0012
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.001
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.0008
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.0008
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.0008
-              }
-            }
-          }
-        }
-      }
-    },
-    "stats": {
-      "totalUsers": 2,
-      "totalRuns": 43,
-      "totalUsers7Days": 1,
-      "totalUsers30Days": 1,
-      "totalUsers90Days": 1,
-      "actorReviewRating": 0,
-      "actorReviewCount": 0
-    },
-    "url": "https://apify.com/panix/remote-jobs-scraper"
-  },
-  {
     "id": "ZOMQaWJ2ZCF330QXT",
     "title": "Fiverr Scraper: Gigs, Sellers, Prices & Reviews",
     "name": "fiverr-scraper",
@@ -2399,6 +2329,76 @@
     "url": "https://apify.com/panix/fiverr-scraper"
   },
   {
+    "id": "kHdqIifx93GR6H2Ra",
+    "title": "Remote Jobs Scraper: 9 Boards, Worldwide & Country Filter",
+    "name": "remote-jobs-scraper",
+    "username": "panix",
+    "description": "Remote jobs from 9 job boards in one deduplicated feed: Himalayas, We Work Remotely, Remote OK, 4 Day Week, Jobgether, Jobicy, Remotive and more. Filter by the country you live in or worldwide only, salary in USD, job type and level. Only-new-jobs alerts for job seekers, job sites and recruiters.",
+    "pictureUrl": "https://images.apifyusercontent.com/XTzoBrjAc3nx9XM9qxdw6MX_rMzFaStTwDE6pt_-wLQ/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3Ita0hkcUlpZng5M0dSNkgyUmEtVTJhMDdsV0dKcC1Db25uZWN0ZWRfSG9tZV9MYXB0b3BfSWNvbi5wbmc.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "COLLECT_AND_DISTRIBUTE_CONTENT",
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "BUILD_FEEDS_AND_DIRECTORIES",
+      "JOB_PLATFORMS",
+      "JOB_LISTINGS",
+      "RUN"
+    ],
+    "readmeSummary": "## Remote Jobs Scraper\n\nA remote-jobs aggregation Actor that scrapes nine job boards (Himalayas, We Work Remotely, Remote OK, 4 Day Week, Jobgether, Jobicy, Remotive, Working Nomads, Arbeitnow), deduplicates cross-postings, and applies country/region eligibility filtering to return one standardized row per remote job. It reads public board APIs/feeds, merges duplicate postings preferring the richest data, extracts job metadata (title, company, logo, company website, category, tags/skills, job type, seniority) and the full plain-text description, parses location/eligibility rules into worldwide/region/country applicability and an applicant-specific open-to-applicant flag, captures posted/expiry timestamps and board/apply links, and normalizes posted salary amounts into yearly USD using daily European Central Bank exchange rates while preserving the original salary and period. The Actor processes each board independently (so a single-board failure does not stop the run), supports scheduling with run-level deduplication to return only newly discovered jobs, and balances results across sources when limits are reached.\n\n## Use cases\n\n- Job seekers filtering remote listings to show only positions they can apply for from their country or region.  \n- Job alert and newsletter builders that collect deduplicated, filtered remote jobs for daily or frequent updates.  \n- Remote job boards and niche sites needing a steady, deduplicated feed of remote roles by skill or region.  \n- Recruiters and sales teams sourcing companies hiring remotely, with company info and salary ranges.  \n- Automation and AI agents that require clean, predictable remote-job records for further processing.  \n- Researchers tracking remote salaries, skills in demand, and geographic distribution of remote roles.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.001
+          },
+          "job": {
+            "eventTitle": "Job",
+            "eventDescription": "One remote job delivered: title, company, who can apply (worldwide, regions, countries), salary with yearly USD, type, level, tags, description and apply link. Jobs left out by filters, duplicates across boards, jobs seen in earlier runs (only-new mode) and boards that can't be reached are free.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0012
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0008
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 43,
+      "totalUsers7Days": 1,
+      "totalUsers30Days": 1,
+      "totalUsers90Days": 1,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/panix/remote-jobs-scraper"
+  },
+  {
     "id": "02ydXgJtjtKjBab1o",
     "title": "ESPN Scraper: Scores, Standings, Injuries, Odds & Stats",
     "name": "espn-sports-scraper",
@@ -2493,6 +2493,81 @@
       "actorReviewCount": 0
     },
     "url": "https://apify.com/panix/espn-sports-scraper"
+  },
+  {
+    "id": "jjveUOgLc6d0OOUpz",
+    "title": "YouTube Comments Scraper: Replies, Shorts & Channels",
+    "name": "youtube-comments-scraper",
+    "username": "panix",
+    "description": "Scrape YouTube comments and replies from videos, Shorts, channels, playlists or searches: likes, pinned and creator-heart flags, authors, video title. Keyword, likes and date filters, only-new monitoring. No API key. For brand monitoring, sentiment analysis and research.",
+    "pictureUrl": "https://images.apifyusercontent.com/lL751k-vV3qrm1U1O3TjrfJQfimoe7RA7cRssMSLO6Q/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3Itamp2ZVVPZ0xjNmQwT09VcHotUXdiRFJPeVBNSS1IZWFydF9fQ2hhdF9fYW5kX1Bpbl9JY29uLnBuZw.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "BRAND_MONITORING",
+      "ANALYZE_SENTIMENT",
+      "TRACK_ONLINE_CONVERSATIONS_AND_ENGAGEMENT",
+      "SOCIAL_MEDIA",
+      "YOUTUBE",
+      "COMMENTS",
+      "PROFILES",
+      "VIDEOS",
+      "AI_TOOLS",
+      "MCP_SERVER",
+      "RUN"
+    ],
+    "readmeSummary": "## YouTube Comments Scraper\n\nA YouTube comment and reply extraction Actor that scrapes comments from videos, Shorts, live-stream replays, whole channels, playlists and search results and returns structured comment rows for analysis. It reads YouTube like a logged-out visitor over HTTP (no YouTube account or Google API key required), iterates comments in Top or Newest order (paging through many pages to capture large comment volumes), optionally includes replies inline beneath their parent comments, and provides per-comment metadata such as comment text, author and author channel, like and reply counts, pinned/creator-heart flags, edited and timestamp information, a direct comment link, plus video context (title, channel, views and exact comment count). The Actor supports content filters (keyword inclusion, minimum likes, date cut-offs), monitoring that remembers previously delivered comment IDs and returns only new comments on subsequent runs, and outputs one logical row per comment or reply suitable for sentiment analysis, training data, research or reporting.\n\n## Use cases\n\n- Brand and social media monitoring: daily or scheduled tracking of viewer feedback under product or launch videos.  \n- Market and product research: extracting feature requests, complaints and mentions (e.g., battery, price) from review video comments.  \n- Sentiment analysis and AI/LLM training: collecting comment text with likes and thread context for classification, RAG input or model training.  \n- Creator and agency analytics: exporting a channel’s comments to find top questions, pinned or hearted comments, and repeat commenters.  \n- Influencer marketing vetting: assessing audience reaction under sponsored or review videos.  \n- Academic and media research: gathering public discussion around news, politics, music or games with dates and engagement metrics.  \n- Moderation and trust & safety workflows: scheduled pulls of new comments for spam/abuse detection and moderation.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.001
+          },
+          "comment": {
+            "eventTitle": "Comment",
+            "eventDescription": "One YouTube comment or reply with text, author, likes, reply count, pinned and creator-heart flags, date and the video's title, channel and comment count. Comments left out by filters, duplicates, comments delivered in earlier only-new runs and error rows for videos with comments turned off are free.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0006
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0006
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 2,
+      "totalRuns": 63,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/panix/youtube-comments-scraper"
   },
   {
     "id": "M3lpc4o1O12qpfH3F",
@@ -2620,81 +2695,6 @@
       "actorReviewCount": 0
     },
     "url": "https://apify.com/panix/walmart-scraper"
-  },
-  {
-    "id": "jjveUOgLc6d0OOUpz",
-    "title": "YouTube Comments Scraper: Replies, Shorts & Channels",
-    "name": "youtube-comments-scraper",
-    "username": "panix",
-    "description": "Scrape YouTube comments and replies from videos, Shorts, channels, playlists or searches: likes, pinned and creator-heart flags, authors, video title. Keyword, likes and date filters, only-new monitoring. No API key. For brand monitoring, sentiment analysis and research.",
-    "pictureUrl": "https://images.apifyusercontent.com/lL751k-vV3qrm1U1O3TjrfJQfimoe7RA7cRssMSLO6Q/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3Itamp2ZVVPZ0xjNmQwT09VcHotUXdiRFJPeVBNSS1IZWFydF9fQ2hhdF9fYW5kX1Bpbl9JY29uLnBuZw.webp",
-    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
-    "userFullName": "PANIX AI LAB",
-    "notice": "NONE",
-    "categories": [
-      "BRAND_MONITORING",
-      "ANALYZE_SENTIMENT",
-      "TRACK_ONLINE_CONVERSATIONS_AND_ENGAGEMENT",
-      "SOCIAL_MEDIA",
-      "YOUTUBE",
-      "COMMENTS",
-      "PROFILES",
-      "VIDEOS",
-      "AI_TOOLS",
-      "MCP_SERVER",
-      "RUN"
-    ],
-    "readmeSummary": "## YouTube Comments Scraper\n\nA YouTube comment and reply extraction Actor that scrapes comments from videos, Shorts, live-stream replays, whole channels, playlists and search results and returns structured comment rows for analysis. It reads YouTube like a logged-out visitor over HTTP (no YouTube account or Google API key required), iterates comments in Top or Newest order (paging through many pages to capture large comment volumes), optionally includes replies inline beneath their parent comments, and provides per-comment metadata such as comment text, author and author channel, like and reply counts, pinned/creator-heart flags, edited and timestamp information, a direct comment link, plus video context (title, channel, views and exact comment count). The Actor supports content filters (keyword inclusion, minimum likes, date cut-offs), monitoring that remembers previously delivered comment IDs and returns only new comments on subsequent runs, and outputs one logical row per comment or reply suitable for sentiment analysis, training data, research or reporting.\n\n## Use cases\n\n- Brand and social media monitoring: daily or scheduled tracking of viewer feedback under product or launch videos.  \n- Market and product research: extracting feature requests, complaints and mentions (e.g., battery, price) from review video comments.  \n- Sentiment analysis and AI/LLM training: collecting comment text with likes and thread context for classification, RAG input or model training.  \n- Creator and agency analytics: exporting a channel’s comments to find top questions, pinned or hearted comments, and repeat commenters.  \n- Influencer marketing vetting: assessing audience reaction under sponsored or review videos.  \n- Academic and media research: gathering public discussion around news, politics, music or games with dates and engagement metrics.  \n- Moderation and trust & safety workflows: scheduled pulls of new comments for spam/abuse detection and moderation.",
-    "isVerified": true,
-    "currentPricingInfo": {
-      "pricingModel": "PAY_PER_EVENT",
-      "pricingPerEvent": {
-        "actorChargeEvents": {
-          "apify-actor-start": {
-            "eventTitle": "Actor Start",
-            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-            "isOneTimeEvent": true,
-            "eventPriceUsd": 0.001
-          },
-          "comment": {
-            "eventTitle": "Comment",
-            "eventDescription": "One YouTube comment or reply with text, author, likes, reply count, pinned and creator-heart flags, date and the video's title, channel and comment count. Comments left out by filters, duplicates, comments delivered in earlier only-new runs and error rows for videos with comments turned off are free.",
-            "isPrimaryEvent": true,
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.001
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.0008
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0007
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.0006
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.0006
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.0006
-              }
-            }
-          }
-        }
-      }
-    },
-    "stats": {
-      "totalUsers": 2,
-      "totalRuns": 63,
-      "totalUsers7Days": 0,
-      "totalUsers30Days": 0,
-      "totalUsers90Days": 0,
-      "actorReviewRating": 0,
-      "actorReviewCount": 0
-    },
-    "url": "https://apify.com/panix/youtube-comments-scraper"
   },
   {
     "id": "t4YRvLWnJ8eS24wlH",
@@ -3044,6 +3044,135 @@
     "url": "https://apify.com/panix/vinted-scraper"
   },
   {
+    "id": "gnZSANIbPhkXlvgaR",
+    "title": "Trustpilot Reviews Scraper & Monitor API",
+    "name": "trustpilot-reviews-api",
+    "username": "panix",
+    "description": "Scrape Trustpilot reviews and TrustScore by company domain, past the 200-review limit. Filter by stars, language, date, keyword. Monitor mode returns only new reviews and sends negative-review alerts to a webhook. Call it as an HTTP or MCP API, or run batches. No login.",
+    "pictureUrl": "https://images.apifyusercontent.com/y__5rftCJoT_8sMoscHe2ea_VUpNETuBas3gdxtcn_0/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItZ25aU0FOSWJQaGtYbHZnYVItaGVJc1dicWswWS1HbG93aW5nX0FzY2VuZGluZ19TdGFyX1JhdGluZ19DaGFydC5wbmc.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "BRAND_MONITORING",
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
+      "AI_AND_ML",
+      "REVIEW_SITES",
+      "SOCIAL_MEDIA",
+      "DISCORD",
+      "TRUSTPILOT",
+      "COMPANY_DATA",
+      "PROFILES",
+      "REVIEWS",
+      "AI_TOOLS",
+      "AUTOMATION",
+      "MCP_SERVER",
+      "MULTI_TENANT_SERVER"
+    ],
+    "readmeSummary": "## Trustpilot Reviews Scraper & Monitor API\n\nA web scraping and monitoring Actor that extracts Trustpilot review content, TrustScore and star-distribution data for companies, produces company profiles and aggregated review summaries, and issues alerts for new low-rated reviews or TrustScore drops; it uses a headless browser to pass Trustpilot bot checks, iterates by star rating/language/topic to bypass Trustpilot’s per-filter limits and retrieve thousands of reviews, supports multi-language scraping, provides company search, and exposes programmatic access via HTTP/MCP endpoints and webhook alerting for integration with notification tools.\n\n## Use cases\n\n- Retrieve all reviews and review text for a company, including ratings, publication and experience dates, language, reviewer metadata, verification and reply information.  \n- Get company-level metrics: TrustScore, star distribution, total and recent review counts, categories, reply rates, similar companies and Trustpilot AI summaries.  \n- Produce an aggregated summary of fetched reviews: average rating, star counts, negative/positive share, top complaint words and phrases.  \n- Monitor mode: detect and return only reviews published since the last run, track TrustScore changes, and remember seen review IDs to avoid duplicates.  \n- Send webhook alerts for new low-rated reviews or TrustScore drops to destinations such as Slack, Discord, Zapier, Make or n8n.  \n- Search Trustpilot for companies by name or keyword and retrieve matching company brief profiles.  \n- Collect large review datasets (multi-language or language-filtered) for sentiment analysis, LLM training, retrieval-augmented generation (RAG) or other data/AI workflows.  \n- Compare TrustScores, star splits and complaint themes across multiple competitors or create scheduled reputation reports for agencies and CX teams.",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.0025
+          },
+          "review": {
+            "eventTitle": "Review",
+            "eventDescription": "One Trustpilot review with rating, title, text, dates, language, reviewer name and country, verified flag and the company's reply. Reviews already seen by a monitor are free.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0005
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.00045
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0004
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0003
+              }
+            }
+          },
+          "company-profile": {
+            "eventTitle": "Company profile",
+            "eventDescription": "One company row: TrustScore, stars, review count, 1-5 star distribution, categories, claimed status, reply rate, Trustpilot's AI summary, similar companies, plus the free summary of the fetched reviews and monitor changes. Companies not on Trustpilot are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0025
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.002
+              }
+            }
+          },
+          "company-search": {
+            "eventTitle": "Company search",
+            "eventDescription": "One search term with its matching companies (up to 100), each with domain, TrustScore, review count, country and categories. Searches without results are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0025
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.002
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 14,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/panix/trustpilot-reviews-api"
+  },
+  {
     "id": "vhGeUTvdb867AVoWm",
     "title": "Glassdoor Scraper: Reviews, Jobs, Salaries & Companies",
     "name": "glassdoor-scraper",
@@ -3199,482 +3328,6 @@
       "actorReviewCount": 0
     },
     "url": "https://apify.com/panix/glassdoor-scraper"
-  },
-  {
-    "id": "gnZSANIbPhkXlvgaR",
-    "title": "Trustpilot Reviews Scraper & Monitor API",
-    "name": "trustpilot-reviews-api",
-    "username": "panix",
-    "description": "Scrape Trustpilot reviews and TrustScore by company domain, past the 200-review limit. Filter by stars, language, date, keyword. Monitor mode returns only new reviews and sends negative-review alerts to a webhook. Call it as an HTTP or MCP API, or run batches. No login.",
-    "pictureUrl": "https://images.apifyusercontent.com/y__5rftCJoT_8sMoscHe2ea_VUpNETuBas3gdxtcn_0/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItZ25aU0FOSWJQaGtYbHZnYVItaGVJc1dicWswWS1HbG93aW5nX0FzY2VuZGluZ19TdGFyX1JhdGluZ19DaGFydC5wbmc.webp",
-    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
-    "userFullName": "PANIX AI LAB",
-    "notice": "NONE",
-    "categories": [
-      "BRAND_MONITORING",
-      "RESEARCH_MARKETS_AND_COMPETITORS",
-      "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
-      "AI_AND_ML",
-      "REVIEW_SITES",
-      "SOCIAL_MEDIA",
-      "DISCORD",
-      "TRUSTPILOT",
-      "COMPANY_DATA",
-      "PROFILES",
-      "REVIEWS",
-      "AI_TOOLS",
-      "AUTOMATION",
-      "MCP_SERVER",
-      "MULTI_TENANT_SERVER"
-    ],
-    "readmeSummary": "## Trustpilot Reviews Scraper & Monitor API\n\nA web scraping and monitoring Actor that extracts Trustpilot review content, TrustScore and star-distribution data for companies, produces company profiles and aggregated review summaries, and issues alerts for new low-rated reviews or TrustScore drops; it uses a headless browser to pass Trustpilot bot checks, iterates by star rating/language/topic to bypass Trustpilot’s per-filter limits and retrieve thousands of reviews, supports multi-language scraping, provides company search, and exposes programmatic access via HTTP/MCP endpoints and webhook alerting for integration with notification tools.\n\n## Use cases\n\n- Retrieve all reviews and review text for a company, including ratings, publication and experience dates, language, reviewer metadata, verification and reply information.  \n- Get company-level metrics: TrustScore, star distribution, total and recent review counts, categories, reply rates, similar companies and Trustpilot AI summaries.  \n- Produce an aggregated summary of fetched reviews: average rating, star counts, negative/positive share, top complaint words and phrases.  \n- Monitor mode: detect and return only reviews published since the last run, track TrustScore changes, and remember seen review IDs to avoid duplicates.  \n- Send webhook alerts for new low-rated reviews or TrustScore drops to destinations such as Slack, Discord, Zapier, Make or n8n.  \n- Search Trustpilot for companies by name or keyword and retrieve matching company brief profiles.  \n- Collect large review datasets (multi-language or language-filtered) for sentiment analysis, LLM training, retrieval-augmented generation (RAG) or other data/AI workflows.  \n- Compare TrustScores, star splits and complaint themes across multiple competitors or create scheduled reputation reports for agencies and CX teams.",
-    "isVerified": true,
-    "currentPricingInfo": {
-      "pricingModel": "PAY_PER_EVENT",
-      "pricingPerEvent": {
-        "actorChargeEvents": {
-          "apify-actor-start": {
-            "eventTitle": "Actor Start",
-            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-            "isOneTimeEvent": true,
-            "eventPriceUsd": 0.0025
-          },
-          "review": {
-            "eventTitle": "Review",
-            "eventDescription": "One Trustpilot review with rating, title, text, dates, language, reviewer name and country, verified flag and the company's reply. Reviews already seen by a monitor are free.",
-            "isPrimaryEvent": true,
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.0005
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.00045
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0004
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.0003
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.0003
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.0003
-              }
-            }
-          },
-          "company-profile": {
-            "eventTitle": "Company profile",
-            "eventDescription": "One company row: TrustScore, stars, review count, 1-5 star distribution, categories, claimed status, reply rate, Trustpilot's AI summary, similar companies, plus the free summary of the fetched reviews and monitor changes. Companies not on Trustpilot are free.",
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.003
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.0025
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0022
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.002
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.002
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.002
-              }
-            }
-          },
-          "company-search": {
-            "eventTitle": "Company search",
-            "eventDescription": "One search term with its matching companies (up to 100), each with domain, TrustScore, review count, country and categories. Searches without results are free.",
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.003
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.0025
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0022
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.002
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.002
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.002
-              }
-            }
-          }
-        }
-      }
-    },
-    "stats": {
-      "totalUsers": 1,
-      "totalRuns": 14,
-      "totalUsers7Days": 0,
-      "totalUsers30Days": 0,
-      "totalUsers90Days": 0,
-      "actorReviewRating": 0,
-      "actorReviewCount": 0
-    },
-    "url": "https://apify.com/panix/trustpilot-reviews-api"
-  },
-  {
-    "id": "0njl11siBZQ9ReIhT",
-    "title": "Etsy Scraper: Listings, Prices, Sales, Ads, Shops",
-    "name": "etsy-scraper",
-    "username": "panix",
-    "description": "Scrape Etsy without login: search, category, shop and listing pages with prices, sale prices, ratings, Etsy Ads flags, shop sales, favorites and 24-hour demand. Many pages per search, full listing details and shop profiles. Monitor price drops and new listings on a schedule, or call it as an API.",
-    "pictureUrl": "https://images.apifyusercontent.com/FWT9mTqeGeNRwC20npRF81CK-bxjAwqR_7DhHH6fkF0/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItMG5qbDExc2lCWlE5UmVJaFQtclI2MEpkNGJ0Vi1FdHN5X1NhbGVzX2FuZF9BZHNfSWNvbi5wbmc.webp",
-    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
-    "userFullName": "PANIX AI LAB",
-    "notice": "NONE",
-    "categories": [
-      "RESEARCH_MARKETS_AND_COMPETITORS",
-      "TRACK_PRODUCTS_AND_PRICES",
-      "ECOMMERCE",
-      "ETSY",
-      "COMPANY_DATA",
-      "PRODUCTS",
-      "PROFILES",
-      "REVIEWS",
-      "SEARCH_RESULTS",
-      "MULTI_TENANT_SERVER"
-    ],
-    "readmeSummary": "## Etsy Scraper: Listings, Prices, Sales, Ads and Shops (No Login)\n\nA web scraper for Etsy that opens real storefront and search pages in a browser session and extracts structured marketplace data for listings, shops and categories: search results pagination, listing titles, prices, sale price and discount, badges and paid-ad detection, ratings and review counts, free-shipping flags, photos and links, shop names and aggregated shop sales and profile info, full listing details (descriptions, all photos, category path, stock, favorites, listing date, recent reviews and review topics, shipping cost and origin, and how many people bought the item in the last 24 hours). The Actor paginates across many result pages, applies filters (price range, free-shipping, on-sale, exclude ads, country/proxy for local markets and currency), uses residential proxies, and supports a monitor mode that tracks and reports changes (new listings, price drops/increases, sale started/ended) so runs can return only changed items. Outputs are row-oriented listing and shop records summarizing prices, sales indicators, ranking/position in results, listing metadata, and optional expanded shop and listing detail records; the Actor also provides a live request interface and an MCP toolset for integration with automation and AI agents.\n\n## Use cases\n\n- Etsy sellers benchmarking competitor pricing, ad placements and top-performing listings.  \n- Product researchers and dropshippers identifying fast-moving items and recent purchases.  \n- Print-on-demand and digital product creators sizing keyword demand and market gaps.  \n- Agencies and analysts scheduling recurring price, sales and ranking tracking for keywords or shops.  \n- Monitoring price changes, new listings or sales events on a schedule (alerts for price drops, new items, sale start/end).  \n- Extracting full listing details and shop profiles for competitor analysis and inventory/stock research.  \n- Feeding Etsy marketplace data into automation and AI agent workflows (MCP/tool integrations).",
-    "isVerified": true,
-    "currentPricingInfo": {
-      "pricingModel": "PAY_PER_EVENT",
-      "pricingPerEvent": {
-        "actorChargeEvents": {
-          "apify-actor-start": {
-            "eventTitle": "Actor Start",
-            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-            "isOneTimeEvent": true,
-            "eventPriceUsd": 0.005
-          },
-          "listing": {
-            "eventTitle": "Listing",
-            "eventDescription": "One Etsy listing from a search, category, market or shop page: title, price, sale price, rating, reviews, free shipping, Etsy Ad flag, badges, shop, photo and link. Listings removed by your filters or already seen are free.",
-            "isPrimaryEvent": true,
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.003
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.0025
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0022
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.0019
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.0019
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.0019
-              }
-            }
-          },
-          "listing-details": {
-            "eventTitle": "Listing details",
-            "eventDescription": "Full details of one listing (only when Add full listing details is on, or for a listing link or ID): description, all photos, category, stock, favorites, listing date, people who bought it in the last 24 hours, shipping cost and origin, recent reviews. Listings that fail to open are free.",
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.008
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.006
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0054
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.0048
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.0048
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.0048
-              }
-            }
-          },
-          "shop-profile": {
-            "eventTitle": "Shop profile",
-            "eventDescription": "One shop profile, once per shop (only when Add shop profile data is on): total sales, rating, review count, location, admirers and the year it joined Etsy. Shops that fail to open are free.",
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.008
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.006
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0054
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.0048
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.0048
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.0048
-              }
-            }
-          }
-        }
-      }
-    },
-    "stats": {
-      "totalUsers": 1,
-      "totalRuns": 41,
-      "totalUsers7Days": 0,
-      "totalUsers30Days": 0,
-      "totalUsers90Days": 0,
-      "actorReviewRating": 0,
-      "actorReviewCount": 0
-    },
-    "url": "https://apify.com/panix/etsy-scraper"
-  },
-  {
-    "id": "DQEfadc21TOD6WVEL",
-    "title": "Company Registry & KYB API: Official Company Data",
-    "name": "company-registry-api",
-    "username": "panix",
-    "description": "Check that a company is real, active and matches the name and address you were given, using official registries: UK Companies House, France, Norway, Czechia, Finland, Singapore, Poland and the global LEI index. Officers, LEI, parent company. No keys. Call it over HTTP or run it as a batch.",
-    "pictureUrl": "https://images.apifyusercontent.com/O5yKa5cjO1D4QqTS6VjChv-w6SDsijvzvC_vwfJ7rvE/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItRFFFZmFkYzIxVE9ENldWRUwtUGI0TzBmcXk2Zy1LWUJfQ29tcGFueV9SZWdpc3RyeV9JY29uLnBuZw.webp",
-    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
-    "userFullName": "PANIX AI LAB",
-    "notice": "NONE",
-    "categories": [
-      "RESEARCH_MARKETS_AND_COMPETITORS",
-      "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
-      "ENRICH_COMPANY_PROFILES",
-      "AI_AND_ML",
-      "B2B_AND_COMPANY_DATA",
-      "GOVERNMENT_AND_PUBLIC_DATA",
-      "COMPANY_DATA",
-      "CONTACT_DETAILS",
-      "PROFILES",
-      "SEARCH_RESULTS",
-      "MCP_SERVER",
-      "MULTI_TENANT_SERVER"
-    ],
-    "readmeSummary": "## Company Registry & KYB API\n\nA company verification and KYB (know-your-business) Actor that queries official national company registers and the global LEI index to produce unified, normalized company profiles and verification results. It performs live lookups in multiple government registers and the GLEIF LEI index, returns a verification verdict with automated checks and risk flags (existence, name match and similarity score, active/inactive/insolvency status, address match, incorporation date and age), provides ranked name-search candidates, and yields a standardized full company record containing legal name, registration identifier, legal form, status, incorporation date, address, industry classification, officer listings where published, corporate group information from LEI (direct and ultimate parent) and other registry metadata. Name matching ignores legal suffixes, accents and word order; records are normalized to a single schema across supported countries for consistent downstream processing.\n\n## Use cases\n\n- KYB for compliance and onboarding teams verifying new customers, suppliers or partners  \n- Company checks for fintechs, marketplaces and payment platforms before merchant activation  \n- Data cleansing and enrichment for sales operations and CRM (normalize names and registration numbers, detect dissolved or insolvent accounts)  \n- Supplier due diligence and credit/procurement analysis to confirm trading status and ownership structure  \n- Fast automated verification inside AI agents and automation workflows that need a rapid \"is this company real?\" or company profiling response",
-    "isVerified": true,
-    "currentPricingInfo": {
-      "pricingModel": "PAY_PER_EVENT",
-      "pricingPerEvent": {
-        "actorChargeEvents": {
-          "apify-actor-start": {
-            "eventTitle": "Actor Start",
-            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-            "isOneTimeEvent": true,
-            "eventPriceUsd": 0.00005
-          },
-          "company-profile": {
-            "eventTitle": "Company record",
-            "eventDescription": "One full company record by registration number: status, legal form, address, industry codes, officers (UK, France, Norway, Czechia), LEI and parent companies. A number the registry does not know is free.",
-            "isPrimaryEvent": true,
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.007
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.006
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0054
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.0048
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.0048
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.0048
-              }
-            }
-          },
-          "company-search": {
-            "eventTitle": "Name search",
-            "eventDescription": "One search by company name, billed once however many candidates it returns (up to 25). Searches with no result are free.",
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.0025
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.002
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0018
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.0015
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.0015
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.0015
-              }
-            }
-          },
-          "kyb-check": {
-            "eventTitle": "KYB check",
-            "eventDescription": "One verification: finds the company in the official registry, compares name and address, checks status and insolvency, and returns a verified / review verdict with the full record. A company that cannot be found (not_found) is free.",
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.018
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.015
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0135
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.012
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.012
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.012
-              }
-            }
-          }
-        }
-      }
-    },
-    "stats": {
-      "totalUsers": 1,
-      "totalRuns": 11,
-      "totalUsers7Days": 0,
-      "totalUsers30Days": 0,
-      "totalUsers90Days": 0,
-      "actorReviewRating": 0,
-      "actorReviewCount": 0
-    },
-    "url": "https://apify.com/panix/company-registry-api"
-  },
-  {
-    "id": "35FzDHIAOgoEz0PlD",
-    "title": "Wellfound Jobs Scraper: Startup Jobs, Salary & Equity",
-    "name": "wellfound-scraper",
-    "username": "panix",
-    "description": "Scrape startup jobs from Wellfound without login: by role, location or whole company job list. Parsed salary and equity, remote, company stage and size, full descriptions. Free filters, monitor for new jobs only, webhook. For recruiters, lead gen and job market research.",
-    "pictureUrl": "https://images.apifyusercontent.com/YCU3Z6IxIxdzZfdnOHZXXQd5dv1yGZ-FifnwUFoQmm4/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItMzVGekRISUFPZ29FejBQbEQtOFhMTlhGU1VRTy1HZW1pbmlfR2VuZXJhdGVkX0ltYWdlXzdndG0weDdndG0weDdndG0uanBn.webp",
-    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
-    "userFullName": "PANIX AI LAB",
-    "notice": "NONE",
-    "categories": [
-      "GENERATE_LEADS",
-      "RESEARCH_MARKETS_AND_COMPETITORS",
-      "B2B_AND_COMPANY_DATA",
-      "JOB_PLATFORMS",
-      "COMPANY_DATA",
-      "JOB_LISTINGS",
-      "PROFILES",
-      "RUN"
-    ],
-    "readmeSummary": "## Wellfound Jobs Scraper\n\nA web scraper for Wellfound (AngelList Talent) that extracts startup job listings into structured, searchable rows: one row per job with job identifiers and links, parsed salary (numeric min/max, currency, period) and parsed equity (percent min/max), job title and role classification, locations and remote type, experience range, job type and posting timestamps, company metadata (name, size, stage, badges, website, tagline, logo), and optionally full description in text and HTML plus benefits and industry. The Actor reads public Wellfound pages without authentication, can crawl role pages, location pages and complete company job lists, normalizes role/location names, applies filters (remote, recency, salary thresholds, experience, job type, company stage, keywords), performs deduplication, supports monitor mode to return only new jobs between runs, and uses proxy configuration to reduce blocking.\n\n## Use cases\n\n- Recruiters and sourcers tracking which startups hire for specific roles and at what pay  \n- Sales and lead generation teams using fresh hiring events as buying signals  \n- Job market analysts comparing salary and equity by role, city and company stage  \n- Job seekers building spreadsheets of remote or high-paying startup jobs and getting daily alerts  \n- Investors monitoring hiring activity at companies by stage or badge  \n- Find remote software engineer jobs that disclose a salary, with parsed pay and equity data  \n- Retrieve every open job at a specific startup or company (complete company job lists)  \n- Produce feeds of only newly posted jobs on each run (monitoring for new data scientist, product, or other roles)  \n- Build salary tables for a given role and city using numeric salary ranges and filters  \n- Track competitor hiring over time by reading full job descriptions and comparing listings week to week  \n- Discover early-stage startups hiring senior engineers using title keyword filters and company-stage filters",
-    "isVerified": true,
-    "currentPricingInfo": {
-      "pricingModel": "PAY_PER_EVENT",
-      "pricingPerEvent": {
-        "actorChargeEvents": {
-          "apify-actor-start": {
-            "eventTitle": "Actor Start",
-            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-            "isOneTimeEvent": true,
-            "eventPriceUsd": 0.001
-          },
-          "job": {
-            "eventTitle": "Job",
-            "eventDescription": "One Wellfound job from a role, location or company list: title, company, parsed salary and equity, locations, remote, experience, description snippet, company size, stage and badges. Filtered, duplicate, already-seen (monitor) and missing jobs are free.",
-            "isPrimaryEvent": true,
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.001
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.0008
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.00072
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.00065
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.00065
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.00065
-              }
-            }
-          },
-          "job-detail": {
-            "eventTitle": "Job with full details",
-            "eventDescription": "One job with everything in a job row plus the full description (text and HTML), structured salary, city, region and country, benefits and industry. Charged instead of the job price, never both. Jobs whose page cannot be read are delivered and charged as a plain job.",
-            "isOneTimeEvent": false,
-            "eventTieredPricingUsd": {
-              "FREE": {
-                "tieredEventPriceUsd": 0.0024
-              },
-              "BRONZE": {
-                "tieredEventPriceUsd": 0.002
-              },
-              "SILVER": {
-                "tieredEventPriceUsd": 0.0018
-              },
-              "GOLD": {
-                "tieredEventPriceUsd": 0.0016
-              },
-              "PLATINUM": {
-                "tieredEventPriceUsd": 0.0016
-              },
-              "DIAMOND": {
-                "tieredEventPriceUsd": 0.0016
-              }
-            }
-          }
-        }
-      }
-    },
-    "stats": {
-      "totalUsers": 1,
-      "totalRuns": 209,
-      "totalUsers7Days": 0,
-      "totalUsers30Days": 0,
-      "totalUsers90Days": 0,
-      "actorReviewRating": 0,
-      "actorReviewCount": 0
-    },
-    "url": "https://apify.com/panix/wellfound-scraper"
   },
   {
     "id": "7Ih7jbwqAxf4crFKu",
@@ -3896,6 +3549,353 @@
       "actorReviewCount": 0
     },
     "url": "https://apify.com/panix/reddit-scraper"
+  },
+  {
+    "id": "DQEfadc21TOD6WVEL",
+    "title": "Company Registry & KYB API: Official Company Data",
+    "name": "company-registry-api",
+    "username": "panix",
+    "description": "Check that a company is real, active and matches the name and address you were given, using official registries: UK Companies House, France, Norway, Czechia, Finland, Singapore, Poland and the global LEI index. Officers, LEI, parent company. No keys. Call it over HTTP or run it as a batch.",
+    "pictureUrl": "https://images.apifyusercontent.com/O5yKa5cjO1D4QqTS6VjChv-w6SDsijvzvC_vwfJ7rvE/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItRFFFZmFkYzIxVE9ENldWRUwtUGI0TzBmcXk2Zy1LWUJfQ29tcGFueV9SZWdpc3RyeV9JY29uLnBuZw.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
+      "ENRICH_COMPANY_PROFILES",
+      "AI_AND_ML",
+      "B2B_AND_COMPANY_DATA",
+      "GOVERNMENT_AND_PUBLIC_DATA",
+      "COMPANY_DATA",
+      "CONTACT_DETAILS",
+      "PROFILES",
+      "SEARCH_RESULTS",
+      "MCP_SERVER",
+      "MULTI_TENANT_SERVER"
+    ],
+    "readmeSummary": "## Company Registry & KYB API\n\nA company verification and KYB (know-your-business) Actor that queries official national company registers and the global LEI index to produce unified, normalized company profiles and verification results. It performs live lookups in multiple government registers and the GLEIF LEI index, returns a verification verdict with automated checks and risk flags (existence, name match and similarity score, active/inactive/insolvency status, address match, incorporation date and age), provides ranked name-search candidates, and yields a standardized full company record containing legal name, registration identifier, legal form, status, incorporation date, address, industry classification, officer listings where published, corporate group information from LEI (direct and ultimate parent) and other registry metadata. Name matching ignores legal suffixes, accents and word order; records are normalized to a single schema across supported countries for consistent downstream processing.\n\n## Use cases\n\n- KYB for compliance and onboarding teams verifying new customers, suppliers or partners  \n- Company checks for fintechs, marketplaces and payment platforms before merchant activation  \n- Data cleansing and enrichment for sales operations and CRM (normalize names and registration numbers, detect dissolved or insolvent accounts)  \n- Supplier due diligence and credit/procurement analysis to confirm trading status and ownership structure  \n- Fast automated verification inside AI agents and automation workflows that need a rapid \"is this company real?\" or company profiling response",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.00005
+          },
+          "company-profile": {
+            "eventTitle": "Company record",
+            "eventDescription": "One full company record by registration number: status, legal form, address, industry codes, officers (UK, France, Norway, Czechia), LEI and parent companies. A number the registry does not know is free.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.007
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.006
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0054
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0048
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0048
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0048
+              }
+            }
+          },
+          "company-search": {
+            "eventTitle": "Name search",
+            "eventDescription": "One search by company name, billed once however many candidates it returns (up to 25). Searches with no result are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0025
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0018
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0015
+              }
+            }
+          },
+          "kyb-check": {
+            "eventTitle": "KYB check",
+            "eventDescription": "One verification: finds the company in the official registry, compares name and address, checks status and insolvency, and returns a verified / review verdict with the full record. A company that cannot be found (not_found) is free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.018
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.015
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0135
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.012
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.012
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.012
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 11,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/panix/company-registry-api"
+  },
+  {
+    "id": "0njl11siBZQ9ReIhT",
+    "title": "Etsy Scraper: Listings, Prices, Sales, Ads, Shops",
+    "name": "etsy-scraper",
+    "username": "panix",
+    "description": "Scrape Etsy without login: search, category, shop and listing pages with prices, sale prices, ratings, Etsy Ads flags, shop sales, favorites and 24-hour demand. Many pages per search, full listing details and shop profiles. Monitor price drops and new listings on a schedule, or call it as an API.",
+    "pictureUrl": "https://images.apifyusercontent.com/FWT9mTqeGeNRwC20npRF81CK-bxjAwqR_7DhHH6fkF0/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItMG5qbDExc2lCWlE5UmVJaFQtclI2MEpkNGJ0Vi1FdHN5X1NhbGVzX2FuZF9BZHNfSWNvbi5wbmc.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "TRACK_PRODUCTS_AND_PRICES",
+      "ECOMMERCE",
+      "ETSY",
+      "COMPANY_DATA",
+      "PRODUCTS",
+      "PROFILES",
+      "REVIEWS",
+      "SEARCH_RESULTS",
+      "MULTI_TENANT_SERVER"
+    ],
+    "readmeSummary": "## Etsy Scraper: Listings, Prices, Sales, Ads and Shops (No Login)\n\nA web scraper for Etsy that opens real storefront and search pages in a browser session and extracts structured marketplace data for listings, shops and categories: search results pagination, listing titles, prices, sale price and discount, badges and paid-ad detection, ratings and review counts, free-shipping flags, photos and links, shop names and aggregated shop sales and profile info, full listing details (descriptions, all photos, category path, stock, favorites, listing date, recent reviews and review topics, shipping cost and origin, and how many people bought the item in the last 24 hours). The Actor paginates across many result pages, applies filters (price range, free-shipping, on-sale, exclude ads, country/proxy for local markets and currency), uses residential proxies, and supports a monitor mode that tracks and reports changes (new listings, price drops/increases, sale started/ended) so runs can return only changed items. Outputs are row-oriented listing and shop records summarizing prices, sales indicators, ranking/position in results, listing metadata, and optional expanded shop and listing detail records; the Actor also provides a live request interface and an MCP toolset for integration with automation and AI agents.\n\n## Use cases\n\n- Etsy sellers benchmarking competitor pricing, ad placements and top-performing listings.  \n- Product researchers and dropshippers identifying fast-moving items and recent purchases.  \n- Print-on-demand and digital product creators sizing keyword demand and market gaps.  \n- Agencies and analysts scheduling recurring price, sales and ranking tracking for keywords or shops.  \n- Monitoring price changes, new listings or sales events on a schedule (alerts for price drops, new items, sale start/end).  \n- Extracting full listing details and shop profiles for competitor analysis and inventory/stock research.  \n- Feeding Etsy marketplace data into automation and AI agent workflows (MCP/tool integrations).",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.005
+          },
+          "listing": {
+            "eventTitle": "Listing",
+            "eventDescription": "One Etsy listing from a search, category, market or shop page: title, price, sale price, rating, reviews, free shipping, Etsy Ad flag, badges, shop, photo and link. Listings removed by your filters or already seen are free.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0025
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0019
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0019
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0019
+              }
+            }
+          },
+          "listing-details": {
+            "eventTitle": "Listing details",
+            "eventDescription": "Full details of one listing (only when Add full listing details is on, or for a listing link or ID): description, all photos, category, stock, favorites, listing date, people who bought it in the last 24 hours, shipping cost and origin, recent reviews. Listings that fail to open are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.008
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.006
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0054
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0048
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0048
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0048
+              }
+            }
+          },
+          "shop-profile": {
+            "eventTitle": "Shop profile",
+            "eventDescription": "One shop profile, once per shop (only when Add shop profile data is on): total sales, rating, review count, location, admirers and the year it joined Etsy. Shops that fail to open are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.008
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.006
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0054
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0048
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0048
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0048
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 41,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/panix/etsy-scraper"
+  },
+  {
+    "id": "35FzDHIAOgoEz0PlD",
+    "title": "Wellfound Jobs Scraper: Startup Jobs, Salary & Equity",
+    "name": "wellfound-scraper",
+    "username": "panix",
+    "description": "Scrape startup jobs from Wellfound without login: by role, location or whole company job list. Parsed salary and equity, remote, company stage and size, full descriptions. Free filters, monitor for new jobs only, webhook. For recruiters, lead gen and job market research.",
+    "pictureUrl": "https://images.apifyusercontent.com/YCU3Z6IxIxdzZfdnOHZXXQd5dv1yGZ-FifnwUFoQmm4/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctYWN0b3ItMzVGekRISUFPZ29FejBQbEQtOFhMTlhGU1VRTy1HZW1pbmlfR2VuZXJhdGVkX0ltYWdlXzdndG0weDdndG0weDdndG0uanBn.webp",
+    "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "GENERATE_LEADS",
+      "RESEARCH_MARKETS_AND_COMPETITORS",
+      "B2B_AND_COMPANY_DATA",
+      "JOB_PLATFORMS",
+      "COMPANY_DATA",
+      "JOB_LISTINGS",
+      "PROFILES",
+      "RUN"
+    ],
+    "readmeSummary": "## Wellfound Jobs Scraper\n\nA web scraper for Wellfound (AngelList Talent) that extracts startup job listings into structured, searchable rows: one row per job with job identifiers and links, parsed salary (numeric min/max, currency, period) and parsed equity (percent min/max), job title and role classification, locations and remote type, experience range, job type and posting timestamps, company metadata (name, size, stage, badges, website, tagline, logo), and optionally full description in text and HTML plus benefits and industry. The Actor reads public Wellfound pages without authentication, can crawl role pages, location pages and complete company job lists, normalizes role/location names, applies filters (remote, recency, salary thresholds, experience, job type, company stage, keywords), performs deduplication, supports monitor mode to return only new jobs between runs, and uses proxy configuration to reduce blocking.\n\n## Use cases\n\n- Recruiters and sourcers tracking which startups hire for specific roles and at what pay  \n- Sales and lead generation teams using fresh hiring events as buying signals  \n- Job market analysts comparing salary and equity by role, city and company stage  \n- Job seekers building spreadsheets of remote or high-paying startup jobs and getting daily alerts  \n- Investors monitoring hiring activity at companies by stage or badge  \n- Find remote software engineer jobs that disclose a salary, with parsed pay and equity data  \n- Retrieve every open job at a specific startup or company (complete company job lists)  \n- Produce feeds of only newly posted jobs on each run (monitoring for new data scientist, product, or other roles)  \n- Build salary tables for a given role and city using numeric salary ranges and filters  \n- Track competitor hiring over time by reading full job descriptions and comparing listings week to week  \n- Discover early-stage startups hiring senior engineers using title keyword filters and company-stage filters",
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.001
+          },
+          "job": {
+            "eventTitle": "Job",
+            "eventDescription": "One Wellfound job from a role, location or company list: title, company, parsed salary and equity, locations, remote, experience, description snippet, company size, stage and badges. Filtered, duplicate, already-seen (monitor) and missing jobs are free.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00072
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.00065
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.00065
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00065
+              }
+            }
+          },
+          "job-detail": {
+            "eventTitle": "Job with full details",
+            "eventDescription": "One job with everything in a job row plus the full description (text and HTML), structured salary, city, region and country, benefits and industry. Charged instead of the job price, never both. Jobs whose page cannot be read are delivered and charged as a plain job.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0024
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0018
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0016
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0016
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0016
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "totalUsers": 1,
+      "totalRuns": 209,
+      "totalUsers7Days": 0,
+      "totalUsers30Days": 0,
+      "totalUsers90Days": 0,
+      "actorReviewRating": 0,
+      "actorReviewCount": 0
+    },
+    "url": "https://apify.com/panix/wellfound-scraper"
   },
   {
     "id": "e8csro18wT7DuOTya",
@@ -4458,7 +4458,7 @@
     "name": "facebook-marketplace-scraper",
     "username": "panix",
     "description": "Scrape Facebook Marketplace without login: listings from keyword searches, categories and links in any city, with price, location, seller and photo, plus full details on request. Deal score vs the usual price, new-listing and price-drop alerts for resellers, flippers and price research.",
-    "pictureUrl": null,
+    "pictureUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/vJat0kiqYbbEugciw-actor-MfBiheQfBiMO7kgtl-OBfwtdgaJ9-Facebook_Shop_Icon_with_Badge.png",
     "userPictureUrl": "https://images.apifyusercontent.com/qAJCSt6PdpgQ5s_S67IszpD3rRy734WqnIf4BejRNF4/rs:fill:32:32/cb:1/aHR0cHM6Ly9pbWFnZXMuYXBpZnl1c2VyY29udGVudC5jb20vTENJZmRNSUpvYU5TY2E0ckY3enA4Y3BnNWw2T0ZCX3JTdUpsT0k0NW5uby9yczpmaWxsOjMyOjMyL2NiOjEvYUhSMGNITTZMeTloY0dsbWVTMXBiV0ZuWlMxMWNHeHZZV1J6TFhCeWIyUXVjek11ZFhNdFpXRnpkQzB4TG1GdFlYcHZibUYzY3k1amIyMHZka3BoZERCcmFYRlpZbUpGZFdkamFYY3RjSEp2Wm1sc1pTMW5hamc0V0dSdWF6UkdMVTVsYjI1ZlVGaGZRVWxmVEdGaVgwaGxlR0ZuYjI1ZlRHOW5ieTV3Ym1jLnBuZw.webp",
     "userFullName": "PANIX AI LAB",
     "notice": "NONE",
