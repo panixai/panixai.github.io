@@ -984,6 +984,51 @@
   ],
   "flow": "Hourly · only new posts · Slack"
  },
+ "facebook-marketplace-scraper": {
+  "run": "dMEbDYrJljXT6TzNP",
+  "input": {
+   "searchQueries": [
+    "iphone 15"
+   ],
+   "location": "nyc",
+   "minPrice": 200,
+   "maxPrice": 800,
+   "sortBy": "price_ascend"
+  },
+  "cols": [
+   "title",
+   "price",
+   "belowUsual"
+  ],
+  "rows": [
+   [
+    "IPhone 15 pro max unlocked",
+    "$200",
+    "0%"
+   ],
+   [
+    "Apple iPhone 15￼￼ pink color",
+    "$200",
+    "0%"
+   ],
+   [
+    "IPhone 15 pro max unlocked",
+    "$200",
+    "0%"
+   ],
+   [
+    "Iphone 15 tmobile",
+    "$200",
+    "0%"
+   ]
+  ],
+  "use": [
+   "Reselling deals below the usual price",
+   "New-listing and price-drop alerts",
+   "Used-price research by city"
+  ],
+  "flow": "Hourly · only new listings · Telegram"
+ },
  "google-flights-scraper": {
   "run": "tW7jiCcSFQ5bmRw0h",
   "input": {

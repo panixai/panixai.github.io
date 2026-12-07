@@ -429,12 +429,6 @@
    "title": "See what is trending on Google right now by country",
    "desc": "Get the searches that are trending on Google right now in several countries, with the approximate number of searches, when each started and the news stories behind it. The example reads the United States, the United Kingdom and Germany. Add any country code.",
    "url": "https://apify.com/panix/google-trends-api/examples/google-trends-trending-now-by-country"
-  },
-  {
-   "name": "google-trends-rising-related-searches",
-   "title": "Find rising Google searches related to your keyword",
-   "desc": "Find what people search for next to your keyword, and which of those searches are growing fastest. The example looks at \"electric bike\" in the US over the last 90 days and returns the top and rising related queries (with Breakout flags) and the top and rising related topics.",
-   "url": "https://apify.com/panix/google-trends-api/examples/google-trends-rising-related-searches"
   }
  ],
  "telegram-scraper": [
@@ -639,22 +633,10 @@
    "url": "https://apify.com/panix/reddit-scraper/examples/reddit-subreddit-top-posts-this-week"
   },
   {
-   "name": "reddit-post-comments-export",
-   "title": "Export the comments of a Reddit post",
-   "desc": "A Reddit post with its comments and replies: author, text, score, date, depth and parent, ready for sentiment analysis or a spreadsheet. Paste your own post links to export their discussions.",
-   "url": "https://apify.com/panix/reddit-scraper/examples/reddit-post-comments-export"
-  },
-  {
    "name": "reddit-search-top-posts-on-a-topic",
    "title": "Most upvoted Reddit posts about a topic this month",
    "desc": "Search all of Reddit for a topic, here web scraping, and get the most upvoted posts of the past month with subreddit, score, comment count and text. Good for market research and content ideas.",
    "url": "https://apify.com/panix/reddit-scraper/examples/reddit-search-top-posts-on-a-topic"
-  },
-  {
-   "name": "reddit-user-posts-and-comments",
-   "title": "Posts and comments of a Reddit user",
-   "desc": "The latest public posts and comments of a Reddit user, here u/spez, with subreddit, score, date and text. Add more user names or profile links to follow other accounts.",
-   "url": "https://apify.com/panix/reddit-scraper/examples/reddit-user-posts-and-comments"
   }
  ],
  "google-flights-scraper": [
@@ -675,6 +657,26 @@
    "title": "Alert me when a fare drops below my price",
    "desc": "Delivers flights only when the cheapest fare of a trip is below your alert price or lower than at the last run. Schedule it daily and you pay only on the days a deal appears.",
    "url": "https://apify.com/panix/google-flights-scraper/examples/google-flights-price-drop-alert"
+  }
+ ],
+ "facebook-marketplace-scraper": [
+  {
+   "name": "facebook-marketplace-deals-below-usual-price",
+   "title": "Find Marketplace deals below the usual price",
+   "desc": "MacBook listings in San Francisco priced at least 40% below the median price of the search, with price, city, listing time and link. Change the keyword, city and percentage for your own flips.",
+   "url": "https://apify.com/panix/facebook-marketplace-scraper/examples/facebook-marketplace-deals-below-usual-price"
+  },
+  {
+   "name": "facebook-marketplace-new-car-listings-alert",
+   "title": "Get new car listings and price cuts in your city",
+   "desc": "New vehicle listings in Chicago on every run, plus known cars whose price dropped. Schedule it hourly or daily and send the rows to Slack, Telegram or Sheets.",
+   "url": "https://apify.com/panix/facebook-marketplace-scraper/examples/facebook-marketplace-new-car-listings-alert"
+  },
+  {
+   "name": "facebook-marketplace-used-iphones-cheapest-first",
+   "title": "Used iPhones listed this week, cheapest first",
+   "desc": "Used iPhone 15 listings in New York between $200 and $800, posted in the last 7 days, cheapest first, with the keyword required in the title. Change the model, city and prices.",
+   "url": "https://apify.com/panix/facebook-marketplace-scraper/examples/facebook-marketplace-used-iphones-cheapest-first"
   }
  ]
 }

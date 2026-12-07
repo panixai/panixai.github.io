@@ -58,6 +58,8 @@ const C = {
     use: ['Customer and supplier KYB checks', 'Parent company and officer lookup', 'Company data for AI agents'], flow: 'Call live over HTTP or MCP · or batch a list · CRM' },
   'reddit-scraper': { pick: 0, keep: ['subreddits', 'sort', 'timeFilter', 'maxItems'], filter: r => r.type === 'post', cols: [['title', r => cut(r.title, 34)], ['score', r => short(r.score)], ['comments', r => short(r.commentCount)]],
     use: ['Brand mention alerts and lead finding', 'Subreddit trend and market research', 'Threads and comments for AI agents'], flow: 'Hourly · only new posts · Slack' },
+  'facebook-marketplace-scraper': { pick: 0, keep: ['searchQueries', 'location', 'minPrice', 'maxPrice', 'sortBy'], filter: r => r.type === 'listing', cols: [['title', r => cut(r.title, 30)], ['price', r => money(r.price)], ['belowUsual', r => r.belowMedianPercent + '%']],
+    use: ['Reselling deals below the usual price', 'New-listing and price-drop alerts', 'Used-price research by city'], flow: 'Hourly · only new listings · Telegram' },
   'google-flights-scraper': { pick: 0, keep: ['origin', 'destination', 'departureDate', 'returnDate'], filter: r => r.type === 'flight', cols: [['airlines', r => cut((r.airlines || []).join(', '), 24)], ['price', r => money(r.price, r.currency)], ['stops', r => r.stops === 0 ? 'non-stop' : r.stops + ' stop']],
     use: ['Cheapest-day price calendars', 'Fare drop alerts for any trip', 'Live fares for AI agents and apps'], flow: 'Daily · only price drops · Slack' },
   'glassdoor-scraper': { pick: 0, keep: ['companies', 'maxReviewsPerCompany'], filter: r => r.type === 'review', cols: [['company', r => r.employerName], ['rating', r => '★'.repeat(r.rating)], ['title', r => cut(r.title || '', 34)]] },
