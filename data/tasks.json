@@ -203,6 +203,12 @@
    "title": "Translate Instagram reels to English text",
    "desc": "Transcribe reels in any supported language and get an English translation. The example takes one reel. Use it to study foreign-language creators or competitors.",
    "url": "https://apify.com/panix/instagram-reel-transcript/examples/instagram-reel-translate-to-english"
+  },
+  {
+   "name": "instagram-reel-hook-breakdown",
+   "title": "Break down why Instagram reels work: hook, structure, shots",
+   "desc": "Transcribe a creator's newest reels and get an AI breakdown of each: the opening hook with a 1-10 score and why it works, the structure with timestamps, a shot list, the call to action and 3 alternative hooks, plus pacing.",
+   "url": "https://apify.com/panix/instagram-reel-transcript/examples/instagram-reel-hook-breakdown"
   }
  ],
  "walmart-scraper": [
@@ -637,12 +643,6 @@
    "title": "Get flats for sale in London from Rightmove",
    "desc": "Flats for sale in London between 300,000 and 600,000 GBP with at least 2 bedrooms, newest first: price, address, postcode, photos, floorplans, agent and full details such as tenure, service charge and council tax band. Change the place, price range and bedrooms for your own search.",
    "url": "https://apify.com/panix/rightmove-scraper/examples/rightmove-london-flats-for-sale"
-  },
-  {
-   "name": "rightmove-manchester-rentals",
-   "title": "Get Manchester rentals with rent and furnishing",
-   "desc": "Properties to rent in Manchester with 1 to 2 bedrooms up to 1,800 GBP a month, newest first: monthly rent, deposit, furnishing, let type, available date, address, photos and agent. Use it for rent comparisons, lettings leads and market reports.",
-   "url": "https://apify.com/panix/rightmove-scraper/examples/rightmove-manchester-rentals"
   },
   {
    "name": "rightmove-new-listings-price-reductions",
