@@ -1714,6 +1714,52 @@
   ],
   "flow": "Every minute · only changed · webhook"
  },
+ "google-hotels-scraper": {
+  "run": "4mjBWhTo6WdOLYya6",
+  "input": {
+   "hotels": [
+    "Hilton Paris Opera",
+    "Hotel Adlon Kempinski Berlin"
+   ],
+   "checkIn": "25 days",
+   "numberOfDates": 7,
+   "onlyParityIssues": true,
+   "parityThresholdPercent": 3
+  },
+  "cols": [
+   "hotelName",
+   "cheapestPrice",
+   "parityGap"
+  ],
+  "rows": [
+   [
+    "Hotel Adlon Kempinski Berlin",
+    "$256.03",
+    "21.4%"
+   ],
+   [
+    "Hotel Adlon Kempinski Berlin",
+    "$253.06",
+    "22.44%"
+   ],
+   [
+    "Hilton Paris Opera",
+    "$314.69",
+    "5.71%"
+   ],
+   [
+    "Hilton Paris Opera",
+    "$321.32",
+    "3.53%"
+   ]
+  ],
+  "use": [
+   "Rate parity checks for hotels",
+   "Daily competitor rate shopping",
+   "Price-drop alerts and AI travel agents"
+  ],
+  "flow": "Daily · only parity issues · Slack"
+ },
  "rightmove-scraper": {
   "run": "PZAUW0edmaviGoc6l",
   "input": {

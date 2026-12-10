@@ -93,6 +93,10 @@ const C = {
 };
 // Actor without runs that return 3+ rows: a documented sample instead of a run
 const STATIC = {
+  // Task run 4mjBWhTo6WdOLYya6 (rate parity check, 2 hotels x 7 check-in dates, 14 price checks); the newest runs of this Actor are pricing and spending-limit tests
+  'google-hotels-scraper': { run: '4mjBWhTo6WdOLYya6', input: { hotels: ['Hilton Paris Opera', 'Hotel Adlon Kempinski Berlin'], checkIn: '25 days', numberOfDates: 7, onlyParityIssues: true, parityThresholdPercent: 3 }, cols: ['hotelName', 'cheapestPrice', 'parityGap'],
+    rows: [['Hotel Adlon Kempinski Berlin', '$256.03', '21.4%'], ['Hotel Adlon Kempinski Berlin', '$253.06', '22.44%'], ['Hilton Paris Opera', '$314.69', '5.71%'], ['Hilton Paris Opera', '$321.32', '3.53%']],
+    use: ['Rate parity checks for hotels', 'Daily competitor rate shopping', 'Price-drop alerts and AI travel agents'], flow: 'Daily \u00b7 only parity issues \u00b7 Slack' },
   // Run PZAUW0edmaviGoc6l (London flats for sale, 100 rows); the newest runs of this Actor are monitor tests
   'rightmove-scraper': { run: 'PZAUW0edmaviGoc6l', input: { locations: ['London'], mode: 'buy', propertyTypes: ['flat'], minPrice: 300000, maxPrice: 600000, minBedrooms: 2 }, cols: ['address', 'price', 'pricePerSqft'],
     rows: [['Dinton Road, Colliers Wood', '\u00a3300,000', '\u00a3567'], ['Ardrossan Gardens, Worcester Park, KT4', '\u00a3300,000', '\u00a3464'], ['Mottingham Road, Everest Court Mottingham\u2026', '\u00a3315,000', '\u00a3361'], ['Farrell House, Ronald Street, Shadwell\u2026', '\u00a3300,000', '\u00a3370']],

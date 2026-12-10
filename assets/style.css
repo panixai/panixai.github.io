@@ -350,3 +350,9 @@ body[data-tool="rightmove-scraper"] { --acc: #00a88a; --acc-soft: rgba(0, 168, 1
 [data-theme="dark"] body[data-tool="rightmove-scraper"] { --acc: #00deb6; --acc-soft: rgba(0, 222, 182, .08); }
 body[data-tool="rightmove-scraper"] .pg-json .s { color: #00846c; }
 [data-theme="dark"] body[data-tool="rightmove-scraper"] .pg-json .s { color: #5eead4; }
+
+/* Per-Actor brand accent: Google Hotels blue */
+body[data-tool="google-hotels-scraper"] { --acc: #1a73e8; --acc-soft: rgba(26, 115, 232, .08); }
+[data-theme="dark"] body[data-tool="google-hotels-scraper"] { --acc: #4c8df6; --acc-soft: rgba(76, 141, 246, .1); }
+body[data-tool="google-hotels-scraper"] .pg-json .s { color: #1557b0; }
+[data-theme="dark"] body[data-tool="google-hotels-scraper"] .pg-json .s { color: #8ab4f8; }

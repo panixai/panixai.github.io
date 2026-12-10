@@ -19,7 +19,7 @@ const CATS = [
   ['commerce', 'E-commerce', ['amazon-product-scraper', 'amazon-arbitrage-finder', 'facebook-marketplace-scraper', 'walmart-scraper', 'aliexpress-scraper', 'vinted-scraper', 'etsy-scraper']],
   ['social', 'Social & video', ['youtube-scraper', 'youtube-comments-scraper', 'tiktok-scraper', 'pinterest-scraper', 'threads-scraper', 'telegram-scraper', 'app-reviews-scraper', 'trustpilot-reviews-api', 'reddit-scraper']],
   ['transcripts', 'Transcripts', ['youtube-transcript-scraper', 'video-transcript-scraper', 'instagram-reel-transcript']],
-  ['more', 'Travel, news & sports', ['booking-scraper', 'google-flights-scraper', 'airbnb-scraper', 'rightmove-scraper', 'google-news-scraper', 'flashscore-scraper', 'espn-sports-scraper', 'google-trends-api']],
+  ['more', 'Travel, news & sports', ['booking-scraper', 'google-flights-scraper', 'google-hotels-scraper', 'airbnb-scraper', 'rightmove-scraper', 'google-news-scraper', 'flashscore-scraper', 'espn-sports-scraper', 'google-trends-api']],
   ['company', 'Company data', ['company-registry-api']],
   ['docs', 'Documents', ['invoice-table-json-extractor']]
 ];
@@ -93,7 +93,7 @@ for (const d of fs.readdirSync(SRC)) {
 
 const actors = store.map(a => {
   // Titles without ':' get a short name and tagline here.
-  const SPLIT = { 'booking-scraper': ['Booking.com Scraper', 'Hotel Prices, Price Calendar & Tracker'], 'app-reviews-scraper': ['App Reviews Scraper', 'App Store & Google Play, Filters, Only New'], 'trustpilot-reviews-api': ['Trustpilot Reviews Scraper', 'Monitor, Alerts & API'] };
+  const SPLIT = { 'booking-scraper': ['Booking.com Scraper', 'Hotel Prices, Price Calendar & Tracker'], 'app-reviews-scraper': ['App Reviews Scraper', 'App Store & Google Play, Filters, Only New'], 'trustpilot-reviews-api': ['Trustpilot Reviews Scraper', 'Monitor, Alerts & API'], 'google-hotels-scraper': ['Google Hotels Prices & Rate Parity Monitor', "Every booking site's price for your hotels and dates"] };
   const [short, ...rest] = SPLIT[a.name] || a.title.split(/:\s+/);
   const c = catOf(a.name);
   const r = a.stats?.publicActorRunStats30Days || {};
@@ -293,6 +293,7 @@ const VIDEO_META = {
   'app-reviews-scraper': { label: 'App Reviews', len: '30 seconds', points: ['Paste App Store and Google Play links, IDs or app names', 'Get stars, text, dates, app versions and developer replies', 'Filter by stars, dates and words, in any country', 'Build release feedback, competitor research or new-review alerts'] },
   'reddit-scraper': { label: 'Reddit', len: '30 seconds', points: ['Type a keyword, a subreddit or a user and press Start', 'Get posts with score, upvote ratio, flair and nested comments', 'No login or API key, and a monitor mode for only new posts', 'Build brand alerts, lead lists, market research and AI datasets'] },
   'facebook-marketplace-scraper': { label: 'Facebook Marketplace', len: '30 seconds', points: ['Type what you look for and the city', 'Get every listing with price, city, listing time, seller and photo', 'See how far below the usual price each listing is', 'Get only new listings and price drops on a schedule'] },
+  'google-hotels-scraper': { label: 'Google Hotels', len: '30 seconds', points: ['Type your hotels and pick the dates, or a city for a hotel list', "Get every booking site's price for each stay: Booking.com, Expedia, Agoda, the hotel's own site", "See the cheapest site and how far the hotel's own price is above it", 'Schedule it and get only changed prices, price drops and parity issues'] },
   'rightmove-scraper': { label: 'Rightmove', len: '30 seconds', points: ['Type a place, a price range and bedrooms', 'Get every UK listing with price, size, price per sq ft, agent and photos', 'Switch to rentals or sold prices with every earlier sale', 'Get only new listings and price cuts on a schedule'] },
   'google-flights-scraper': { label: 'Google Flights', len: '30 seconds', points: ['Type a route and a date, or a whole range of dates', 'Get every itinerary with price, stops, layovers, times and CO2', 'Find the cheapest day to fly with one row per date', 'Track prices and get flights only when a fare drops'] },
   'glassdoor-scraper': { label: 'Glassdoor', len: '30 seconds', points: ['Type company names, or job keywords and a city', 'Get every employee review, with no 200-review cap', 'Company ratings, CEO approval and jobs with salary ranges', 'Monitor new reviews or jobs, or call it as an API'] },
@@ -326,7 +327,7 @@ const videosHtml = () => !vids.length ? '' : `<section class="sec-lg" id="videos
 const counts = Object.fromEntries(CATS.map(c => [c[0], actors.filter(a => a.catKey === c[0]).length]));
 // Playground: every Actor's real input -> dataset sample -> where it's used. Data from data/demos.json (scripts/make-demos.mjs).
 const DEMOS = readJson(path.join(ROOT, 'data', 'demos.json')) || {};
-const TAB_LABEL = { 'booking-scraper': 'Booking.com', 'invoice-table-json-extractor': 'Invoice & PDF tables', 'youtube-transcript-scraper': 'YouTube Transcript', 'google-ads-transparency-scraper': 'Google Ads', 'facebook-ads-library-scraper': 'Facebook Ads', 'linkedin-ad-library-scraper': 'LinkedIn Ads', 'video-transcript-scraper': 'Video & Podcast Transcript', 'amazon-product-scraper': 'Amazon', 'aliexpress-scraper': 'AliExpress', 'resume-cv-json-parser': 'Resume & CV Parser' };
+const TAB_LABEL = { 'booking-scraper': 'Booking.com', 'invoice-table-json-extractor': 'Invoice & PDF tables', 'youtube-transcript-scraper': 'YouTube Transcript', 'google-ads-transparency-scraper': 'Google Ads', 'facebook-ads-library-scraper': 'Facebook Ads', 'linkedin-ad-library-scraper': 'LinkedIn Ads', 'video-transcript-scraper': 'Video & Podcast Transcript', 'amazon-product-scraper': 'Amazon', 'aliexpress-scraper': 'AliExpress', 'resume-cv-json-parser': 'Resume & CV Parser', 'google-hotels-scraper': 'Google Hotels' };
 const tabLabel = a => TAB_LABEL[a.slug] || a.short.replace(/\s*&\s*Monitor$/, '').replace(/\s+Scraper\b/, '').replace(/\s+Search$/, '');
 const brandSvg = n => { const s = fs.readFileSync(path.join(ROOT, 'assets', 'brands', n + '.svg'), 'utf8'); return s.replace(/<title>.*?<\/title>/, '').replace('<svg ', '<svg aria-hidden="true" fill="currentColor" width="18" height="18" '); };
 const CONNECT = [
