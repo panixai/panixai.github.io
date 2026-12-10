@@ -93,6 +93,10 @@ const C = {
 };
 // Actor without runs that return 3+ rows: a documented sample instead of a run
 const STATIC = {
+  // Run PZAUW0edmaviGoc6l (London flats for sale, 100 rows); the newest runs of this Actor are monitor tests
+  'rightmove-scraper': { run: 'PZAUW0edmaviGoc6l', input: { locations: ['London'], mode: 'buy', propertyTypes: ['flat'], minPrice: 300000, maxPrice: 600000, minBedrooms: 2 }, cols: ['address', 'price', 'pricePerSqft'],
+    rows: [['Dinton Road, Colliers Wood', '\u00a3300,000', '\u00a3567'], ['Ardrossan Gardens, Worcester Park, KT4', '\u00a3300,000', '\u00a3464'], ['Mottingham Road, Everest Court Mottingham\u2026', '\u00a3315,000', '\u00a3361'], ['Farrell House, Ronald Street, Shadwell\u2026', '\u00a3300,000', '\u00a3370']],
+    use: ['New-listing and price-cut alerts', 'Sold-price and yield research', 'Agent lead lists and AI property search'], flow: 'Hourly \u00b7 only new listings \u00b7 Slack' },
   'invoice-table-json-extractor': { sample: true, input: { documentUrls: ['invoice-2026-114.pdf'], outputFormat: 'json' }, cols: ['description', 'qty', 'amount'],
     rows: [['Website hosting, Nov', '1', '$49.00'], ['Design hours', '12', '$960.00'], ['Domain renewal', '2', '$31.98'], ['Total', '', '$1,040.98']],
     use: ['Bookkeeping and accounting imports', 'Receipts to spreadsheets', 'Tables from PDFs for AI'], flow: 'New PDF in email · extract · Xero via Make' },

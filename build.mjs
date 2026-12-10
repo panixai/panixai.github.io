@@ -19,7 +19,7 @@ const CATS = [
   ['commerce', 'E-commerce', ['amazon-product-scraper', 'amazon-arbitrage-finder', 'facebook-marketplace-scraper', 'walmart-scraper', 'aliexpress-scraper', 'vinted-scraper', 'etsy-scraper']],
   ['social', 'Social & video', ['youtube-scraper', 'youtube-comments-scraper', 'tiktok-scraper', 'pinterest-scraper', 'threads-scraper', 'telegram-scraper', 'app-reviews-scraper', 'trustpilot-reviews-api', 'reddit-scraper']],
   ['transcripts', 'Transcripts', ['youtube-transcript-scraper', 'video-transcript-scraper', 'instagram-reel-transcript']],
-  ['more', 'Travel, news & sports', ['booking-scraper', 'google-flights-scraper', 'airbnb-scraper', 'google-news-scraper', 'flashscore-scraper', 'espn-sports-scraper', 'google-trends-api']],
+  ['more', 'Travel, news & sports', ['booking-scraper', 'google-flights-scraper', 'airbnb-scraper', 'rightmove-scraper', 'google-news-scraper', 'flashscore-scraper', 'espn-sports-scraper', 'google-trends-api']],
   ['company', 'Company data', ['company-registry-api']],
   ['docs', 'Documents', ['invoice-table-json-extractor']]
 ];
@@ -293,6 +293,7 @@ const VIDEO_META = {
   'app-reviews-scraper': { label: 'App Reviews', len: '30 seconds', points: ['Paste App Store and Google Play links, IDs or app names', 'Get stars, text, dates, app versions and developer replies', 'Filter by stars, dates and words, in any country', 'Build release feedback, competitor research or new-review alerts'] },
   'reddit-scraper': { label: 'Reddit', len: '30 seconds', points: ['Type a keyword, a subreddit or a user and press Start', 'Get posts with score, upvote ratio, flair and nested comments', 'No login or API key, and a monitor mode for only new posts', 'Build brand alerts, lead lists, market research and AI datasets'] },
   'facebook-marketplace-scraper': { label: 'Facebook Marketplace', len: '30 seconds', points: ['Type what you look for and the city', 'Get every listing with price, city, listing time, seller and photo', 'See how far below the usual price each listing is', 'Get only new listings and price drops on a schedule'] },
+  'rightmove-scraper': { label: 'Rightmove', len: '30 seconds', points: ['Type a place, a price range and bedrooms', 'Get every UK listing with price, size, price per sq ft, agent and photos', 'Switch to rentals or sold prices with every earlier sale', 'Get only new listings and price cuts on a schedule'] },
   'google-flights-scraper': { label: 'Google Flights', len: '30 seconds', points: ['Type a route and a date, or a whole range of dates', 'Get every itinerary with price, stops, layovers, times and CO2', 'Find the cheapest day to fly with one row per date', 'Track prices and get flights only when a fare drops'] },
   'glassdoor-scraper': { label: 'Glassdoor', len: '30 seconds', points: ['Type company names, or job keywords and a city', 'Get every employee review, with no 200-review cap', 'Company ratings, CEO approval and jobs with salary ranges', 'Monitor new reviews or jobs, or call it as an API'] },
   'trustpilot-reviews-api': { label: 'Trustpilot Reviews', len: '30 seconds', points: ['Type company websites or paste Trustpilot links', 'Get reviews past the 200 limit, in every language', 'TrustScore, 1-5 star split and top complaint phrases', 'Monitor only new reviews, alert on 1-star ones, or call it as an API'] },

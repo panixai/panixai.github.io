@@ -1714,6 +1714,54 @@
   ],
   "flow": "Every minute · only changed · webhook"
  },
+ "rightmove-scraper": {
+  "run": "PZAUW0edmaviGoc6l",
+  "input": {
+   "locations": [
+    "London"
+   ],
+   "mode": "buy",
+   "propertyTypes": [
+    "flat"
+   ],
+   "minPrice": 300000,
+   "maxPrice": 600000,
+   "minBedrooms": 2
+  },
+  "cols": [
+   "address",
+   "price",
+   "pricePerSqft"
+  ],
+  "rows": [
+   [
+    "Dinton Road, Colliers Wood",
+    "£300,000",
+    "£567"
+   ],
+   [
+    "Ardrossan Gardens, Worcester Park, KT4",
+    "£300,000",
+    "£464"
+   ],
+   [
+    "Mottingham Road, Everest Court Mottingham…",
+    "£315,000",
+    "£361"
+   ],
+   [
+    "Farrell House, Ronald Street, Shadwell…",
+    "£300,000",
+    "£370"
+   ]
+  ],
+  "use": [
+   "New-listing and price-cut alerts",
+   "Sold-price and yield research",
+   "Agent lead lists and AI property search"
+  ],
+  "flow": "Hourly · only new listings · Slack"
+ },
  "invoice-table-json-extractor": {
   "sample": true,
   "input": {

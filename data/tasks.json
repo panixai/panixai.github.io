@@ -243,12 +243,6 @@
    "title": "Find shoppable linen dress pins on Pinterest",
    "desc": "List Pinterest product pins for linen dresses with price and store link. Use it for trend research or to see which shops get saved.",
    "url": "https://apify.com/panix/pinterest-scraper/examples/pinterest-shoppable-linen-dresses"
-  },
-  {
-   "name": "pinterest-workout-videos",
-   "title": "Find popular workout video pins on Pinterest",
-   "desc": "Search Pinterest for workout routine videos and see their saves and creators. Change the query to scout video ideas in any niche.",
-   "url": "https://apify.com/panix/pinterest-scraper/examples/pinterest-workout-videos"
   }
  ],
  "youtube-comments-scraper": [
@@ -369,12 +363,6 @@
    "title": "Find recent Threads posts about artificial intelligence",
    "desc": "Search Threads for the newest posts about a topic. Each row has the post text, author, likes and link. Change the query for social listening.",
    "url": "https://apify.com/panix/threads-scraper/examples/threads-search-posts-about-ai"
-  },
-  {
-   "name": "threads-compare-creator-profiles",
-   "title": "Compare followers of Threads creators",
-   "desc": "Get followers and bio for several Threads accounts at once. The example compares Zuckerberg, Mosseri and National Geographic. Use it to shortlist creators.",
-   "url": "https://apify.com/panix/threads-scraper/examples/threads-compare-creator-profiles"
   }
  ],
  "booking-scraper": [
@@ -443,12 +431,6 @@
    "title": "Search all of Telegram for a keyword or brand",
    "desc": "Find the newest Telegram posts that mention a keyword, brand or topic across public channels, with views, reactions and the channel each one came from. The example searches ChatGPT and OpenAI over the last 30 days.",
    "url": "https://apify.com/panix/telegram-scraper/examples/telegram-keyword-search"
-  },
-  {
-   "name": "telegram-channel-stats-for-ads",
-   "title": "Compare Telegram channels before buying ads",
-   "desc": "Get one row per channel with subscribers, average and median views, view rate (views as a % of subscribers), reaction rate, posts per day and last post time. Paste the channels you are thinking of buying a post in.",
-   "url": "https://apify.com/panix/telegram-scraper/examples/telegram-channel-stats-for-ads"
   }
  ],
  "fiverr-scraper": [
@@ -466,12 +448,6 @@
   }
  ],
  "remote-jobs-scraper": [
-  {
-   "name": "remote-jobs-open-to-us-residents",
-   "title": "Remote jobs open to US residents",
-   "desc": "Get remote developer and designer jobs from nine job boards that people living in the United States can apply for: US jobs, North America jobs and worldwide jobs. Europe-only and other country-only jobs are left out.",
-   "url": "https://apify.com/panix/remote-jobs-scraper/examples/remote-jobs-open-to-us-residents"
-  },
   {
    "name": "senior-remote-software-jobs-us",
    "title": "Senior remote software jobs in the US",
@@ -677,6 +653,32 @@
    "title": "Used iPhones listed this week, cheapest first",
    "desc": "Used iPhone 15 listings in New York between $200 and $800, posted in the last 7 days, cheapest first, with the keyword required in the title. Change the model, city and prices.",
    "url": "https://apify.com/panix/facebook-marketplace-scraper/examples/facebook-marketplace-used-iphones-cheapest-first"
+  }
+ ],
+ "rightmove-scraper": [
+  {
+   "name": "rightmove-london-flats-for-sale",
+   "title": "Get flats for sale in London from Rightmove",
+   "desc": "Flats for sale in London between 300,000 and 600,000 GBP with at least 2 bedrooms, newest first: price, address, postcode, photos, floorplans, agent and full details such as tenure, service charge and council tax band. Change the place, price range and bedrooms for your own search.",
+   "url": "https://apify.com/panix/rightmove-scraper/examples/rightmove-london-flats-for-sale"
+  },
+  {
+   "name": "rightmove-manchester-rentals",
+   "title": "Get Manchester rentals with rent and furnishing",
+   "desc": "Properties to rent in Manchester with 1 to 2 bedrooms up to 1,800 GBP a month, newest first: monthly rent, deposit, furnishing, let type, available date, address, photos and agent. Use it for rent comparisons, lettings leads and market reports.",
+   "url": "https://apify.com/panix/rightmove-scraper/examples/rightmove-manchester-rentals"
+  },
+  {
+   "name": "rightmove-new-listings-price-reductions",
+   "title": "Get new Leeds listings and price cuts on every run",
+   "desc": "Properties for sale in Leeds added in the last 3 days. Schedule it daily with Only new and changed properties on: every run returns only properties it has not delivered before, plus known properties whose price or status changed, with changeType, changes and firstSeenAt.",
+   "url": "https://apify.com/panix/rightmove-scraper/examples/rightmove-new-listings-price-reductions"
+  },
+  {
+   "name": "rightmove-sold-house-prices",
+   "title": "Get sold house prices for a postcode area",
+   "desc": "Sold house prices for the E1 area in London: address, latest sold price and date, property type, bedrooms, tenure, new-build flag and every earlier sale of the property. Use a town, outcode or full postcode. Each area returns up to 1,000 properties.",
+   "url": "https://apify.com/panix/rightmove-scraper/examples/rightmove-sold-house-prices"
   }
  ]
 }
