@@ -130,7 +130,7 @@ const avatar = (a, size = 40) => a.icon
   ? `<img class="av" src="${a.icon}" width="${size}" height="${size}" alt="" loading="lazy" decoding="async">`
   : `<span class="av av-mono" style="width:${size}px;height:${size}px">${esc(a.short[0])}</span>`;
 
-const head = ({ title, desc, url, jsonld }) => `<!doctype html>
+const head = ({ title, desc, url, jsonld, tool }) => `<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title>
@@ -149,7 +149,7 @@ const head = ({ title, desc, url, jsonld }) => `<!doctype html>
 <script>(function(){try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t}catch(e){}})()</script>
 <link rel="stylesheet" href="/assets/style.css?v=${V}">
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : ''}
-</head><body>
+</head><body${tool ? ` data-tool="${tool}"` : ''}>
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="wrap nav-in">
   <a class="brand" href="/" aria-label="${BRAND} home"><img src="/assets/img/logo-64.png" width="28" height="28" alt=""><span>${BRAND}</span></a>
@@ -215,7 +215,7 @@ for (const a of actors) {
   const tierRow = p.primary?.tiers ? `<details class="tiers"><summary>Lower prices on paid Apify plans</summary><table>${p.primary.tiers.map(([t, v]) => `<tr><td>${t[0] + t.slice(1).toLowerCase()}</td><td class="num">${fmtUsd(v)}</td></tr>`).join('')}</table></details>` : '';
 
   const html = `${head({
-    title: `${a.title} | ${BRAND}`, desc: a.desc, url: `${BASE}/tools/${a.slug}.html`,
+    title: `${a.title} | ${BRAND}`, desc: a.desc, url: `${BASE}/tools/${a.slug}.html`, tool: a.slug,
     jsonld: { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: a.title, description: a.desc, applicationCategory: 'BusinessApplication', operatingSystem: 'Web', url: a.url, publisher: { '@type': 'Organization', name: BRAND, url: BASE }, offers: p.primary ? { '@type': 'Offer', price: p.primary.price, priceCurrency: 'USD' } : undefined }
   })}
 <div class="wrap">
