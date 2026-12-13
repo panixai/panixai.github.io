@@ -513,12 +513,6 @@
    "title": "Only new Trustpilot reviews on every run (monitor)",
    "desc": "Monitor a company on Trustpilot: the first run remembers the latest reviews, every later run returns only reviews published since and the TrustScore change. Add a schedule and a webhook for alerts.",
    "url": "https://apify.com/panix/trustpilot-reviews-api/examples/trustpilot-new-review-alerts"
-  },
-  {
-   "name": "trustpilot-trustscore-comparison",
-   "title": "Compare TrustScores of several companies",
-   "desc": "TrustScore, stars, review count, 1-5 star distribution, reply rate and category for a list of companies, one row each. Good for competitor tables.",
-   "url": "https://apify.com/panix/trustpilot-reviews-api/examples/trustpilot-trustscore-comparison"
   }
  ],
  "glassdoor-scraper": [
@@ -533,12 +527,6 @@
    "title": "Glassdoor jobs with salary ranges in a city",
    "desc": "Data analyst jobs in London from Glassdoor with the salary range (min, median, max), company rating, remote flag, Easy Apply and the full description.",
    "url": "https://apify.com/panix/glassdoor-scraper/examples/glassdoor-jobs-with-salaries"
-  },
-  {
-   "name": "glassdoor-company-ratings-comparison",
-   "title": "Compare Glassdoor ratings of several companies",
-   "desc": "Glassdoor rating, six sub-ratings, CEO approval, recommend-to-a-friend share, size, revenue and industry for five tech companies, one row each.",
-   "url": "https://apify.com/panix/glassdoor-scraper/examples/glassdoor-company-ratings-comparison"
   }
  ],
  "reddit-scraper": [
@@ -583,12 +571,6 @@
    "url": "https://apify.com/panix/facebook-marketplace-scraper/examples/facebook-marketplace-deals-below-usual-price"
   },
   {
-   "name": "facebook-marketplace-new-car-listings-alert",
-   "title": "Get new car listings and price cuts in your city",
-   "desc": "New vehicle listings in Chicago on every run, plus known cars whose price dropped. Schedule it hourly or daily and send the rows to Slack, Telegram or Sheets.",
-   "url": "https://apify.com/panix/facebook-marketplace-scraper/examples/facebook-marketplace-new-car-listings-alert"
-  },
-  {
    "name": "facebook-marketplace-used-iphones-cheapest-first",
    "title": "Used iPhones listed this week, cheapest first",
    "desc": "Used iPhone 15 listings in New York between $200 and $800, posted in the last 7 days, cheapest first, with the keyword required in the title. Change the model, city and prices.",
@@ -607,12 +589,6 @@
    "title": "Get new Leeds listings and price cuts on every run",
    "desc": "Properties for sale in Leeds added in the last 3 days. Schedule it daily with Only new and changed properties on: every run returns only properties it has not delivered before, plus known properties whose price or status changed, with changeType, changes and firstSeenAt.",
    "url": "https://apify.com/panix/rightmove-scraper/examples/rightmove-new-listings-price-reductions"
-  },
-  {
-   "name": "rightmove-sold-house-prices",
-   "title": "Get sold house prices for a postcode area",
-   "desc": "Sold house prices for the E1 area in London: address, latest sold price and date, property type, bedrooms, tenure, new-build flag and every earlier sale of the property. Use a town, outcode or full postcode. Each area returns up to 1,000 properties.",
-   "url": "https://apify.com/panix/rightmove-scraper/examples/rightmove-sold-house-prices"
   }
  ],
  "google-hotels-scraper": [
@@ -685,6 +661,32 @@
    "title": "Jobs with a stated salary of 120,000 USD or more",
    "desc": "Jobs from the last 7 days whose employer shows a yearly pay of at least 120,000 USD, with the salary range, company and apply link. Change the amount, currency and window.",
    "url": "https://apify.com/panix/career-site-jobs-api/examples/jobs-with-a-stated-salary-of-120000-usd-or-more"
+  }
+ ],
+ "event-finder": [
+  {
+   "name": "event-finder-ai-events-this-month",
+   "title": "AI events in San Francisco this month",
+   "desc": "AI events in San Francisco for the next 30 days from Eventbrite, Meetup and Luma in one table, with local start time, venue, price and organizer. Change the topic, city and dates.",
+   "url": "https://apify.com/panix/event-finder/examples/event-finder-ai-events-this-month"
+  },
+  {
+   "name": "event-finder-free-startup-events",
+   "title": "Free startup and networking events in two cities",
+   "desc": "Free startup and networking events in London and Austin for the next 3 weeks, with the venue, organizer and how many people are going. Change the words and cities.",
+   "url": "https://apify.com/panix/event-finder/examples/event-finder-free-startup-events"
+  },
+  {
+   "name": "event-finder-weekly-new-event-alert",
+   "title": "Weekly alert: only new or changed events",
+   "desc": "Runs a search and remembers the events. Schedule it weekly and later runs deliver only events that are new or whose price, status or time changed.",
+   "url": "https://apify.com/panix/event-finder/examples/event-finder-weekly-new-event-alert"
+  },
+  {
+   "name": "event-finder-online-events-this-week",
+   "title": "Online events this week",
+   "desc": "Online events about data and Python for the next 7 days from Eventbrite and Meetup, with time in the organizer's zone and in UTC. Change the topic.",
+   "url": "https://apify.com/panix/event-finder/examples/event-finder-online-events-this-week"
   }
  ]
 }
