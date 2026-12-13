@@ -11,12 +11,6 @@
    "title": "Extract invoice line items and totals to JSON",
    "desc": "Turn a PDF invoice into JSON tables you can import into accounting software, an ERP or Google Sheets: every line item with quantity, unit price and amount, plus the whole invoice as Markdown with totals, tax and payment terms. Digital PDFs are read without OCR in a few seconds. The example parses a sample invoice with six line items.",
    "url": "https://apify.com/panix/invoice-table-json-extractor/examples/invoice-to-json"
-  },
-  {
-   "name": "bank-statement-to-json",
-   "title": "Convert bank statement PDFs to JSON transactions",
-   "desc": "Extract the transaction table of a PDF bank statement as JSON rows with date, description, reference, debit, credit and balance, plus the summary and the whole statement as Markdown. Use it for bookkeeping, reconciliation and cash-flow analysis. The example parses a sample one-page business statement with 17 transactions.",
-   "url": "https://apify.com/panix/invoice-table-json-extractor/examples/bank-statement-to-json"
   }
  ],
  "facebook-ads-library-scraper": [
@@ -467,12 +461,6 @@
    "title": "Find Vinted deals below the usual price",
    "desc": "Levi's 501 jeans on vinted.de in very good condition or better, priced at least 35% below the usual price of the search. Every row shows the usual (median) price and how far below it the item is.",
    "url": "https://apify.com/panix/vinted-scraper/examples/vinted-deals-below-market-price"
-  },
-  {
-   "name": "vinted-price-comparison-across-countries",
-   "title": "Compare Vinted prices across countries",
-   "desc": "The newest Ralph Lauren polo listings on Vinted France, Germany, UK, Italy and Poland, each in its own currency, to see where an item is cheapest and to source stock for resale.",
-   "url": "https://apify.com/panix/vinted-scraper/examples/vinted-price-comparison-across-countries"
   }
  ],
  "app-reviews-scraper": [
@@ -523,12 +511,6 @@
    "title": "Remote software engineer jobs at startups that show a salary",
    "desc": "Remote software engineer jobs on Wellfound that list a pay range, with parsed minimum and maximum salary, equity, company stage and size. Change the role to see pay for your own field.",
    "url": "https://apify.com/panix/wellfound-scraper/examples/wellfound-remote-software-jobs-with-salary"
-  },
-  {
-   "name": "wellfound-stripe-all-open-jobs",
-   "title": "List every open job at one startup or company",
-   "desc": "The complete open job list of a company on Wellfound, using Stripe as the example, with title, location, salary, experience and link. Swap the company name to watch any employer you track.",
-   "url": "https://apify.com/panix/wellfound-scraper/examples/wellfound-stripe-all-open-jobs"
   },
   {
    "name": "wellfound-daily-new-startup-job-alerts",
@@ -681,6 +663,26 @@
    "title": "4- and 5-star hotels in a city, cheapest first",
    "desc": "A list of 4- and 5-star hotels in Tokyo rated 4.3 or higher, cheapest first, with price per night, total for 2 nights, guest rating, reviews and amenities. Change the city, stars and rating.",
    "url": "https://apify.com/panix/google-hotels-scraper/examples/google-hotels-4-and-5-star-hotels-cheapest-first"
+  }
+ ],
+ "shopify-store-scraper": [
+  {
+   "name": "shopify-sale-items-in-stock",
+   "title": "Shopify sale items that are in stock, with discount percent",
+   "desc": "Every product on sale and in stock at Allbirds, with the sale price, the old price, the discount percent and the stock per size. Replace the store with any Shopify store address.",
+   "url": "https://apify.com/panix/shopify-store-scraper/examples/shopify-sale-items-in-stock"
+  },
+  {
+   "name": "shopify-competitor-price-drop-monitor",
+   "title": "Watch a Shopify store: new products, price drops, restocks",
+   "desc": "The first run saves every Gymshark product. Every later run delivers only products that are new, cheaper, more expensive, back in stock or sold out, with the change type on each row. Schedule it every morning and add your own competitors.",
+   "url": "https://apify.com/panix/shopify-store-scraper/examples/shopify-competitor-price-drop-monitor"
+  },
+  {
+   "name": "shopify-compare-prices-across-stores",
+   "title": "Compare product prices across several Shopify stores",
+   "desc": "Searches three stores for products matching a keyword and returns price, old price and stock side by side. Change the stores and keywords to compare any category.",
+   "url": "https://apify.com/panix/shopify-store-scraper/examples/shopify-compare-prices-across-stores"
   }
  ]
 }
