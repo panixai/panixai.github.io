@@ -1848,6 +1848,49 @@
   ],
   "flow": "Daily · only new jobs · Slack"
  },
+ "freelance-project-alerts": {
+  "run": "8RSjefVIvBB0v7Whm",
+  "input": {
+   "searchTerms": [
+    "python"
+   ],
+   "maxAgeHours": 24,
+   "maxResults": 60
+  },
+  "cols": [
+   "title",
+   "source",
+   "budgetMaxUsd"
+  ],
+  "rows": [
+   [
+    "Promote Coding Contest to Developers",
+    "freelancer",
+    "$250"
+   ],
+   [
+    "Freelance Social Media Presenter / Content Creator",
+    "peopleperhour",
+    "$194"
+   ],
+   [
+    "Development of a Modern and Responsive E-commerce Website",
+    "workana",
+    "$500"
+   ],
+   [
+    "SAP EAM Functional Lead | S/4HANA",
+    "freelancermap",
+    "-"
+   ]
+  ],
+  "use": [
+   "Daily project alerts for freelancers",
+   "Finding projects with few bids",
+   "Freelance demand research"
+  ],
+  "flow": "Daily · only new projects · Slack"
+ },
  "event-finder": {
   "run": "bFC5F8e40Oz0ghVDT",
   "input": {

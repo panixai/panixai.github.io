@@ -337,12 +337,6 @@
  ],
  "booking-scraper": [
   {
-   "name": "booking-hotels-lisbon-best-reviewed",
-   "title": "Find the best reviewed hotels in Lisbon on Booking.com",
-   "desc": "List Lisbon hotels for a 2 night stay starting in 14 days, sorted by review score, with price, rating and link. Change the city, dates and guests for your own trip.",
-   "url": "https://apify.com/panix/booking-scraper/examples/booking-hotels-lisbon-best-reviewed"
-  },
-  {
    "name": "booking-rome-free-cancellation-breakfast",
    "title": "Find Rome hotels with free cancellation and breakfast",
    "desc": "Search Booking.com for 4-star and higher Rome hotels that include breakfast and allow free cancellation.",
@@ -551,12 +545,6 @@
    "url": "https://apify.com/panix/google-flights-scraper/examples/google-flights-cheapest-day-to-fly"
   },
   {
-   "name": "google-flights-nonstop-business-class",
-   "title": "Non-stop business class fares, cheapest first",
-   "desc": "Non-stop business class round trips for two adults from New York to London, sorted cheapest first with airline, times, duration and CO2. Change the cabin, passengers and stops for your own search.",
-   "url": "https://apify.com/panix/google-flights-scraper/examples/google-flights-nonstop-business-class"
-  },
-  {
    "name": "google-flights-price-drop-alert",
    "title": "Alert me when a fare drops below my price",
    "desc": "Delivers flights only when the cheapest fare of a trip is below your alert price or lower than at the last run. Schedule it daily and you pay only on the days a deal appears.",
@@ -629,12 +617,6 @@
    "title": "Watch a Shopify store: new products, price drops, restocks",
    "desc": "The first run saves every Gymshark product. Every later run delivers only products that are new, cheaper, more expensive, back in stock or sold out, with the change type on each row. Schedule it every morning and add your own competitors.",
    "url": "https://apify.com/panix/shopify-store-scraper/examples/shopify-competitor-price-drop-monitor"
-  },
-  {
-   "name": "shopify-compare-prices-across-stores",
-   "title": "Compare product prices across several Shopify stores",
-   "desc": "Searches three stores for products matching a keyword and returns price, old price and stock side by side. Change the stores and keywords to compare any category.",
-   "url": "https://apify.com/panix/shopify-store-scraper/examples/shopify-compare-prices-across-stores"
   }
  ],
  "career-site-jobs-api": [
@@ -655,12 +637,6 @@
    "title": "Companies hiring sales roles this week",
    "desc": "One row per company that posted sales jobs in the last 7 days, with the number of open roles by seniority and the newest job link. A hiring signal for outreach lists.",
    "url": "https://apify.com/panix/career-site-jobs-api/examples/companies-hiring-sales-roles-this-week"
-  },
-  {
-   "name": "jobs-with-a-stated-salary-of-120000-usd-or-more",
-   "title": "Jobs with a stated salary of 120,000 USD or more",
-   "desc": "Jobs from the last 7 days whose employer shows a yearly pay of at least 120,000 USD, with the salary range, company and apply link. Change the amount, currency and window.",
-   "url": "https://apify.com/panix/career-site-jobs-api/examples/jobs-with-a-stated-salary-of-120000-usd-or-more"
   }
  ],
  "event-finder": [
@@ -687,6 +663,32 @@
    "title": "Online events this week",
    "desc": "Online events about data and Python for the next 7 days from Eventbrite and Meetup, with time in the organizer's zone and in UTC. Change the topic.",
    "url": "https://apify.com/panix/event-finder/examples/event-finder-online-events-this-week"
+  }
+ ],
+ "freelance-project-alerts": [
+  {
+   "name": "freelance-project-alerts-python-projects-today",
+   "title": "New Python projects from the last 24 hours",
+   "desc": "Python projects posted in the last 24 hours on Freelancer.com, PeoplePerHour, freelancermap and Workana in one table, with budget in dollars, bids so far and client country. Change the skill and hours.",
+   "url": "https://apify.com/panix/freelance-project-alerts/examples/freelance-project-alerts-python-projects-today"
+  },
+  {
+   "name": "freelance-project-alerts-early-bird-projects",
+   "title": "Early-bird projects: few bids, good budget",
+   "desc": "Fixed-price website projects worth at least $200 with fewer than 15 bids so far, from the last 3 days. Be one of the first to bid. Change the skill, budget and bid limit.",
+   "url": "https://apify.com/panix/freelance-project-alerts/examples/freelance-project-alerts-early-bird-projects"
+  },
+  {
+   "name": "freelance-project-alerts-daily-new-projects",
+   "title": "Daily alert: only new freelance projects",
+   "desc": "Runs a search and remembers the projects. Schedule it daily and later runs deliver only new projects, or projects whose budget or bid count changed.",
+   "url": "https://apify.com/panix/freelance-project-alerts/examples/freelance-project-alerts-daily-new-projects"
+  },
+  {
+   "name": "freelance-project-alerts-projects-from-us-and-uk-clients",
+   "title": "Projects from US and UK clients",
+   "desc": "Design and marketing projects from clients in the United States and the United Kingdom, from the last 3 days, with budget in dollars and bid counts.",
+   "url": "https://apify.com/panix/freelance-project-alerts/examples/freelance-project-alerts-projects-from-us-and-uk-clients"
   }
  ]
 }

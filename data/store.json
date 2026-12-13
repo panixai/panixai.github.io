@@ -4335,5 +4335,69 @@
       "publicActorRunStats30Days": {}
     },
     "url": "https://apify.com/panix/event-finder"
+  },
+  {
+    "id": "STLt2a3adkoHWqTNN",
+    "title": "Freelance Project Alerts & Freelance Jobs Scraper",
+    "name": "freelance-project-alerts",
+    "username": "panix",
+    "description": "New freelance projects from Freelancer.com, PeoplePerHour, freelancermap and Workana in one table: budget in dollars, bids so far, skills, client country and hours since posted. Filter by words, budget and bids; get only new projects on schedules. No login or API key.",
+    "userPictureUrl": "https://images.apifyusercontent.com/LCIfdMIJoaNSca4rF7zp8cpg5l6OFB_rSuJlOI45nno/rs:fill:32:32/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctcHJvZmlsZS1najg4WGRuazRGLU5lb25fUFhfQUlfTGFiX0hleGFnb25fTG9nby5wbmc.png",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "JOBS",
+      "LEAD_GENERATION",
+      "AUTOMATION"
+    ],
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "apifyMarginPercentage": 0.2,
+      "createdAt": "2026-12-13T16:17:19.477Z",
+      "startedAt": "2026-12-13T16:17:20.183Z",
+      "minimalMaxTotalChargeUsd": null,
+      "reasonForChange": "Price update.",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.0005
+          },
+          "project": {
+            "eventTitle": "Project",
+            "eventDescription": "One freelance project in your table: title, description, budget in the site's currency and in US dollars, bids so far, skills, client country and when it was posted. Projects outside your age, budget, bid, country or keyword filters, projects already delivered under the same memory name and input errors are free.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0025
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0022
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0018
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0018
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0018
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "publicActorRunStats30Days": {}
+    },
+    "url": "https://apify.com/panix/freelance-project-alerts"
   }
 ]
