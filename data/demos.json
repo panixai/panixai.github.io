@@ -1714,6 +1714,53 @@
   ],
   "flow": "Every minute · only changed · webhook"
  },
+ "hotel-reviews-monitor": {
+  "run": "v3QSlO7hL7AZGMIYx",
+  "input": {
+   "hotels": [
+    "Hotel Arts, Barcelona",
+    "W Barcelona"
+   ],
+   "sources": [
+    "booking",
+    "agoda"
+   ],
+   "maxReviewsPerHotel": 30
+  },
+  "cols": [
+   "hotelName",
+   "score10",
+   "hotelReplied"
+  ],
+  "rows": [
+   [
+    "Hotel Arts Barcelona",
+    "10",
+    "no"
+   ],
+   [
+    "W Barcelona",
+    "4",
+    "yes"
+   ],
+   [
+    "W Barcelona",
+    "10",
+    "yes"
+   ],
+   [
+    "Hotel Casa Fuster",
+    "6",
+    "no"
+   ]
+  ],
+  "use": [
+   "Unanswered review lists for hotels",
+   "Competitor score tracking",
+   "AI reply drafts"
+  ],
+  "flow": "Daily · only new reviews · Slack"
+ },
  "google-hotels-scraper": {
   "run": "4mjBWhTo6WdOLYya6",
   "input": {

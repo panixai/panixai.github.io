@@ -356,3 +356,9 @@ body[data-tool="google-hotels-scraper"] { --acc: #1a73e8; --acc-soft: rgba(26, 1
 [data-theme="dark"] body[data-tool="google-hotels-scraper"] { --acc: #4c8df6; --acc-soft: rgba(76, 141, 246, .1); }
 body[data-tool="google-hotels-scraper"] .pg-json .s { color: #1557b0; }
 [data-theme="dark"] body[data-tool="google-hotels-scraper"] .pg-json .s { color: #8ab4f8; }
+
+/* Per-Actor brand accent: Hotel Reviews gold */
+body[data-tool="hotel-reviews-monitor"] { --acc: #b8860b; --acc-soft: rgba(184, 134, 11, .08); }
+[data-theme="dark"] body[data-tool="hotel-reviews-monitor"] { --acc: #f5b301; --acc-soft: rgba(245, 179, 1, .1); }
+body[data-tool="hotel-reviews-monitor"] .pg-json .s { color: #8a6508; }
+[data-theme="dark"] body[data-tool="hotel-reviews-monitor"] .pg-json .s { color: #fcd34d; }

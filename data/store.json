@@ -4513,5 +4513,69 @@
       "publicActorRunStats30Days": {}
     },
     "url": "https://apify.com/panix/n8n-community-scraper"
+  },
+  {
+    "id": "h3OghOFKpS6DuGYTV",
+    "title": "Hotel Reviews Monitor: Booking.com & Agoda Reviews",
+    "name": "hotel-reviews-monitor",
+    "username": "panix",
+    "description": "New guest reviews from Booking.com and Agoda for your hotels in one table: score on a 0-10 scale, traveler type, language, hotel reply and unanswered flags, plus a free summary per hotel. Daily only-new mode for schedules. No login or API key.",
+    "userPictureUrl": "https://images.apifyusercontent.com/LCIfdMIJoaNSca4rF7zp8cpg5l6OFB_rSuJlOI45nno/rs:fill:32:32/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctcHJvZmlsZS1najg4WGRuazRGLU5lb25fUFhfQUlfTGFiX0hleGFnb25fTG9nby5wbmc.png",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "TRAVEL",
+      "ECOMMERCE",
+      "AUTOMATION"
+    ],
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "apifyMarginPercentage": 0.2,
+      "createdAt": "2026-12-13T20:46:03.301Z",
+      "startedAt": "2026-12-13T20:46:02.487Z",
+      "minimalMaxTotalChargeUsd": null,
+      "reasonForChange": "Launch pricing.",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.0005
+          },
+          "review": {
+            "eventTitle": "Review",
+            "eventDescription": "One guest review in the normalized format: score on a 0-10 scale, date, language, traveler type, texts, hotel reply and reviewer. Summary rows, errors, hotels that can't be found, the free sample and reviews left out by your filters or by only-new mode are free.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0009
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0008
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0007
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0007
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "publicActorRunStats30Days": {}
+    },
+    "url": "https://apify.com/panix/hotel-reviews-monitor"
   }
 ]

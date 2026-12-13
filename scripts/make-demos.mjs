@@ -93,6 +93,10 @@ const C = {
 };
 // Actor without runs that return 3+ rows: a documented sample instead of a run
 const STATIC = {
+  // Task run v3QSlO7hL7AZGMIYx (competitor score comparison, 4 Barcelona hotels, 215 reviews)
+  'hotel-reviews-monitor': { run: 'v3QSlO7hL7AZGMIYx', input: { hotels: ['Hotel Arts, Barcelona', 'W Barcelona'], sources: ['booking', 'agoda'], maxReviewsPerHotel: 30 }, cols: ['hotelName', 'score10', 'hotelReplied'],
+    rows: [['Hotel Arts Barcelona', '10', 'no'], ['W Barcelona', '4', 'yes'], ['W Barcelona', '10', 'yes'], ['Hotel Casa Fuster', '6', 'no']],
+    use: ['Unanswered review lists for hotels', 'Competitor score tracking', 'AI reply drafts'], flow: 'Daily \u00b7 only new reviews \u00b7 Slack' },
   // Task run 4mjBWhTo6WdOLYya6 (rate parity check, 2 hotels x 7 check-in dates, 14 price checks); the newest runs of this Actor are pricing and spending-limit tests
   'google-hotels-scraper': { run: '4mjBWhTo6WdOLYya6', input: { hotels: ['Hilton Paris Opera', 'Hotel Adlon Kempinski Berlin'], checkIn: '25 days', numberOfDates: 7, onlyParityIssues: true, parityThresholdPercent: 3 }, cols: ['hotelName', 'cheapestPrice', 'parityGap'],
     rows: [['Hotel Adlon Kempinski Berlin', '$256.03', '21.4%'], ['Hotel Adlon Kempinski Berlin', '$253.06', '22.44%'], ['Hilton Paris Opera', '$314.69', '5.71%'], ['Hilton Paris Opera', '$321.32', '3.53%']],

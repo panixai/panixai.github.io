@@ -19,7 +19,7 @@ const CATS = [
   ['commerce', 'E-commerce', ['amazon-product-scraper', 'amazon-arbitrage-finder', 'facebook-marketplace-scraper', 'walmart-scraper', 'aliexpress-scraper', 'vinted-scraper', 'etsy-scraper', 'shopify-store-scraper']],
   ['social', 'Social & video', ['n8n-community-scraper', 'youtube-scraper', 'youtube-comments-scraper', 'tiktok-scraper', 'pinterest-scraper', 'threads-scraper', 'telegram-scraper', 'app-reviews-scraper', 'trustpilot-reviews-api', 'reddit-scraper']],
   ['transcripts', 'Transcripts', ['youtube-transcript-scraper', 'video-transcript-scraper', 'instagram-reel-transcript']],
-  ['more', 'Travel, news & sports', ['booking-scraper', 'google-flights-scraper', 'google-hotels-scraper', 'airbnb-scraper', 'rightmove-scraper', 'event-finder', 'google-news-scraper', 'flashscore-scraper', 'espn-sports-scraper', 'google-trends-api']],
+  ['more', 'Travel, news & sports', ['booking-scraper', 'google-flights-scraper', 'google-hotels-scraper', 'hotel-reviews-monitor', 'airbnb-scraper', 'rightmove-scraper', 'event-finder', 'google-news-scraper', 'flashscore-scraper', 'espn-sports-scraper', 'google-trends-api']],
   ['company', 'Company data', ['company-registry-api']],
   ['docs', 'Documents', ['invoice-table-json-extractor']]
 ];
@@ -93,7 +93,7 @@ for (const d of fs.readdirSync(SRC)) {
 
 const actors = store.map(a => {
   // Titles without ':' get a short name and tagline here.
-  const SPLIT = { 'booking-scraper': ['Booking.com Scraper', 'Hotel Prices, Price Calendar & Tracker'], 'app-reviews-scraper': ['App Reviews Scraper', 'App Store & Google Play, Filters, Only New'], 'trustpilot-reviews-api': ['Trustpilot Reviews Scraper', 'Monitor, Alerts & API'], 'google-hotels-scraper': ['Google Hotels Prices & Rate Parity Monitor', "Every booking site's price for your hotels and dates"] };
+  const SPLIT = { 'booking-scraper': ['Booking.com Scraper', 'Hotel Prices, Price Calendar & Tracker'], 'app-reviews-scraper': ['App Reviews Scraper', 'App Store & Google Play, Filters, Only New'], 'trustpilot-reviews-api': ['Trustpilot Reviews Scraper', 'Monitor, Alerts & API'], 'google-hotels-scraper': ['Google Hotels Prices & Rate Parity Monitor', "Every booking site's price for your hotels and dates"], 'hotel-reviews-monitor': ['Hotel Reviews Monitor', 'Booking.com & Agoda Reviews, Unanswered Flags, Only New'] };
   const [short, ...rest] = SPLIT[a.name] || a.title.split(/:\s+/);
   const c = catOf(a.name);
   const r = a.stats?.publicActorRunStats30Days || {};
@@ -297,6 +297,7 @@ const VIDEO_META = {
   'freelance-project-alerts': { label: 'Freelance Projects', len: '30 seconds', points: ['Type the skills you sell and how fresh the projects must be', 'Get Freelancer.com, PeoplePerHour, freelancermap and Workana projects in one table', 'See budgets in dollars and how many bids each project has', 'Get only new projects every day'] },
   'event-finder': { label: 'Event Finder', len: '30 seconds', points: ['Type your topics and cities, and pick a date range', 'Get Eventbrite, Meetup and Luma events in one table with local time, venue and price', 'See the same event on two sites as one row', 'Get only new or changed events every week'] },
   'career-site-jobs-api': { label: 'Career Site Jobs', len: '30 seconds', points: ['Say what you look for: keywords, country, remote, salary, how recent', 'Get jobs straight from employers with pay, apply link and first-seen date', 'See companies hiring by function, or free expired-job lists', 'Get only jobs new since your last run, every day'] },
+  'hotel-reviews-monitor': { label: 'Hotel Reviews', len: '30 seconds', points: ['Type your hotels with the city, or paste hotel links', 'Get Booking.com and Agoda reviews in one format with a 0-10 score', 'See which reviews the hotel has not answered, plus a free summary per hotel', 'Get only new reviews every morning'] },
   'google-hotels-scraper': { label: 'Google Hotels', len: '30 seconds', points: ['Type your hotels and pick the dates, or a city for a hotel list', "Get every booking site's price for each stay: Booking.com, Expedia, Agoda, the hotel's own site", "See the cheapest site and how far the hotel's own price is above it", 'Schedule it and get only changed prices, price drops and parity issues'] },
   'rightmove-scraper': { label: 'Rightmove', len: '30 seconds', points: ['Type a place, a price range and bedrooms', 'Get every UK listing with price, size, price per sq ft, agent and photos', 'Switch to rentals or sold prices with every earlier sale', 'Get only new listings and price cuts on a schedule'] },
   'shopify-store-scraper': { label: 'Shopify Stores', len: '30 seconds', points: ['Paste any Shopify store, collection or product link', 'Get price, old price, discount, stock and every variant', 'Filter for sale items and in-stock products for free', 'Get only new products, price drops and restocks on a schedule'] },

@@ -99,12 +99,6 @@
  ],
  "aliexpress-scraper": [
   {
-   "name": "aliexpress-best-selling-wireless-earbuds",
-   "title": "Find best-selling wireless earbuds on AliExpress",
-   "desc": "Search AliExpress for wireless earbuds and sort by number of orders to see what actually sells. Each row has the title, price, rating, orders sold, shipping and product link. The example keeps products rated 4.5 or higher. Replace the search term to research any product niche.",
-   "url": "https://apify.com/panix/aliexpress-scraper/examples/aliexpress-best-selling-wireless-earbuds"
-  },
-  {
    "name": "aliexpress-dropshipping-price-watch",
    "title": "Track AliExpress price changes for dropshipping products",
    "desc": "Watch AliExpress prices for a product niche and flag changes since the last run. Schedule it daily and use the watchlist name to keep each niche separate. The example follows LED strip lights. Each row shows the current price and, from the second run, the price change.",
@@ -224,12 +218,6 @@
   }
  ],
  "airbnb-scraper": [
-  {
-   "name": "airbnb-entire-homes-lisbon-prices",
-   "title": "Compare Airbnb entire-home prices in Lisbon",
-   "desc": "List entire homes on Airbnb in Lisbon for two adults with nightly price, rating, reviews and link. Change the city to price any market for a rental or travel plan.",
-   "url": "https://apify.com/panix/airbnb-scraper/examples/airbnb-entire-homes-lisbon-prices"
-  },
   {
    "name": "airbnb-reviews-barcelona",
    "title": "Export guest reviews of Airbnb listings in Barcelona",
@@ -387,12 +375,6 @@
  ],
  "fiverr-scraper": [
   {
-   "name": "fiverr-logo-design-price-check",
-   "title": "Check what Fiverr logo designers charge",
-   "desc": "Get the top Top Rated and Level 2 logo design gigs with starting price, delivery days, rating, reviews and seller country, plus a free market report with the price spread. Swap in any keyword to price your own service.",
-   "url": "https://apify.com/panix/fiverr-scraper/examples/fiverr-logo-design-price-check"
-  },
-  {
    "name": "fiverr-new-ai-gigs-alerts",
    "title": "Get alerts for new AI and automation gigs on Fiverr",
    "desc": "Watch Fiverr for new gigs about n8n automation and AI agents. Run it on a schedule and each run returns only gigs that are new or whose price or reviews changed. Add a Discord, Slack or Telegram link for instant alerts.",
@@ -461,12 +443,6 @@
    "title": "Etsy product research: what sells in the last 24 hours",
    "desc": "Personalized pet portrait listings on Etsy with full details: people who bought each one in the last 24 hours, favorites, stock left, listing date, category, shipping and shop sales. Pick winning niches before you list.",
    "url": "https://apify.com/panix/etsy-scraper/examples/etsy-product-research-24h-demand"
-  },
-  {
-   "name": "etsy-competitor-shop-spy",
-   "title": "Spy on an Etsy competitor shop",
-   "desc": "Every product of one Etsy shop with prices, sale prices, ratings and badges, plus the shop's total sales, rating, location, admirers and the year it joined Etsy.",
-   "url": "https://apify.com/panix/etsy-scraper/examples/etsy-competitor-shop-spy"
   }
  ],
  "wellfound-scraper": [
@@ -691,6 +667,32 @@
    "title": "Top n8n community contributors by solutions",
    "desc": "The 100 community members with the most accepted solutions, with likes received, posts, topics and trust level. Find experts to hire or partner with. Change the ranking.",
    "url": "https://apify.com/panix/n8n-community-scraper/examples/n8n-community-top-contributors"
+  }
+ ],
+ "hotel-reviews-monitor": [
+  {
+   "name": "hotel-reviews-unanswered-last-90-days",
+   "title": "Unanswered hotel reviews: your to-do list for 90 days",
+   "desc": "Only the Booking.com and Agoda reviews of the last 90 days that the hotel has not replied to, with score, language and review text. Put in your own hotels.",
+   "url": "https://apify.com/panix/hotel-reviews-monitor/examples/hotel-reviews-unanswered-last-90-days"
+  },
+  {
+   "name": "hotel-reviews-daily-new-reviews-alert",
+   "title": "Daily new hotel reviews from Booking.com and Agoda",
+   "desc": "Delivers each new review of your hotels once. Schedule it every morning: the first run saves the latest reviews, later runs deliver only reviews you have not seen. Change the hotels and memory name.",
+   "url": "https://apify.com/panix/hotel-reviews-monitor/examples/hotel-reviews-daily-new-reviews-alert"
+  },
+  {
+   "name": "hotel-reviews-competitor-score-comparison",
+   "title": "Compare guest scores of four competing hotels",
+   "desc": "Four Barcelona hotels on Booking.com and Agoda: the latest 30 reviews each plus a free summary row per hotel and site with average score and share of reviews answered. Swap in your own hotels.",
+   "url": "https://apify.com/panix/hotel-reviews-monitor/examples/hotel-reviews-competitor-score-comparison"
+  },
+  {
+   "name": "hotel-reviews-german-and-french-guests",
+   "title": "German and French guest reviews of your hotels, last 60 days",
+   "desc": "Only the reviews written in German or French during the last 60 days, from Booking.com and Agoda, with score, traveler type and the hotel's reply. Change the languages and hotels.",
+   "url": "https://apify.com/panix/hotel-reviews-monitor/examples/hotel-reviews-german-and-french-guests"
   }
  ]
 }
