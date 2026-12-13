@@ -4399,5 +4399,119 @@
       "publicActorRunStats30Days": {}
     },
     "url": "https://apify.com/panix/freelance-project-alerts"
+  },
+  {
+    "id": "MgFt4NRIex8jyX1J1",
+    "title": "n8n Community Scraper: Topics, Threads & Users",
+    "name": "n8n-community-scraper",
+    "username": "panix",
+    "description": "Scrape community.n8n.io: topics, full threads, accepted solutions, n8n version and setup, error messages, pasted workflows, users, categories, tags and badges. Filter by category, tag, search, date and solved. Get only new questions on schedules. No login or API key.",
+    "userPictureUrl": "https://images.apifyusercontent.com/LCIfdMIJoaNSca4rF7zp8cpg5l6OFB_rSuJlOI45nno/rs:fill:32:32/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctcHJvZmlsZS1najg4WGRuazRGLU5lb25fUFhfQUlfTGFiX0hleGFnb25fTG9nby5wbmc.png",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "AUTOMATION",
+      "DEVELOPER_TOOLS",
+      "LEAD_GENERATION"
+    ],
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "apifyMarginPercentage": 0.2,
+      "createdAt": "2026-12-13T19:43:56.441Z",
+      "startedAt": "2026-12-13T19:43:57.081Z",
+      "minimalMaxTotalChargeUsd": null,
+      "reasonForChange": "Launch pricing.",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.0005
+          },
+          "topic": {
+            "eventTitle": "Topic",
+            "eventDescription": "One topic row with its list data: title, category, tags, author, dates, views, likes, replies and solved state. Topics left out by your filters or by only-new-or-updated mode are free.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0012
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.001
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0009
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.00075
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.00075
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.00075
+              }
+            }
+          },
+          "topic-detail": {
+            "eventTitle": "Topic detail",
+            "eventDescription": "Added to a topic when its thread is read: first post (text and markdown), accepted solution, n8n version and setup, error message, pasted workflows, links, participants, related topics and, in the thread modes, the replies. Not charged in list-only mode.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0024
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.002
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0018
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0015
+              }
+            }
+          },
+          "user": {
+            "eventTitle": "User",
+            "eventDescription": "One user row: profile, trust level, badges count, likes, posts, topics and solutions. Used for author profiles, listed users and top contributors. Categories, tags, badges and groups lists are free.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.0018
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.0015
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.00135
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.0011
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.0011
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.0011
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "publicActorRunStats30Days": {}
+    },
+    "url": "https://apify.com/panix/n8n-community-scraper"
   }
 ]

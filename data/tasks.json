@@ -175,12 +175,6 @@
    "url": "https://apify.com/panix/instagram-reel-transcript/examples/instagram-reel-transcripts"
   },
   {
-   "name": "instagram-reel-translate-to-english",
-   "title": "Translate Instagram reels to English text",
-   "desc": "Transcribe reels in any supported language and get an English translation. The example takes one reel. Use it to study foreign-language creators or competitors.",
-   "url": "https://apify.com/panix/instagram-reel-transcript/examples/instagram-reel-translate-to-english"
-  },
-  {
    "name": "instagram-reel-hook-breakdown",
    "title": "Break down why Instagram reels work: hook, structure, shots",
    "desc": "Transcribe a creator's newest reels and get an AI breakdown of each: the opening hook with a 1-10 score and why it works, the structure with timestamps, a shot list, the call to action and 3 alternative hooks, plus pacing.",
@@ -361,12 +355,6 @@
    "title": "Find Upwork web scraping jobs from verified clients who spend",
    "desc": "List web scraping jobs from clients with verified payment and over $5,000 spent. Each row shows client spend, hires and rating.",
    "url": "https://apify.com/panix/upwork-jobs-scraper/examples/upwork-web-scraping-jobs-verified-big-spenders"
-  },
-  {
-   "name": "upwork-shopify-jobs-low-competition",
-   "title": "Find new Shopify jobs on Upwork with few proposals",
-   "desc": "Shopify jobs posted in the last 3 days with a verified payment method and at most 10 proposals so far. Each job has a hiring score, so you can bid early on clients who really hire.",
-   "url": "https://apify.com/panix/upwork-jobs-scraper/examples/upwork-shopify-jobs-low-competition"
   }
  ],
  "google-trends-api": [
@@ -597,12 +585,6 @@
    "title": "Daily rate shop: your hotel vs. competitors, only changes",
    "desc": "Prices four Barcelona hotels on every booking site for the next 7 nights. Later runs deliver only stays whose price or parity changed. Schedule it every morning and put your own hotel and competitors in.",
    "url": "https://apify.com/panix/google-hotels-scraper/examples/google-hotels-competitor-rate-shop"
-  },
-  {
-   "name": "google-hotels-4-and-5-star-hotels-cheapest-first",
-   "title": "4- and 5-star hotels in a city, cheapest first",
-   "desc": "A list of 4- and 5-star hotels in Tokyo rated 4.3 or higher, cheapest first, with price per night, total for 2 nights, guest rating, reviews and amenities. Change the city, stars and rating.",
-   "url": "https://apify.com/panix/google-hotels-scraper/examples/google-hotels-4-and-5-star-hotels-cheapest-first"
   }
  ],
  "shopify-store-scraper": [
@@ -625,12 +607,6 @@
    "title": "Remote engineer jobs from the last 72 hours",
    "desc": "The newest fully remote engineering jobs from employer career pages (Greenhouse, Lever, Ashby, Workday and more), with salary, apply link and first-seen date. Change the keywords and window.",
    "url": "https://apify.com/panix/career-site-jobs-api/examples/remote-engineer-jobs-last-72-hours"
-  },
-  {
-   "name": "new-software-engineer-jobs-in-germany",
-   "title": "New software engineer jobs in Germany, only new since last run",
-   "desc": "Software engineer jobs in Germany from the last 3 days. Run it daily: later runs return only jobs you have not received before. Change the title words, country and monitor name.",
-   "url": "https://apify.com/panix/career-site-jobs-api/examples/new-software-engineer-jobs-in-germany"
   },
   {
    "name": "companies-hiring-sales-roles-this-week",
@@ -689,6 +665,32 @@
    "title": "Projects from US and UK clients",
    "desc": "Design and marketing projects from clients in the United States and the United Kingdom, from the last 3 days, with budget in dollars and bid counts.",
    "url": "https://apify.com/panix/freelance-project-alerts/examples/freelance-project-alerts-projects-from-us-and-uk-clients"
+  }
+ ],
+ "n8n-community-scraper": [
+  {
+   "name": "n8n-community-unanswered-questions",
+   "title": "Unanswered n8n questions from the last 7 days",
+   "desc": "New questions in the n8n community with no human reply yet, with the first post, the n8n version and setup, the error message and any pasted workflow. A lead list for agencies, freelancers and node authors.",
+   "url": "https://apify.com/panix/n8n-community-scraper/examples/n8n-community-unanswered-questions"
+  },
+  {
+   "name": "n8n-community-solved-gmail-questions",
+   "title": "Solved n8n questions about Gmail, with the accepted fix",
+   "desc": "Solved questions tagged gmail with the first post, the accepted solution, the n8n setup and the pasted workflow. A ready dataset of problems and fixes. Change the tag.",
+   "url": "https://apify.com/panix/n8n-community-scraper/examples/n8n-community-solved-gmail-questions"
+  },
+  {
+   "name": "n8n-community-new-topic-alert",
+   "title": "Weekly alert: only new or updated n8n topics",
+   "desc": "Runs a search on the n8n forum and remembers the topics. Schedule it weekly and later runs deliver only new topics, or topics that got replies, a solution or were closed.",
+   "url": "https://apify.com/panix/n8n-community-scraper/examples/n8n-community-new-topic-alert"
+  },
+  {
+   "name": "n8n-community-top-contributors",
+   "title": "Top n8n community contributors by solutions",
+   "desc": "The 100 community members with the most accepted solutions, with likes received, posts, topics and trust level. Find experts to hire or partner with. Change the ranking.",
+   "url": "https://apify.com/panix/n8n-community-scraper/examples/n8n-community-top-contributors"
   }
  ]
 }

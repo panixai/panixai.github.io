@@ -1848,6 +1848,51 @@
   ],
   "flow": "Daily · only new jobs · Slack"
  },
+ "n8n-community-scraper": {
+  "run": "Ueh6WCc4fofjbgkTX",
+  "input": {
+   "categories": [
+    "questions"
+   ],
+   "solved": "unsolved",
+   "maxReplies": 1,
+   "createdAfter": "7 days ago",
+   "maxTopics": 50
+  },
+  "cols": [
+   "title",
+   "author",
+   "views"
+  ],
+  "rows": [
+   [
+    "N8n webhook works in test mode but doesn’t trigger from my website",
+    "najamhassan",
+    "38"
+   ],
+   [
+    "HTTP Request Node Help",
+    "Josue_Vazquez",
+    "49"
+   ],
+   [
+    "Problem in node AI Agent",
+    "aprendiendon8n_wsant",
+    "43"
+   ],
+   [
+    "FTP node fails with Class could not be found on n8n Cloud",
+    "Mats_Pauwels",
+    "46"
+   ]
+  ],
+  "use": [
+   "Lead lists for n8n agencies",
+   "Support and docs research",
+   "Question datasets for AI"
+  ],
+  "flow": "Weekly · only new topics · Slack"
+ },
  "freelance-project-alerts": {
   "run": "8RSjefVIvBB0v7Whm",
   "input": {
