@@ -4181,5 +4181,94 @@
       "actorReviewCount": 0
     },
     "url": "https://apify.com/panix/google-ads-transparency-scraper"
+  },
+  {
+    "id": "fVS7mLigwcgL0beSw",
+    "title": "Career Site Jobs API: Greenhouse, Lever, Ashby, Workday",
+    "name": "career-site-jobs-api",
+    "username": "panix",
+    "description": "New jobs read straight from employers' own career pages (Greenhouse, Lever, Ashby, Workday and more), filtered by keyword, country, remote, salary and age. First-seen dates, expired-job tracking and a daily monitor that returns only jobs new since your last run. No login or API key.",
+    "userPictureUrl": "https://images.apifyusercontent.com/LCIfdMIJoaNSca4rF7zp8cpg5l6OFB_rSuJlOI45nno/rs:fill:32:32/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdkphdDBraXFZYmJFdWdjaXctcHJvZmlsZS1najg4WGRuazRGLU5lb25fUFhfQUlfTGFiX0hleGFnb25fTG9nby5wbmc.png",
+    "userFullName": "PANIX AI LAB",
+    "notice": "NONE",
+    "categories": [
+      "JOBS",
+      "LEAD_GENERATION",
+      "AUTOMATION"
+    ],
+    "isVerified": true,
+    "currentPricingInfo": {
+      "pricingModel": "PAY_PER_EVENT",
+      "apifyMarginPercentage": 0.2,
+      "createdAt": "2026-12-13T12:28:32.554Z",
+      "startedAt": "2026-12-13T12:28:33.536Z",
+      "minimalMaxTotalChargeUsd": null,
+      "reasonForChange": "Launch pricing.",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "apify-actor-start": {
+            "eventTitle": "Actor Start",
+            "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+            "isOneTimeEvent": true,
+            "eventPriceUsd": 0.0005
+          },
+          "job": {
+            "eventTitle": "Job",
+            "eventDescription": "One job read from an employer's career page, with its full description, location, salary when stated, first-seen date and apply link. Jobs left out by your filters, jobs already delivered to the same monitor, expired jobs, coverage rows and the free sample are not charged.",
+            "isPrimaryEvent": true,
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.005
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.004
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.0035
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.003
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.003
+              }
+            }
+          },
+          "company-signal": {
+            "eventTitle": "Company signal",
+            "eventDescription": "One company with the number of new roles in your window, split by job function and seniority, remote and salary counts and example titles.",
+            "isOneTimeEvent": false,
+            "eventTieredPricingUsd": {
+              "FREE": {
+                "tieredEventPriceUsd": 0.01
+              },
+              "BRONZE": {
+                "tieredEventPriceUsd": 0.01
+              },
+              "SILVER": {
+                "tieredEventPriceUsd": 0.01
+              },
+              "GOLD": {
+                "tieredEventPriceUsd": 0.01
+              },
+              "PLATINUM": {
+                "tieredEventPriceUsd": 0.01
+              },
+              "DIAMOND": {
+                "tieredEventPriceUsd": 0.01
+              }
+            }
+          }
+        }
+      }
+    },
+    "stats": {
+      "publicActorRunStats30Days": {}
+    },
+    "url": "https://apify.com/panix/career-site-jobs-api"
   }
 ]

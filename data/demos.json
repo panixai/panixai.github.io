@@ -1760,6 +1760,94 @@
   ],
   "flow": "Daily · only parity issues · Slack"
  },
+ "shopify-store-scraper": {
+  "run": "WJoDRg7JxvKYzJ7AD",
+  "input": {
+   "stores": [
+    "allbirds.com",
+    "gymshark.com",
+    "kith.com"
+   ],
+   "maxProductsPerStore": 12,
+   "onlyOnSale": true,
+   "onlyInStock": true
+  },
+  "cols": [
+   "title",
+   "price",
+   "discountPercent"
+  ],
+  "rows": [
+   [
+    "Gymshark Light Hold Shorts - Black",
+    "$11.2",
+    "60"
+   ],
+   [
+    "Gymshark Light Hold Leggings - Black",
+    "$15.2",
+    "60"
+   ],
+   [
+    "Women’s Wool Cruiser - Port",
+    "$84",
+    "30"
+   ],
+   [
+    "Tom Wood Coin Pendant - Silver",
+    "$92",
+    "80"
+   ]
+  ],
+  "use": [
+   "Price-drop and restock alerts",
+   "Competitor price tracking for shops",
+   "Dropshipping research and AI shopping agents"
+  ],
+  "flow": "Daily · only new and changed · Slack"
+ },
+ "career-site-jobs-api": {
+  "run": "2XbdpJeIxaWnMY6UZ",
+  "input": {
+   "minSalary": 120000,
+   "salaryCurrency": "USD",
+   "postedWithinHours": 168,
+   "maxResults": 25
+  },
+  "cols": [
+   "title",
+   "companyName",
+   "salaryText"
+  ],
+  "rows": [
+   [
+    "Policy Design Lead, Health",
+    "Anthropic",
+    "$285,000—$330,000 USD"
+   ],
+   [
+    "Senior AI Infrastructure Engineer - EDA Infrastructure",
+    "NVIDIA",
+    "187,500 USD – 364,000 USD"
+   ],
+   [
+    "Machine Learning Engineer L3",
+    "Twilio",
+    "$159,120-$198,000"
+   ],
+   [
+    "Head of Small Business & Startup Sales",
+    "Brex",
+    "$343,520 to $429,400"
+   ]
+  ],
+  "use": [
+   "Niche job boards and job alerts",
+   "Hiring signals for sales and recruiting",
+   "AI recruiting agents"
+  ],
+  "flow": "Daily · only new jobs · Slack"
+ },
  "rightmove-scraper": {
   "run": "PZAUW0edmaviGoc6l",
   "input": {

@@ -39,12 +39,6 @@
    "title": "Get betting odds for upcoming top football matches",
    "desc": "Collect pre-match odds for the next three days of top football from Flashscore, such as the Premier League, LaLiga and the Champions League: 1X2, over/under and both teams to score, from the bookmakers shown in your chosen country, with opening prices and movement. Use it for odds tracking, value betting models and comparison sites.",
    "url": "https://apify.com/panix/flashscore-scraper/examples/football-betting-odds"
-  },
-  {
-   "name": "flashscore-live-nba-basketball-scores",
-   "title": "Live NBA scores and results from Flashscore",
-   "desc": "NBA games from today and yesterday, live and finished, with quarter scores and status. Schedule it every minute with Only changed on and it returns just the games whose score moved.",
-   "url": "https://apify.com/panix/flashscore-scraper/examples/flashscore-live-nba-basketball-scores"
   }
  ],
  "resume-cv-json-parser": [
@@ -143,12 +137,6 @@
    "title": "Find LinkedIn data analyst jobs that show a salary",
    "desc": "Search LinkedIn for data analyst jobs in the United Kingdom and keep only the ones that list pay. Each row has the pay range, company, location and link. Swap the title and country to compare pay in your market.",
    "url": "https://apify.com/panix/linkedin-jobs-scraper/examples/linkedin-jobs-with-salary"
-  },
-  {
-   "name": "entry-level-easy-apply-jobs-linkedin",
-   "title": "Find entry-level LinkedIn jobs with Easy Apply",
-   "desc": "List entry-level marketing jobs in Canada posted in the past week that use LinkedIn Easy Apply. Each row has title, company, location, date and link. Good for new graduates who want quick applications.",
-   "url": "https://apify.com/panix/linkedin-jobs-scraper/examples/entry-level-easy-apply-jobs-linkedin"
   }
  ],
  "tiktok-scraper": [
@@ -163,12 +151,6 @@
    "title": "Compare follower counts and stats of TikTok creators",
    "desc": "Get followers, likes, video counts and bio for several TikTok creators in one run. The example compares NASA, National Geographic and Red Bull. Use it to shortlist creators for influencer outreach.",
    "url": "https://apify.com/panix/tiktok-scraper/examples/tiktok-creator-profile-stats"
-  },
-  {
-   "name": "tiktok-competitor-videos-last-30-days",
-   "title": "See a brand's best TikTok videos from the last 30 days",
-   "desc": "Duolingo's TikTok videos from the last 30 days with at least 10,000 views, with views, likes, shares, hashtags and sound. Swap in any competitor to see what content works for them.",
-   "url": "https://apify.com/panix/tiktok-scraper/examples/tiktok-competitor-videos-last-30-days"
   }
  ],
  "linkedin-company-scraper": [
@@ -571,12 +553,6 @@
    "title": "Top posts of a subreddit this week",
    "desc": "The most upvoted posts of a community in the past week, here r/python, with score, upvote ratio, comment count, flair, text and link. Change the subreddit or the time range for any community.",
    "url": "https://apify.com/panix/reddit-scraper/examples/reddit-subreddit-top-posts-this-week"
-  },
-  {
-   "name": "reddit-search-top-posts-on-a-topic",
-   "title": "Most upvoted Reddit posts about a topic this month",
-   "desc": "Search all of Reddit for a topic, here web scraping, and get the most upvoted posts of the past month with subreddit, score, comment count and text. Good for market research and content ideas.",
-   "url": "https://apify.com/panix/reddit-scraper/examples/reddit-search-top-posts-on-a-topic"
   }
  ],
  "google-flights-scraper": [
@@ -683,6 +659,32 @@
    "title": "Compare product prices across several Shopify stores",
    "desc": "Searches three stores for products matching a keyword and returns price, old price and stock side by side. Change the stores and keywords to compare any category.",
    "url": "https://apify.com/panix/shopify-store-scraper/examples/shopify-compare-prices-across-stores"
+  }
+ ],
+ "career-site-jobs-api": [
+  {
+   "name": "remote-engineer-jobs-last-72-hours",
+   "title": "Remote engineer jobs from the last 72 hours",
+   "desc": "The newest fully remote engineering jobs from employer career pages (Greenhouse, Lever, Ashby, Workday and more), with salary, apply link and first-seen date. Change the keywords and window.",
+   "url": "https://apify.com/panix/career-site-jobs-api/examples/remote-engineer-jobs-last-72-hours"
+  },
+  {
+   "name": "new-software-engineer-jobs-in-germany",
+   "title": "New software engineer jobs in Germany, only new since last run",
+   "desc": "Software engineer jobs in Germany from the last 3 days. Run it daily: later runs return only jobs you have not received before. Change the title words, country and monitor name.",
+   "url": "https://apify.com/panix/career-site-jobs-api/examples/new-software-engineer-jobs-in-germany"
+  },
+  {
+   "name": "companies-hiring-sales-roles-this-week",
+   "title": "Companies hiring sales roles this week",
+   "desc": "One row per company that posted sales jobs in the last 7 days, with the number of open roles by seniority and the newest job link. A hiring signal for outreach lists.",
+   "url": "https://apify.com/panix/career-site-jobs-api/examples/companies-hiring-sales-roles-this-week"
+  },
+  {
+   "name": "jobs-with-a-stated-salary-of-120000-usd-or-more",
+   "title": "Jobs with a stated salary of 120,000 USD or more",
+   "desc": "Jobs from the last 7 days whose employer shows a yearly pay of at least 120,000 USD, with the salary range, company and apply link. Change the amount, currency and window.",
+   "url": "https://apify.com/panix/career-site-jobs-api/examples/jobs-with-a-stated-salary-of-120000-usd-or-more"
   }
  ]
 }

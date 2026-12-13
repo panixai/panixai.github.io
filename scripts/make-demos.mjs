@@ -101,6 +101,10 @@ const STATIC = {
   'shopify-store-scraper': { run: 'WJoDRg7JxvKYzJ7AD', input: { stores: ['allbirds.com', 'gymshark.com', 'kith.com'], maxProductsPerStore: 12, onlyOnSale: true, onlyInStock: true }, cols: ['title', 'price', 'discountPercent'],
     rows: [['Gymshark Light Hold Shorts - Black', '$11.2', '60'], ['Gymshark Light Hold Leggings - Black', '$15.2', '60'], ['Women\u2019s Wool Cruiser - Port', '$84', '30'], ['Tom Wood Coin Pendant - Silver', '$92', '80']],
     use: ['Price-drop and restock alerts', 'Competitor price tracking for shops', 'Dropshipping research and AI shopping agents'], flow: 'Daily \u00b7 only new and changed \u00b7 Slack' },
+  // Run 2XbdpJeIxaWnMY6UZ (task: jobs with a stated salary of 120,000 USD or more, 25 rows)
+  'career-site-jobs-api': { run: '2XbdpJeIxaWnMY6UZ', input: { minSalary: 120000, salaryCurrency: 'USD', postedWithinHours: 168, maxResults: 25 }, cols: ['title', 'companyName', 'salaryText'],
+    rows: [['Policy Design Lead, Health', 'Anthropic', '$285,000\u2014$330,000 USD'], ['Senior AI Infrastructure Engineer - EDA Infrastructure', 'NVIDIA', '187,500 USD \u2013 364,000 USD'], ['Machine Learning Engineer L3', 'Twilio', '$159,120-$198,000'], ['Head of Small Business & Startup Sales', 'Brex', '$343,520 to $429,400']],
+    use: ['Niche job boards and job alerts', 'Hiring signals for sales and recruiting', 'AI recruiting agents'], flow: 'Daily \u00b7 only new jobs \u00b7 Slack' },
   // Run PZAUW0edmaviGoc6l (London flats for sale, 100 rows); the newest runs of this Actor are monitor tests
   'rightmove-scraper': { run: 'PZAUW0edmaviGoc6l', input: { locations: ['London'], mode: 'buy', propertyTypes: ['flat'], minPrice: 300000, maxPrice: 600000, minBedrooms: 2 }, cols: ['address', 'price', 'pricePerSqft'],
     rows: [['Dinton Road, Colliers Wood', '\u00a3300,000', '\u00a3567'], ['Ardrossan Gardens, Worcester Park, KT4', '\u00a3300,000', '\u00a3464'], ['Mottingham Road, Everest Court Mottingham\u2026', '\u00a3315,000', '\u00a3361'], ['Farrell House, Ronald Street, Shadwell\u2026', '\u00a3300,000', '\u00a3370']],
