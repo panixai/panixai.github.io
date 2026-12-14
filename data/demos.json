@@ -2029,6 +2029,49 @@
   ],
   "flow": "Weekly · only new events · Slack"
  },
+ "x-tweets-scraper": {
+  "run": "wRy6mdon8tkmzlkmr",
+  "input": {
+   "usernames": [
+    "NASA"
+   ],
+   "maxTweetsPerAccount": 50,
+   "includeRetweets": false
+  },
+  "cols": [
+   "text",
+   "likeCount",
+   "viewCount"
+  ],
+  "rows": [
+   [
+    "Add @NASARoman to your phone! We’ve made our telescope’s first images available as phone backgrounds",
+    "55,407",
+    "2,984,119"
+   ],
+   [
+    "Get ready for a show! On the night of Dec. 13-14, look up to catch the Geminid meteor shower",
+    "12,240",
+    "1,367,976"
+   ],
+   [
+    "Take a close look. You’ve likely seen the first images from our @NASARoman telescope",
+    "10,730",
+    "966,579"
+   ],
+   [
+    "“Roman is going to be really changing the game in astronomy.”",
+    "6,098",
+    "820,544"
+   ]
+  ],
+  "use": [
+   "Brand and competitor tweet tracking",
+   "New-tweet alerts for founders and officials",
+   "Tweet datasets for research and AI agents"
+  ],
+  "flow": "Daily · only new tweets · Slack"
+ },
  "rightmove-scraper": {
   "run": "PZAUW0edmaviGoc6l",
   "input": {

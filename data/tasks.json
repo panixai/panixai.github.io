@@ -635,12 +635,6 @@
    "title": "Daily alert: only new freelance projects",
    "desc": "Runs a search and remembers the projects. Schedule it daily and later runs deliver only new projects, or projects whose budget or bid count changed.",
    "url": "https://apify.com/panix/freelance-project-alerts/examples/freelance-project-alerts-daily-new-projects"
-  },
-  {
-   "name": "freelance-project-alerts-projects-from-us-and-uk-clients",
-   "title": "Projects from US and UK clients",
-   "desc": "Design and marketing projects from clients in the United States and the United Kingdom, from the last 3 days, with budget in dollars and bid counts.",
-   "url": "https://apify.com/panix/freelance-project-alerts/examples/freelance-project-alerts-projects-from-us-and-uk-clients"
   }
  ],
  "n8n-community-scraper": [
@@ -661,21 +655,9 @@
    "title": "Weekly alert: only new or updated n8n topics",
    "desc": "Runs a search on the n8n forum and remembers the topics. Schedule it weekly and later runs deliver only new topics, or topics that got replies, a solution or were closed.",
    "url": "https://apify.com/panix/n8n-community-scraper/examples/n8n-community-new-topic-alert"
-  },
-  {
-   "name": "n8n-community-top-contributors",
-   "title": "Top n8n community contributors by solutions",
-   "desc": "The 100 community members with the most accepted solutions, with likes received, posts, topics and trust level. Find experts to hire or partner with. Change the ranking.",
-   "url": "https://apify.com/panix/n8n-community-scraper/examples/n8n-community-top-contributors"
   }
  ],
  "hotel-reviews-monitor": [
-  {
-   "name": "hotel-reviews-unanswered-last-90-days",
-   "title": "Unanswered hotel reviews: your to-do list for 90 days",
-   "desc": "Only the Booking.com and Agoda reviews of the last 90 days that the hotel has not replied to, with score, language and review text. Put in your own hotels.",
-   "url": "https://apify.com/panix/hotel-reviews-monitor/examples/hotel-reviews-unanswered-last-90-days"
-  },
   {
    "name": "hotel-reviews-daily-new-reviews-alert",
    "title": "Daily new hotel reviews from Booking.com and Agoda",
@@ -687,12 +669,32 @@
    "title": "Compare guest scores of four competing hotels",
    "desc": "Four Barcelona hotels on Booking.com and Agoda: the latest 30 reviews each plus a free summary row per hotel and site with average score and share of reviews answered. Swap in your own hotels.",
    "url": "https://apify.com/panix/hotel-reviews-monitor/examples/hotel-reviews-competitor-score-comparison"
+  }
+ ],
+ "x-tweets-scraper": [
+  {
+   "name": "x-latest-tweets-from-an-account",
+   "title": "Latest tweets from any X account",
+   "desc": "The 50 latest original tweets of an X account with text, date, likes, retweets, views and media links. Change the username to any public account.",
+   "url": "https://apify.com/panix/x-tweets-scraper/examples/x-latest-tweets-from-an-account"
   },
   {
-   "name": "hotel-reviews-german-and-french-guests",
-   "title": "German and French guest reviews of your hotels, last 60 days",
-   "desc": "Only the reviews written in German or French during the last 60 days, from Booking.com and Agoda, with score, traveler type and the hotel's reply. Change the languages and hotels.",
-   "url": "https://apify.com/panix/hotel-reviews-monitor/examples/hotel-reviews-german-and-french-guests"
+   "name": "x-popular-video-tweets-last-month",
+   "title": "Popular video tweets from the last 30 days",
+   "desc": "Tweets with videos from the last 30 days that got at least 1,000 likes, with the video file link, duration and engagement counts. Change the account, days and likes.",
+   "url": "https://apify.com/panix/x-tweets-scraper/examples/x-popular-video-tweets-last-month"
+  },
+  {
+   "name": "x-new-tweets-alert-ai-labs",
+   "title": "Alert: only new tweets from accounts you follow",
+   "desc": "Watches three AI lab accounts. Schedule it and each run delivers only the tweets posted since the last run. Change the accounts and the memory name.",
+   "url": "https://apify.com/panix/x-tweets-scraper/examples/x-new-tweets-alert-ai-labs"
+  },
+  {
+   "name": "x-competitor-profile-stats",
+   "title": "Compare X profiles: followers, bio and latest tweets",
+   "desc": "One profile row per account with followers, following, tweet count, bio, website and join date, plus each account's 5 latest tweets. Change the accounts.",
+   "url": "https://apify.com/panix/x-tweets-scraper/examples/x-competitor-profile-stats"
   }
  ]
 }
