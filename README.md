@@ -1,6 +1,6 @@
 # panixai.github.io
 
-Static site for Panix AI Labs' Apify Actors. Live at https://panixai.github.io
+Static site for Panix AI Labs' Apify Actors. Live at https://www.panixailab.com
 
 ## Update the site
 

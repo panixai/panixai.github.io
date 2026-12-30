@@ -7,7 +7,7 @@ import path from 'node:path';
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1'));
 const SRC = process.env.ACTORS_DIR || 'd:/PANIX/actors';
-const BASE = 'https://panixai.github.io';
+const BASE = 'https://www.panixailab.com';
 const BRAND = 'Panix AI Labs';
 const PROFILE = 'https://apify.com/panix';
 const EMAIL = 'saoud.pro@gmail.com';
